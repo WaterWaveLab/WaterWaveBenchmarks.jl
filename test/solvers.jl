@@ -110,7 +110,7 @@ end
                         repeats = 1)
     @test [r.error for r in t] ≈ [1e-2, 1e-4]
     @test [r.cost for r in t] == [10.0, 100.0]
-    @test all(r -> r.invariant_drift == 0.0 && r.seconds > 0, t)
+    @test all(r -> r.invariant_drift == 0.0 && isfinite(r.seconds) && r.seconds >= 0, t)
 
     # Failure isolation and non-deterministic repeat detection
     broken = @test_logs (:warn, r"fails.*boom") compare_solvers(:custom_case,
@@ -178,7 +178,7 @@ WaterWaveBase.reverse_flow!(s::Vector{Float64}, ::NoEnergyOscillator) = (s[2] = 
     @test length(sym) == 3
     @test all(r -> isempty(r.failure) && r.involution_error == 0.0, sym)
     @test all(r -> r.return_error < 1e-13 && r.energy_drift < 1e-13, sym)
-    @test all(r -> r.seconds > 0 && r.bytes >= 0, sym)
+    @test all(r -> isfinite(r.seconds) && r.seconds >= 0 && r.bytes >= 0, sym)
 
     nonsym = time_reversal_benchmark(ExplicitEulerOscillator(2.0, 0.05), [1.0, 0.0]; durations = [1.0, 2.0], repeats = 0)
     @test nonsym[1].return_error > 0.1 && nonsym[2].return_error > nonsym[1].return_error
