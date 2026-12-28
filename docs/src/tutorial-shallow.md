@@ -1,0 +1,36 @@
+<!-- Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org) -->
+# Tutorial: Compare finite-volume schemes on bores and moving shorelines
+
+We test whether upgrading first-order Rusanov to second-order MUSCL–Hancock ([Toro2009](@cite), §14.4, pp. 505 to 508) with hydrostatic reconstruction ([Audusse2004](@cite), §2, p. 2053, Eqs. (2.9) to (2.14)) pays back its extra stencil work across Stoker's wet-bed dam-break and Thacker's parabolic canal (see [shallow-water proofs](@manual:shallow-benchmarks)). All five blocks below share one Julia session (start Julia as on [the first page](index.md); the complete script is `docs/examples/tut_shallow.jl`).
+
+## Step 1: Exact Rankine–Hugoniot jump, Thacker volume and numerical fluxes
+
+First verify the exact Rankine–Hugoniot jump and Thacker's volume and define the numerical fluxes.
+
+[tut_shallow-1](@example)
+
+## Step 2: Minmod reconstruction and half-step MUSCL–Hancock predictor
+
+Next implement minmod-limited linear reconstruction and the half-step MUSCL–Hancock predictor, verifying exact still-water preservation on a sloped stencil.
+
+[tut_shallow-2](@example)
+
+## Step 3: Hydrostatic reconstruction and wet-dry positivity
+
+Now assemble the hydrostatic interface reconstruction and time loop, verifying exact lake-at-rest equilibrium (`H + z_b = const`, `u = 0`) and nonnegative depth `H ⩾ 0` on Thacker's partly dry parabolic bed.
+
+[tut_shallow-3](@example)
+
+## Step 4: Confront bores and moving shorelines on 160 cells
+
+On `N = 160` cells, first-order Rusanov smears Stoker's bore and rarefaction corner, whereas MUSCL–Hancock sharpens the front without oscillations, conserves total water volume to machine precision and locates Thacker's moving wet-dry shorelines within less than one cell width.
+
+[Stoker dam-break finite-volume profiles and two-case work-precision curves across Stoker and Thacker benchmarks.](@drawing:tut_shallow)
+
+[tut_shallow-4](@example)
+
+## Step 5: Price, score and check leave-one-out stability
+
+Sweep both schemes with [`compare_solvers`](@ref), price both work (`cost = :cost`) and wall-clock time (`cost = :seconds`) at relative depth error 0.02 (MUSCL–Hancock uses [tutMusclStoker](@number) flux evaluations on Stoker and [tutMusclThacker](@number) on Thacker versus [tutRusStoker](@number) and [tutRusThacker](@number) for Rusanov), rank with [`score_methods`](@ref) and verify robustness with [`leave_one_out`](@ref). See [finite-volume tutorial](@manual:tut-shallow) and return to [all tutorials](tutorials.md).
+
+[tut_shallow-5](@example)

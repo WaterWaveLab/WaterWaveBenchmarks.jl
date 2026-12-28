@@ -1,0 +1,699 @@
+<!-- Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org) -->
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 439.67952 330.23952" role="img" aria-label="The stationary and moving trains and the initial condition with five perturbed harmonics." stroke-linejoin="round" stroke-linecap="butt">
+ <defs>
+  </defs>
+ <g id="trains-figure_1">
+  <g id="trains-patch_1">
+   <path d="M 0 330.23952  L 439.67952 330.23952  L 439.67952 0  L 0 0  L 0 330.23952  z " fill="none" />
+  </g>
+  <g id="trains-axes_1">
+   <g id="trains-patch_2">
+    <path d="M 35.676328 92.871239  L 434.63952 92.871239  L 434.63952 15.019688  L 35.676328 15.019688  L 35.676328 92.871239  z " fill="none" />
+   </g>
+   <g id="trains-matplotlib.axis_1">
+    <g id="trains-xtick_1">
+     <g id="trains-line2d_1">
+      <defs>
+       <path id="trains-m86321b823c" d="M 0 0  L 0 3  " stroke-width="0.7" />
+      </defs>
+      <g>
+       <use xlink:href="#trains-m86321b823c" x="71.249885" y="92.871239" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="trains-text_1">
+      
+      <g transform="translate(63.599885 105.652958) scale(0.09 -0.09)" fill="#1c1c1c">
+       <defs>
+        <path id="trains-LinLibertineO-2212" d="M 2963 1446  C 3046 1446 3136 1594 3136 1658  C 3136 1709 3110 1766 3046 1766  L 544 1766  C 467 1766 384 1645 384 1549  C 384 1498 422 1446 480 1446  L 2963 1446  z " transform="scale(0.015625)" />
+        <path id="trains-LinLibertineO-31" d="M 1843 781  L 1843 3002  C 1843 3386 1850 3776 1862 3859  C 1862 3885 1843 3891 1824 3891  C 1466 3667 1133 3514 570 3251  C 576 3174 608 3117 666 3078  C 954 3200 1101 3238 1222 3238  C 1325 3238 1350 3085 1350 2867  L 1350 781  C 1350 250 1178 218 730 198  C 691 160 691 26 730 -13  C 1043 -6 1267 0 1619 0  C 1920 0 2080 -6 2400 -13  C 2438 26 2438 160 2400 198  C 1952 218 1843 250 1843 781  z " transform="scale(0.015625)" />
+        <path id="trains-LinLibertineO-2e" d="M 365 275  C 365 90 518 -64 704 -64  C 890 -64 1043 90 1043 275  C 1043 461 890 614 704 614  C 518 614 365 461 365 275  z " transform="scale(0.015625)" />
+        <path id="trains-LinLibertineO-35" d="M 2042 1210  C 2042 602 1722 154 1338 154  C 1094 154 1011 314 915 442  C 832 550 723 646 589 646  C 467 646 346 538 346 410  C 346 147 890 -70 1254 -70  C 2048 -70 2611 518 2611 1325  C 2611 1946 2182 2502 1466 2502  C 1190 2502 954 2445 838 2400  L 966 3469  C 1203 3443 1408 3411 1715 3411  C 1907 3411 2125 3424 2387 3450  L 2490 3885  L 2445 3910  C 2080 3872 1734 3840 1395 3840  C 1158 3840 928 3853 704 3872  L 486 2029  C 826 2157 1069 2182 1299 2182  C 1715 2182 2042 1907 2042 1210  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#trains-LinLibertineO-2212" transform="translate(0 0.90625)" />
+       <use xlink:href="#trains-LinLibertineO-31" transform="translate(54.999985 0.90625)" />
+       <use xlink:href="#trains-LinLibertineO-2e" transform="translate(101.499969 0.90625)" />
+       <use xlink:href="#trains-LinLibertineO-35" transform="translate(123.499954 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="trains-xtick_2">
+     <g id="trains-line2d_2">
+      <g>
+       <use xlink:href="#trains-m86321b823c" x="125.885898" y="92.871239" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="trains-text_2">
+      
+      <g transform="translate(118.235898 105.652958) scale(0.09 -0.09)" fill="#1c1c1c">
+       <defs>
+        <path id="trains-LinLibertineO-30" d="M 1485 3680  C 1594 3680 1696 3642 1773 3571  C 1971 3405 2144 2918 2144 2061  C 2144 1472 2125 1069 2035 742  C 1894 218 1581 160 1466 160  C 870 160 806 1254 806 1811  C 806 3386 1197 3680 1485 3680  z M 1459 -64  C 1952 -64 2701 435 2701 1939  C 2701 2573 2547 3117 2266 3488  C 2093 3706 1830 3904 1485 3904  C 851 3904 250 3149 250 1882  C 250 1197 454 550 806 205  C 992 19 1210 -64 1459 -64  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#trains-LinLibertineO-2212" />
+       <use xlink:href="#trains-LinLibertineO-31" transform="translate(54.999985 0)" />
+       <use xlink:href="#trains-LinLibertineO-2e" transform="translate(101.499969 0)" />
+       <use xlink:href="#trains-LinLibertineO-30" transform="translate(123.499954 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="trains-xtick_3">
+     <g id="trains-line2d_3">
+      <g>
+       <use xlink:href="#trains-m86321b823c" x="180.521911" y="92.871239" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="trains-text_3">
+      
+      <g transform="translate(172.871911 105.652958) scale(0.09 -0.09)" fill="#1c1c1c">
+       <use xlink:href="#trains-LinLibertineO-2212" transform="translate(0 0.90625)" />
+       <use xlink:href="#trains-LinLibertineO-30" transform="translate(54.999985 0.90625)" />
+       <use xlink:href="#trains-LinLibertineO-2e" transform="translate(101.499969 0.90625)" />
+       <use xlink:href="#trains-LinLibertineO-35" transform="translate(123.499954 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="trains-xtick_4">
+     <g id="trains-line2d_4">
+      <g>
+       <use xlink:href="#trains-m86321b823c" x="235.157924" y="92.871239" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="trains-text_4">
+      
+      <g transform="translate(229.982924 105.652958) scale(0.09 -0.09)" fill="#1c1c1c">
+       <use xlink:href="#trains-LinLibertineO-30" />
+       <use xlink:href="#trains-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#trains-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="trains-xtick_5">
+     <g id="trains-line2d_5">
+      <g>
+       <use xlink:href="#trains-m86321b823c" x="289.793937" y="92.871239" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="trains-text_5">
+      
+      <g transform="translate(284.618937 105.652958) scale(0.09 -0.09)" fill="#1c1c1c">
+       <use xlink:href="#trains-LinLibertineO-30" transform="translate(0 0.90625)" />
+       <use xlink:href="#trains-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#trains-LinLibertineO-35" transform="translate(68.499969 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="trains-xtick_6">
+     <g id="trains-line2d_6">
+      <g>
+       <use xlink:href="#trains-m86321b823c" x="344.42995" y="92.871239" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="trains-text_6">
+      
+      <g transform="translate(339.25495 105.652958) scale(0.09 -0.09)" fill="#1c1c1c">
+       <use xlink:href="#trains-LinLibertineO-31" />
+       <use xlink:href="#trains-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#trains-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="trains-xtick_7">
+     <g id="trains-line2d_7">
+      <g>
+       <use xlink:href="#trains-m86321b823c" x="399.065963" y="92.871239" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="trains-text_7">
+      
+      <g transform="translate(393.890963 105.652958) scale(0.09 -0.09)" fill="#1c1c1c">
+       <use xlink:href="#trains-LinLibertineO-31" transform="translate(0 0.90625)" />
+       <use xlink:href="#trains-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#trains-LinLibertineO-35" transform="translate(68.499969 0.90625)" />
+      </g>
+     </g>
+    </g>
+   </g>
+   <g id="trains-matplotlib.axis_2">
+    <g id="trains-ytick_1">
+     <g id="trains-line2d_8">
+      <defs>
+       <path id="trains-m0d1e5c4bb6" d="M 0 0  L -3 0  " stroke-width="0.7" />
+      </defs>
+      <g>
+       <use xlink:href="#trains-m0d1e5c4bb6" x="35.676328" y="85.359118" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="trains-text_8">
+      
+      <g transform="translate(18.826328 88.499977) scale(0.09 -0.09)" fill="#1c1c1c">
+       <use xlink:href="#trains-LinLibertineO-30" />
+       <use xlink:href="#trains-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#trains-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="trains-ytick_2">
+     <g id="trains-line2d_9">
+      <g>
+       <use xlink:href="#trains-m0d1e5c4bb6" x="35.676328" y="58.442514" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="trains-text_9">
+      
+      <g transform="translate(18.826328 61.583373) scale(0.09 -0.09)" fill="#1c1c1c">
+       <use xlink:href="#trains-LinLibertineO-30" transform="translate(0 0.90625)" />
+       <use xlink:href="#trains-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#trains-LinLibertineO-35" transform="translate(68.499969 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="trains-ytick_3">
+     <g id="trains-line2d_10">
+      <g>
+       <use xlink:href="#trains-m0d1e5c4bb6" x="35.676328" y="31.52591" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="trains-text_10">
+      
+      <g transform="translate(18.826328 34.666769) scale(0.09 -0.09)" fill="#1c1c1c">
+       <use xlink:href="#trains-LinLibertineO-31" />
+       <use xlink:href="#trains-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#trains-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="trains-text_11">
+     
+     <g transform="translate(12.368672 56.727963) rotate(-90) scale(0.105 -0.105)" fill="#1c1c1c">
+      <defs>
+       <path id="trains-LinLibertineOI-75" d="M 3238 2253  C 3258 2362 3322 2560 3322 2637  C 3322 2746 3258 2810 3053 2810  C 2810 2810 2822 2528 2758 2285  L 2573 1581  C 2099 774 1786 320 1466 320  C 1350 320 1274 384 1274 557  C 1274 659 1286 794 1331 966  L 1606 2010  C 1658 2214 1741 2477 1741 2598  C 1741 2720 1702 2810 1510 2810  C 1203 2810 838 2592 544 2214  C 563 2157 602 2106 691 2106  C 858 2298 1069 2426 1133 2426  C 1178 2426 1197 2394 1197 2317  C 1197 2259 1158 2118 1114 1952  L 832 877  C 787 710 768 570 768 448  C 768 83 973 -64 1197 -64  C 1696 -64 2016 333 2470 998  L 2490 986  L 2419 736  C 2362 531 2310 269 2310 147  C 2310 26 2355 -64 2547 -64  C 2854 -64 3142 154 3437 531  C 3418 589 3379 640 3290 640  C 3123 448 2938 320 2874 320  C 2829 320 2810 352 2810 429  C 2810 486 2842 627 2880 794  L 3238 2253  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#trains-LinLibertineOI-75" transform="translate(0 0.09375)" />
+     </g>
+    </g>
+   </g>
+   <g id="trains-line2d_11">
+    <path d="M 35.676328 85.337218  L 41.910128 85.162017  L 48.143928 84.811624  L 54.377728 84.286094  L 60.611528 83.585587  L 66.845327 82.710478  L 73.079127 81.661481  L 79.312927 80.439822  L 85.546727 79.047426  L 91.780527 77.487153  L 98.014327 75.763037  L 104.248127 73.880565  L 110.481927 71.846957  L 116.715726 69.671453  L 122.949526 67.365596  L 129.183326 64.943491  L 135.417126 62.422024  L 141.650926 59.821029  L 147.884726 57.163372  L 154.118526 54.474943  L 160.352326 51.784527  L 166.586125 49.123544  L 172.819925 46.525638  L 179.053725 44.026121  L 185.287525 41.661264  L 191.521325 39.467458  L 197.755125 37.480264  L 203.988925 35.733389  L 210.222725 34.257641  L 216.456524 33.079899  L 222.690324 32.222178  L 228.924124 31.700827  L 235.157924 31.52591  L 241.391724 31.700827  L 247.625524 32.222178  L 253.859324 33.079899  L 260.093124 34.257641  L 266.326923 35.733389  L 272.560723 37.480264  L 278.794523 39.467458  L 285.028323 41.661264  L 291.262123 44.026121  L 297.495923 46.525638  L 303.729723 49.123544  L 309.963523 51.784527  L 316.197322 54.474943  L 322.431122 57.163372  L 328.664922 59.821029  L 334.898722 62.422024  L 341.132522 64.943491  L 347.366322 67.365596  L 353.600122 69.671453  L 359.833922 71.846957  L 366.067721 73.880565  L 372.301521 75.763037  L 378.535321 77.487153  L 384.769121 79.047426  L 391.002921 80.439822  L 397.236721 81.661481  L 403.470521 82.710478  L 409.704321 83.585587  L 415.93812 84.286094  L 422.17192 84.811624  L 428.40572 85.162017  L 434.63952 85.337218  " clip-path="url(#trains-p74ad4b08ff)" fill="none" stroke="#17365d" stroke-width="1.15" stroke-linecap="square" />
+   </g>
+   <g id="trains-line2d_12">
+    <path d="M 35.676328 85.337218  L 41.910128 85.162017  L 48.143928 84.811624  L 54.377728 84.286094  L 60.611528 83.585587  L 66.845327 82.710478  L 73.079127 81.661481  L 79.312927 80.439822  L 85.546727 79.047426  L 91.780527 77.487153  L 98.014327 75.763037  L 104.248127 73.880565  L 110.481927 71.846957  L 116.715726 69.671453  L 122.949526 67.365596  L 129.183326 64.943491  L 135.417126 62.422024  L 141.650926 59.821029  L 147.884726 57.163372  L 154.118526 54.474943  L 160.352326 51.784527  L 166.586125 49.123544  L 172.819925 46.525638  L 179.053725 44.026121  L 185.287525 41.661264  L 191.521325 39.467458  L 197.755125 37.480264  L 203.988925 35.733389  L 210.222725 34.257641  L 216.456524 33.079899  L 222.690324 32.222178  L 228.924124 31.700827  L 235.157924 31.52591  L 241.391724 31.700827  L 247.625524 32.222178  L 253.859324 33.079899  L 260.093124 34.257641  L 266.326923 35.733389  L 272.560723 37.480264  L 278.794523 39.467458  L 285.028323 41.661264  L 291.262123 44.026121  L 297.495923 46.525638  L 303.729723 49.123544  L 309.963523 51.784527  L 316.197322 54.474943  L 322.431122 57.163372  L 328.664922 59.821029  L 334.898722 62.422024  L 341.132522 64.943491  L 347.366322 67.365596  L 353.600122 69.671453  L 359.833922 71.846957  L 366.067721 73.880565  L 372.301521 75.763037  L 378.535321 77.487153  L 384.769121 79.047426  L 391.002921 80.439822  L 397.236721 81.661481  L 403.470521 82.710478  L 409.704321 83.585587  L 415.93812 84.286094  L 422.17192 84.811624  L 428.40572 85.162017  L 434.63952 85.337218  " clip-path="url(#trains-p74ad4b08ff)" fill="none" stroke-dasharray="4.625,2" stroke-dashoffset="0" stroke="#8e2a3f" stroke-width="1.25" />
+   </g>
+   <g id="trains-patch_3">
+    <path d="M 35.676328 92.871239  L 35.676328 15.019688  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="trains-patch_4">
+    <path d="M 35.676328 92.871239  L 434.63952 92.871239  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="trains-text_12">
+    
+    <g transform="translate(35.676328 12.019688) scale(0.1 -0.1)" fill="#1c1c1c">
+     <defs>
+      <path id="trains-LinLibertineO-73" d="M 307 883  C 333 570 352 269 352 0  C 416 13 480 19 512 19  C 557 19 595 19 640 6  C 813 -38 986 -64 1222 -64  C 1581 -64 2240 109 2240 742  C 2240 1178 1926 1434 1491 1594  C 1101 1734 851 1837 851 2189  C 851 2451 1082 2598 1299 2598  C 1440 2598 1811 2547 1894 2003  C 1933 1965 2061 1971 2099 2010  C 2118 2240 2131 2477 2138 2688  C 1939 2720 1632 2810 1299 2810  C 826 2810 397 2502 397 2093  C 397 1626 608 1427 1101 1222  C 1632 1005 1754 870 1754 595  C 1754 282 1446 147 1210 147  C 960 147 819 230 755 301  C 614 448 544 730 506 890  C 467 928 346 922 307 883  z " transform="scale(0.015625)" />
+      <path id="trains-LinLibertineO-74" d="M 275 2746  C 186 2746 160 2669 160 2618  L 160 2534  C 160 2502 166 2496 192 2496  L 570 2496  L 570 570  C 570 115 768 -64 1062 -64  C 1357 -64 1677 77 1926 358  C 1914 422 1875 461 1811 467  C 1645 339 1453 288 1286 288  C 1114 288 1075 480 1075 877  L 1075 2496  L 1741 2496  C 1805 2496 1894 2522 1894 2579  L 1894 2707  C 1894 2733 1875 2746 1843 2746  L 1075 2746  L 1075 2995  C 1075 3411 1101 3667 1101 3667  C 1101 3706 1082 3718 1050 3718  C 1018 3718 966 3693 909 3661  C 832 3622 768 3597 691 3571  C 614 3552 550 3526 550 3488  C 550 3411 570 3456 570 2746  L 275 2746  z " transform="scale(0.015625)" />
+      <path id="trains-LinLibertineO-65" d="M 794 1805  C 915 2528 1363 2586 1517 2586  C 1760 2586 2048 2451 2048 1914  C 2048 1856 2022 1824 1952 1824  L 794 1805  z M 2470 595  C 2234 352 2048 250 1677 250  C 1446 250 1178 384 979 710  C 851 922 774 1216 774 1587  L 2477 1574  C 2554 1574 2598 1613 2598 1683  C 2598 2221 2406 2797 1517 2797  C 960 2797 237 2266 237 1293  C 237 934 326 589 538 346  C 755 90 1056 -64 1517 -64  C 2003 -64 2349 160 2605 493  C 2586 557 2547 589 2470 595  z " transform="scale(0.015625)" />
+      <path id="trains-LinLibertineO-61" d="M 1875 1491  L 1875 646  C 1875 563 1837 518 1786 480  C 1619 346 1402 198 1222 198  C 902 198 762 454 762 653  C 762 941 896 1235 1370 1357  L 1875 1491  z M 1875 307  C 1914 109 1978 -64 2304 -64  C 2547 -64 2778 45 2912 173  C 2899 250 2874 301 2803 346  C 2752 301 2643 243 2566 243  C 2381 243 2374 493 2374 787  L 2374 1728  C 2374 2637 1875 2810 1408 2810  C 883 2810 352 2464 352 2099  C 352 1946 429 1869 576 1869  C 762 1869 877 2003 877 2086  C 877 2131 870 2176 858 2202  C 851 2221 845 2259 845 2330  C 845 2528 1114 2598 1357 2598  C 1574 2598 1875 2490 1875 1766  C 1875 1722 1856 1696 1837 1690  L 1286 1555  C 672 1402 230 1062 230 627  C 230 102 589 -64 1037 -64  C 1254 -64 1453 -13 1734 205  L 1862 307  L 1875 307  z " transform="scale(0.015625)" />
+      <path id="trains-LinLibertineO-64" d="M 2208 794  C 2208 672 2195 621 2106 544  C 1869 339 1664 237 1504 237  C 1158 237 800 614 800 1414  C 800 1875 890 2131 986 2266  C 1184 2566 1453 2586 1581 2586  C 1811 2586 1971 2502 2099 2355  C 2189 2253 2208 2208 2208 2010  L 2208 794  z M 2138 320  C 2163 346 2227 358 2234 314  C 2246 154 2304 -64 2304 -64  C 2355 -83 2387 -83 2426 -64  C 2566 51 2790 147 3181 192  C 3219 230 3219 326 3181 365  C 2771 397 2714 518 2714 832  L 2714 3731  C 2714 4147 2739 4403 2739 4403  C 2739 4448 2714 4467 2656 4467  C 2496 4403 2016 4314 1760 4294  C 1747 4243 1760 4141 1798 4102  C 2131 4083 2208 4115 2208 3578  L 2208 2758  C 2208 2714 2195 2701 2150 2701  C 2125 2701 1862 2810 1651 2810  C 1229 2810 947 2669 691 2426  C 416 2150 250 1773 250 1299  C 250 512 646 -64 1338 -64  C 1587 -64 1824 64 2138 320  z " transform="scale(0.015625)" />
+      <path id="trains-LinLibertineO-79" d="M 1306 -1024  C 1402 -851 1485 -666 1568 -474  C 2080 762 2362 1414 2701 2138  C 2822 2406 2918 2509 3219 2547  C 3258 2586 3258 2720 3219 2758  C 3091 2752 2944 2746 2765 2746  C 2573 2746 2374 2752 2182 2758  C 2144 2720 2144 2586 2182 2547  C 2381 2528 2592 2490 2490 2259  L 1850 794  C 1805 685 1754 672 1696 800  L 1133 2131  C 1018 2400 986 2515 1344 2547  C 1382 2586 1382 2720 1344 2758  C 1107 2752 851 2746 621 2746  C 403 2746 230 2752 102 2758  C 64 2720 64 2586 102 2547  C 352 2515 435 2458 602 2067  L 1331 384  C 1382 250 1485 -38 1421 -218  C 1344 -435 1267 -608 1171 -806  C 1101 -934 1011 -992 851 -992  C 762 -992 736 -973 666 -973  C 480 -973 384 -1165 384 -1248  C 384 -1382 512 -1485 685 -1485  C 819 -1485 1075 -1434 1306 -1024  z " transform="scale(0.015625)" />
+      <path id="trains-LinLibertineO-5f" d="M 3046 -704  L 64 -704  C 13 -755 13 -934 64 -986  L 3046 -986  C 3098 -934 3098 -755 3046 -704  z " transform="scale(0.015625)" />
+      <path id="trains-LinLibertineO-72" d="M 1126 2291  C 1114 2547 1101 2707 1075 2778  C 1056 2803 1050 2829 998 2829  C 819 2758 653 2701 211 2643  C 198 2605 211 2502 224 2464  C 570 2432 640 2400 640 2029  L 640 781  C 640 250 563 224 166 198  C 128 160 128 26 166 -13  C 390 -6 640 0 896 0  C 1152 0 1446 -6 1670 -13  C 1709 26 1709 160 1670 198  C 1222 230 1146 250 1146 781  L 1146 1670  C 1146 1837 1222 1984 1299 2099  C 1370 2202 1517 2413 1594 2413  C 1651 2413 1709 2394 1754 2330  C 1805 2266 1875 2182 1990 2182  C 2144 2182 2291 2342 2291 2502  C 2291 2624 2176 2810 1907 2810  C 1606 2810 1344 2528 1197 2278  C 1158 2208 1126 2259 1126 2291  z " transform="scale(0.015625)" />
+      <path id="trains-LinLibertineO-69" d="M 576 3834  C 576 3667 730 3501 883 3501  C 1062 3501 1216 3667 1216 3808  C 1216 3962 1082 4141 909 4141  C 755 4141 576 3987 576 3834  z M 1158 781  L 1158 2054  C 1158 2374 1184 2784 1184 2784  C 1184 2810 1152 2829 1101 2829  C 915 2758 666 2701 224 2643  C 211 2605 224 2502 237 2464  C 582 2426 653 2394 653 2029  L 653 781  C 653 250 582 230 192 198  C 154 160 154 26 192 -13  C 403 -6 653 0 909 0  C 1165 0 1408 -6 1619 -13  C 1658 26 1658 160 1619 198  C 1229 224 1158 250 1158 781  z " transform="scale(0.015625)" />
+      <path id="trains-LinLibertineO-6e" d="M 1178 2291  C 1133 2246 1101 2227 1101 2291  C 1094 2464 1075 2707 1050 2778  C 1030 2803 1024 2829 973 2829  C 794 2758 627 2701 186 2643  C 173 2605 186 2502 198 2464  C 544 2432 614 2400 614 2029  L 614 781  C 614 256 550 230 166 198  C 128 160 128 26 166 -13  C 358 -6 614 0 870 0  C 1126 0 1318 -6 1510 -13  C 1549 26 1549 160 1510 198  C 1184 230 1120 256 1120 781  L 1120 1830  C 1120 1965 1178 2042 1229 2099  C 1472 2336 1760 2477 2010 2477  C 2138 2477 2272 2394 2349 2246  C 2413 2118 2426 1946 2426 1754  L 2426 781  C 2426 256 2362 230 2029 198  C 1997 160 1997 26 2029 -13  C 2221 -6 2426 0 2682 0  C 2938 0 3168 -6 3360 -13  C 3392 26 3392 160 3360 198  C 3002 230 2931 256 2931 781  L 2931 1734  C 2931 2086 2906 2394 2758 2592  C 2650 2733 2451 2810 2227 2810  C 1914 2810 1555 2726 1178 2291  z " transform="scale(0.015625)" />
+     </defs>
+     <use xlink:href="#trains-LinLibertineO-73" />
+     <use xlink:href="#trains-LinLibertineO-74" transform="translate(38.999985 0)" />
+     <use xlink:href="#trains-LinLibertineO-65" transform="translate(70.599976 0)" />
+     <use xlink:href="#trains-LinLibertineO-61" transform="translate(115.299973 0)" />
+     <use xlink:href="#trains-LinLibertineO-64" transform="translate(160.999969 0)" />
+     <use xlink:href="#trains-LinLibertineO-79" transform="translate(211.59996 0)" />
+     <use xlink:href="#trains-LinLibertineO-5f" transform="translate(263.099945 0)" />
+     <use xlink:href="#trains-LinLibertineO-74" transform="translate(311.699936 0)" />
+     <use xlink:href="#trains-LinLibertineO-72" transform="translate(343.299927 0)" />
+     <use xlink:href="#trains-LinLibertineO-61" transform="translate(380.499924 0)" />
+     <use xlink:href="#trains-LinLibertineO-69" transform="translate(426.199921 0)" />
+     <use xlink:href="#trains-LinLibertineO-6e" transform="translate(453.299911 0)" />
+    </g>
+   </g>
+   <g id="trains-text_13">
+    
+    <g transform="translate(395.75952 12.019688) scale(0.09 -0.09)" fill="#1c1c1c">
+     <defs>
+      <path id="trains-LinLibertineO-50" d="M 1210 3546  C 1210 3731 1306 3955 1766 3955  C 2208 3955 2650 3808 2650 2995  C 2650 2304 2317 2022 1696 2022  C 1536 2022 1280 2035 1210 2054  L 1210 3546  z M 666 3347  L 666 781  C 666 250 557 218 109 198  C 70 160 70 26 109 -13  C 397 -6 710 0 941 0  C 1165 0 1542 -6 1862 -13  C 1901 26 1901 160 1862 198  C 1363 224 1210 250 1210 781  L 1210 1869  C 1350 1824 1504 1805 1728 1805  C 2893 1805 3245 2566 3245 3110  C 3245 3488 2995 4173 1811 4173  C 1562 4173 1190 4128 934 4128  C 698 4128 365 4134 109 4141  C 70 4102 70 3968 109 3930  C 557 3910 666 3878 666 3347  z " transform="scale(0.015625)" />
+      <path id="trains-LinLibertineO-6f" d="M 262 1312  C 262 659 698 -64 1606 -64  C 2016 -64 2323 77 2541 294  C 2829 570 2963 973 2963 1370  C 2963 2035 2598 2810 1619 2810  C 1197 2810 845 2637 614 2362  C 384 2086 262 1715 262 1312  z M 1523 2586  C 2074 2586 2413 2086 2413 1165  C 2413 358 1997 160 1696 160  C 1030 160 813 966 813 1459  C 813 2016 947 2586 1523 2586  z " transform="scale(0.015625)" />
+      <path id="trains-LinLibertineO-20" transform="scale(0.015625)" />
+      <path id="trains-LinLibertineOI-78" d="M 1376 1978  L 1600 1344  L 1005 467  C 934 365 870 346 826 346  C 774 346 704 358 653 384  C 595 410 531 422 467 422  C 326 422 224 320 224 179  C 224 13 448 -64 595 -64  C 813 -64 966 32 1248 435  L 1690 1069  L 1939 294  C 2016 38 2086 -64 2304 -64  C 2528 -64 2810 58 3008 390  C 2982 448 2925 499 2854 512  C 2688 301 2605 250 2534 250  C 2477 250 2432 326 2381 486  L 2035 1517  L 2522 2234  C 2618 2381 2778 2406 2822 2406  C 2874 2406 2957 2387 3014 2342  C 3059 2304 3162 2278 3226 2278  C 3315 2278 3430 2406 3430 2554  C 3430 2714 3258 2810 3110 2810  C 2790 2810 2579 2694 2266 2246  L 1946 1786  L 1766 2349  C 1658 2682 1587 2810 1427 2810  C 1274 2810 806 2541 582 2374  C 589 2304 614 2227 666 2176  C 742 2214 954 2317 1082 2317  C 1165 2317 1229 2298 1261 2246  C 1293 2195 1331 2086 1376 1978  z " transform="scale(0.015625)" />
+     </defs>
+     <use xlink:href="#trains-LinLibertineO-50" transform="translate(0 0.796875)" />
+     <use xlink:href="#trains-LinLibertineO-6f" transform="translate(54.099991 0.796875)" />
+     <use xlink:href="#trains-LinLibertineO-73" transform="translate(104.499985 0.796875)" />
+     <use xlink:href="#trains-LinLibertineO-69" transform="translate(143.499969 0.796875)" />
+     <use xlink:href="#trains-LinLibertineO-74" transform="translate(170.59996 0.796875)" />
+     <use xlink:href="#trains-LinLibertineO-69" transform="translate(202.199951 0.796875)" />
+     <use xlink:href="#trains-LinLibertineO-6f" transform="translate(229.299942 0.796875)" />
+     <use xlink:href="#trains-LinLibertineO-6e" transform="translate(279.699936 0.796875)" />
+     <use xlink:href="#trains-LinLibertineO-20" transform="translate(333.899933 0.796875)" />
+     <use xlink:href="#trains-LinLibertineO-20" transform="translate(358.899918 0.796875)" />
+     <use xlink:href="#trains-LinLibertineOI-78" transform="translate(383.899902 0.796875)" />
+    </g>
+   </g>
+  </g>
+  <g id="trains-axes_2">
+   <g id="trains-patch_5">
+    <path d="M 35.676328 201.591239  L 434.63952 201.591239  L 434.63952 123.739688  L 35.676328 123.739688  L 35.676328 201.591239  z " fill="none" />
+   </g>
+   <g id="trains-matplotlib.axis_3">
+    <g id="trains-xtick_8">
+     <g id="trains-line2d_13">
+      <g>
+       <use xlink:href="#trains-m86321b823c" x="71.249885" y="201.591239" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="trains-text_14">
+      
+      <g transform="translate(63.599885 214.372958) scale(0.09 -0.09)" fill="#1c1c1c">
+       <use xlink:href="#trains-LinLibertineO-2212" transform="translate(0 0.90625)" />
+       <use xlink:href="#trains-LinLibertineO-31" transform="translate(54.999985 0.90625)" />
+       <use xlink:href="#trains-LinLibertineO-2e" transform="translate(101.499969 0.90625)" />
+       <use xlink:href="#trains-LinLibertineO-35" transform="translate(123.499954 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="trains-xtick_9">
+     <g id="trains-line2d_14">
+      <g>
+       <use xlink:href="#trains-m86321b823c" x="125.885898" y="201.591239" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="trains-text_15">
+      
+      <g transform="translate(118.235898 214.372958) scale(0.09 -0.09)" fill="#1c1c1c">
+       <use xlink:href="#trains-LinLibertineO-2212" />
+       <use xlink:href="#trains-LinLibertineO-31" transform="translate(54.999985 0)" />
+       <use xlink:href="#trains-LinLibertineO-2e" transform="translate(101.499969 0)" />
+       <use xlink:href="#trains-LinLibertineO-30" transform="translate(123.499954 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="trains-xtick_10">
+     <g id="trains-line2d_15">
+      <g>
+       <use xlink:href="#trains-m86321b823c" x="180.521911" y="201.591239" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="trains-text_16">
+      
+      <g transform="translate(172.871911 214.372958) scale(0.09 -0.09)" fill="#1c1c1c">
+       <use xlink:href="#trains-LinLibertineO-2212" transform="translate(0 0.90625)" />
+       <use xlink:href="#trains-LinLibertineO-30" transform="translate(54.999985 0.90625)" />
+       <use xlink:href="#trains-LinLibertineO-2e" transform="translate(101.499969 0.90625)" />
+       <use xlink:href="#trains-LinLibertineO-35" transform="translate(123.499954 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="trains-xtick_11">
+     <g id="trains-line2d_16">
+      <g>
+       <use xlink:href="#trains-m86321b823c" x="235.157924" y="201.591239" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="trains-text_17">
+      
+      <g transform="translate(229.982924 214.372958) scale(0.09 -0.09)" fill="#1c1c1c">
+       <use xlink:href="#trains-LinLibertineO-30" />
+       <use xlink:href="#trains-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#trains-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="trains-xtick_12">
+     <g id="trains-line2d_17">
+      <g>
+       <use xlink:href="#trains-m86321b823c" x="289.793937" y="201.591239" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="trains-text_18">
+      
+      <g transform="translate(284.618937 214.372958) scale(0.09 -0.09)" fill="#1c1c1c">
+       <use xlink:href="#trains-LinLibertineO-30" transform="translate(0 0.90625)" />
+       <use xlink:href="#trains-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#trains-LinLibertineO-35" transform="translate(68.499969 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="trains-xtick_13">
+     <g id="trains-line2d_18">
+      <g>
+       <use xlink:href="#trains-m86321b823c" x="344.42995" y="201.591239" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="trains-text_19">
+      
+      <g transform="translate(339.25495 214.372958) scale(0.09 -0.09)" fill="#1c1c1c">
+       <use xlink:href="#trains-LinLibertineO-31" />
+       <use xlink:href="#trains-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#trains-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="trains-xtick_14">
+     <g id="trains-line2d_19">
+      <g>
+       <use xlink:href="#trains-m86321b823c" x="399.065963" y="201.591239" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="trains-text_20">
+      
+      <g transform="translate(393.890963 214.372958) scale(0.09 -0.09)" fill="#1c1c1c">
+       <use xlink:href="#trains-LinLibertineO-31" transform="translate(0 0.90625)" />
+       <use xlink:href="#trains-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#trains-LinLibertineO-35" transform="translate(68.499969 0.90625)" />
+      </g>
+     </g>
+    </g>
+   </g>
+   <g id="trains-matplotlib.axis_4">
+    <g id="trains-ytick_4">
+     <g id="trains-line2d_20">
+      <g>
+       <use xlink:href="#trains-m0d1e5c4bb6" x="35.676328" y="194.079118" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="trains-text_21">
+      
+      <g transform="translate(18.826328 197.219977) scale(0.09 -0.09)" fill="#1c1c1c">
+       <use xlink:href="#trains-LinLibertineO-30" />
+       <use xlink:href="#trains-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#trains-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="trains-ytick_5">
+     <g id="trains-line2d_21">
+      <g>
+       <use xlink:href="#trains-m0d1e5c4bb6" x="35.676328" y="167.162514" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="trains-text_22">
+      
+      <g transform="translate(18.826328 170.303373) scale(0.09 -0.09)" fill="#1c1c1c">
+       <use xlink:href="#trains-LinLibertineO-30" transform="translate(0 0.90625)" />
+       <use xlink:href="#trains-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#trains-LinLibertineO-35" transform="translate(68.499969 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="trains-ytick_6">
+     <g id="trains-line2d_22">
+      <g>
+       <use xlink:href="#trains-m0d1e5c4bb6" x="35.676328" y="140.24591" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="trains-text_23">
+      
+      <g transform="translate(18.826328 143.386769) scale(0.09 -0.09)" fill="#1c1c1c">
+       <use xlink:href="#trains-LinLibertineO-31" />
+       <use xlink:href="#trains-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#trains-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="trains-text_24">
+     
+     <g transform="translate(12.368672 165.447963) rotate(-90) scale(0.105 -0.105)" fill="#1c1c1c">
+      <use xlink:href="#trains-LinLibertineOI-75" transform="translate(0 0.09375)" />
+     </g>
+    </g>
+   </g>
+   <g id="trains-line2d_23">
+    <path d="M 35.676328 185.085016  L 41.910128 184.909815  L 48.143928 184.559423  L 54.377728 184.033892  L 60.611528 183.333386  L 66.845327 182.458277  L 73.079127 181.40928  L 79.312927 180.18762  L 85.546727 178.795225  L 91.780527 177.234951  L 98.014327 175.510836  L 104.248127 173.628364  L 110.481927 171.594756  L 116.715726 169.419252  L 122.949526 167.113395  L 129.183326 164.69129  L 135.417126 162.169823  L 141.650926 159.568828  L 147.884726 156.91117  L 154.118526 154.222741  L 160.352326 151.532326  L 166.586125 148.871343  L 172.819925 146.273437  L 179.053725 143.773919  L 185.287525 141.409062  L 191.521325 139.215257  L 197.755125 137.228062  L 203.988925 135.481188  L 210.222725 134.005439  L 216.456524 132.827697  L 222.690324 131.969977  L 228.924124 131.448625  L 235.157924 131.273709  L 241.391724 131.448625  L 247.625524 131.969977  L 253.859324 132.827697  L 260.093124 134.005439  L 266.326923 135.481188  L 272.560723 137.228062  L 278.794523 139.215257  L 285.028323 141.409062  L 291.262123 143.773919  L 297.495923 146.273437  L 303.729723 148.871343  L 309.963523 151.532326  L 316.197322 154.222741  L 322.431122 156.91117  L 328.664922 159.568828  L 334.898722 162.169823  L 341.132522 164.69129  L 347.366322 167.113395  L 353.600122 169.419252  L 359.833922 171.594756  L 366.067721 173.628364  L 372.301521 175.510836  L 378.535321 177.234951  L 384.769121 178.795225  L 391.002921 180.18762  L 397.236721 181.40928  L 403.470521 182.458277  L 409.704321 183.333386  L 415.93812 184.033892  L 422.17192 184.559423  L 428.40572 184.909815  L 434.63952 185.085016  " clip-path="url(#trains-pd0f24e4434)" fill="none" stroke="#17365d" stroke-width="1.15" stroke-linecap="square" />
+   </g>
+   <g id="trains-line2d_24">
+    <path d="M 35.676328 160.802529  L 41.910128 163.368725  L 48.143928 165.845677  L 54.377728 168.214953  L 60.611528 170.461004  L 66.845327 172.57096  L 73.079127 174.534398  L 79.312927 176.343064  L 85.546727 177.990592  L 91.780527 179.472213  L 98.014327 180.784479  L 104.248127 181.924999  L 110.481927 182.892205  L 116.715726 183.685134  L 122.949526 184.303251  L 129.183326 184.746296  L 135.417126 185.014169  L 141.650926 185.106843  L 147.884726 185.024316  L 154.118526 184.76659  L 160.352326 184.333689  L 166.586125 183.725707  L 172.819925 182.942892  L 179.053725 181.985759  L 185.287525 180.855241  L 191.521325 179.552866  L 197.755125 178.080971  L 203.988925 176.442937  L 210.222725 174.643446  L 216.456524 172.688767  L 222.690324 170.587034  L 228.924124 168.34854  L 235.157924 165.986003  L 241.391724 163.514814  L 247.625524 160.953231  L 253.859324 158.322511  L 260.093124 155.646952  L 266.326923 152.953833  L 272.560723 150.273219  L 278.794523 147.63764  L 285.028323 145.081603  L 291.262123 142.640969  L 297.495923 140.352178  L 303.729723 138.251353  L 309.963523 136.373313  L 316.197322 134.750529  L 322.431122 133.412081  L 328.664922 132.382669  L 334.898722 131.681727  L 341.132522 131.322707  L 347.366322 131.312568  L 353.600122 131.651506  L 359.833922 132.332951  L 366.067721 133.343814  L 372.301521 134.66499  L 378.535321 136.272061  L 384.769121 138.136176  L 391.002921 140.225029  L 397.236721 142.503911  L 403.470521 144.936746  L 409.704321 147.487087  L 415.93812 150.119017  L 422.17192 152.797931  L 428.40572 155.491171  L 434.63952 158.168519  " clip-path="url(#trains-pd0f24e4434)" fill="none" stroke-dasharray="4.625,2" stroke-dashoffset="0" stroke="#8e2a3f" stroke-width="1.25" />
+   </g>
+   <g id="trains-patch_6">
+    <path d="M 35.676328 201.591239  L 35.676328 123.739688  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="trains-patch_7">
+    <path d="M 35.676328 201.591239  L 434.63952 201.591239  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="trains-text_25">
+    
+    <g transform="translate(35.676328 120.739688) scale(0.1 -0.1)" fill="#1c1c1c">
+     <defs>
+      <path id="trains-LinLibertineO-63" d="M 2547 582  C 2522 640 2470 666 2413 672  C 2195 390 1920 250 1645 250  C 1178 250 787 723 787 1472  C 787 2176 1094 2598 1517 2598  C 1894 2598 1946 2374 1971 2150  C 1990 1978 2080 1920 2214 1920  C 2349 1920 2528 2003 2528 2202  C 2528 2554 2163 2810 1549 2810  C 915 2810 237 2240 237 1331  C 237 506 698 -64 1504 -64  C 1888 -64 2227 58 2547 582  z " transform="scale(0.015625)" />
+      <path id="trains-LinLibertineO-6c" d="M 608 781  C 608 250 538 218 147 198  C 109 160 109 26 147 -13  C 371 -6 608 0 864 0  C 1120 0 1363 -6 1574 -13  C 1613 26 1613 160 1574 198  C 1184 218 1114 250 1114 781  L 1114 3731  C 1114 4147 1139 4403 1139 4403  C 1139 4448 1114 4467 1056 4467  C 896 4403 416 4314 160 4294  C 147 4243 160 4141 198 4102  C 570 4077 608 4058 608 3578  L 608 781  z " transform="scale(0.015625)" />
+     </defs>
+     <use xlink:href="#trains-LinLibertineO-63" />
+     <use xlink:href="#trains-LinLibertineO-6e" transform="translate(42.799988 0)" />
+     <use xlink:href="#trains-LinLibertineO-6f" transform="translate(96.999985 0)" />
+     <use xlink:href="#trains-LinLibertineO-69" transform="translate(147.399979 0)" />
+     <use xlink:href="#trains-LinLibertineO-64" transform="translate(174.499969 0)" />
+     <use xlink:href="#trains-LinLibertineO-61" transform="translate(225.09996 0)" />
+     <use xlink:href="#trains-LinLibertineO-6c" transform="translate(270.799957 0)" />
+    </g>
+   </g>
+   <g id="trains-text_26">
+    
+    <g transform="translate(395.75952 120.739688) scale(0.09 -0.09)" fill="#1c1c1c">
+     <use xlink:href="#trains-LinLibertineO-50" transform="translate(0 0.796875)" />
+     <use xlink:href="#trains-LinLibertineO-6f" transform="translate(54.099991 0.796875)" />
+     <use xlink:href="#trains-LinLibertineO-73" transform="translate(104.499985 0.796875)" />
+     <use xlink:href="#trains-LinLibertineO-69" transform="translate(143.499969 0.796875)" />
+     <use xlink:href="#trains-LinLibertineO-74" transform="translate(170.59996 0.796875)" />
+     <use xlink:href="#trains-LinLibertineO-69" transform="translate(202.199951 0.796875)" />
+     <use xlink:href="#trains-LinLibertineO-6f" transform="translate(229.299942 0.796875)" />
+     <use xlink:href="#trains-LinLibertineO-6e" transform="translate(279.699936 0.796875)" />
+     <use xlink:href="#trains-LinLibertineO-20" transform="translate(333.899933 0.796875)" />
+     <use xlink:href="#trains-LinLibertineO-20" transform="translate(358.899918 0.796875)" />
+     <use xlink:href="#trains-LinLibertineOI-78" transform="translate(383.899902 0.796875)" />
+    </g>
+   </g>
+  </g>
+  <g id="trains-axes_3">
+   <g id="trains-patch_8">
+    <path d="M 35.676328 310.311239  L 434.63952 310.311239  L 434.63952 232.459688  L 35.676328 232.459688  L 35.676328 310.311239  z " fill="none" />
+   </g>
+   <g id="trains-matplotlib.axis_5">
+    <g id="trains-xtick_15">
+     <g id="trains-line2d_25">
+      <g>
+       <use xlink:href="#trains-m86321b823c" x="71.249885" y="310.311239" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="trains-text_27">
+      
+      <g transform="translate(63.599885 323.092958) scale(0.09 -0.09)" fill="#1c1c1c">
+       <use xlink:href="#trains-LinLibertineO-2212" transform="translate(0 0.90625)" />
+       <use xlink:href="#trains-LinLibertineO-31" transform="translate(54.999985 0.90625)" />
+       <use xlink:href="#trains-LinLibertineO-2e" transform="translate(101.499969 0.90625)" />
+       <use xlink:href="#trains-LinLibertineO-35" transform="translate(123.499954 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="trains-xtick_16">
+     <g id="trains-line2d_26">
+      <g>
+       <use xlink:href="#trains-m86321b823c" x="125.885898" y="310.311239" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="trains-text_28">
+      
+      <g transform="translate(118.235898 323.092958) scale(0.09 -0.09)" fill="#1c1c1c">
+       <use xlink:href="#trains-LinLibertineO-2212" />
+       <use xlink:href="#trains-LinLibertineO-31" transform="translate(54.999985 0)" />
+       <use xlink:href="#trains-LinLibertineO-2e" transform="translate(101.499969 0)" />
+       <use xlink:href="#trains-LinLibertineO-30" transform="translate(123.499954 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="trains-xtick_17">
+     <g id="trains-line2d_27">
+      <g>
+       <use xlink:href="#trains-m86321b823c" x="180.521911" y="310.311239" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="trains-text_29">
+      
+      <g transform="translate(172.871911 323.092958) scale(0.09 -0.09)" fill="#1c1c1c">
+       <use xlink:href="#trains-LinLibertineO-2212" transform="translate(0 0.90625)" />
+       <use xlink:href="#trains-LinLibertineO-30" transform="translate(54.999985 0.90625)" />
+       <use xlink:href="#trains-LinLibertineO-2e" transform="translate(101.499969 0.90625)" />
+       <use xlink:href="#trains-LinLibertineO-35" transform="translate(123.499954 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="trains-xtick_18">
+     <g id="trains-line2d_28">
+      <g>
+       <use xlink:href="#trains-m86321b823c" x="235.157924" y="310.311239" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="trains-text_30">
+      
+      <g transform="translate(229.982924 323.092958) scale(0.09 -0.09)" fill="#1c1c1c">
+       <use xlink:href="#trains-LinLibertineO-30" />
+       <use xlink:href="#trains-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#trains-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="trains-xtick_19">
+     <g id="trains-line2d_29">
+      <g>
+       <use xlink:href="#trains-m86321b823c" x="289.793937" y="310.311239" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="trains-text_31">
+      
+      <g transform="translate(284.618937 323.092958) scale(0.09 -0.09)" fill="#1c1c1c">
+       <use xlink:href="#trains-LinLibertineO-30" transform="translate(0 0.90625)" />
+       <use xlink:href="#trains-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#trains-LinLibertineO-35" transform="translate(68.499969 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="trains-xtick_20">
+     <g id="trains-line2d_30">
+      <g>
+       <use xlink:href="#trains-m86321b823c" x="344.42995" y="310.311239" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="trains-text_32">
+      
+      <g transform="translate(339.25495 323.092958) scale(0.09 -0.09)" fill="#1c1c1c">
+       <use xlink:href="#trains-LinLibertineO-31" />
+       <use xlink:href="#trains-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#trains-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="trains-xtick_21">
+     <g id="trains-line2d_31">
+      <g>
+       <use xlink:href="#trains-m86321b823c" x="399.065963" y="310.311239" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="trains-text_33">
+      
+      <g transform="translate(393.890963 323.092958) scale(0.09 -0.09)" fill="#1c1c1c">
+       <use xlink:href="#trains-LinLibertineO-31" transform="translate(0 0.90625)" />
+       <use xlink:href="#trains-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#trains-LinLibertineO-35" transform="translate(68.499969 0.90625)" />
+      </g>
+     </g>
+    </g>
+   </g>
+   <g id="trains-matplotlib.axis_6">
+    <g id="trains-ytick_7">
+     <g id="trains-line2d_32">
+      <g>
+       <use xlink:href="#trains-m0d1e5c4bb6" x="35.676328" y="302.799118" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="trains-text_34">
+      
+      <g transform="translate(18.826328 305.939977) scale(0.09 -0.09)" fill="#1c1c1c">
+       <use xlink:href="#trains-LinLibertineO-30" />
+       <use xlink:href="#trains-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#trains-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="trains-ytick_8">
+     <g id="trains-line2d_33">
+      <g>
+       <use xlink:href="#trains-m0d1e5c4bb6" x="35.676328" y="275.882514" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="trains-text_35">
+      
+      <g transform="translate(18.826328 279.023373) scale(0.09 -0.09)" fill="#1c1c1c">
+       <use xlink:href="#trains-LinLibertineO-30" transform="translate(0 0.90625)" />
+       <use xlink:href="#trains-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#trains-LinLibertineO-35" transform="translate(68.499969 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="trains-ytick_9">
+     <g id="trains-line2d_34">
+      <g>
+       <use xlink:href="#trains-m0d1e5c4bb6" x="35.676328" y="248.96591" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="trains-text_36">
+      
+      <g transform="translate(18.826328 252.106769) scale(0.09 -0.09)" fill="#1c1c1c">
+       <use xlink:href="#trains-LinLibertineO-31" />
+       <use xlink:href="#trains-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#trains-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="trains-text_37">
+     
+     <g transform="translate(12.368672 274.167963) rotate(-90) scale(0.105 -0.105)" fill="#1c1c1c">
+      <use xlink:href="#trains-LinLibertineOI-75" transform="translate(0 0.09375)" />
+     </g>
+    </g>
+   </g>
+   <g id="trains-line2d_35">
+    <path d="M 35.676328 293.997894  L 41.910128 293.838056  L 48.143928 293.431867  L 54.377728 292.790418  L 60.611528 291.927662  L 66.845327 290.860817  L 73.079127 289.610816  L 79.312927 288.202338  L 85.546727 286.663021  L 91.780527 285.021692  L 98.014327 283.305749  L 104.248127 281.538105  L 110.481927 279.734353  L 116.715726 277.900842  L 122.949526 276.03427  L 129.183326 274.123119  L 135.417126 272.150877  L 141.650926 270.100599  L 147.884726 267.960013  L 154.118526 265.726206  L 160.352326 263.408959  L 166.586125 261.032005  L 172.819925 258.63191  L 179.053725 256.254744  L 185.287525 253.951174  L 191.521325 251.770937  L 197.755125 249.757802  L 203.988925 247.946004  L 210.222725 246.35883  L 216.456524 245.009547  L 222.690324 243.904344  L 228.924124 243.046499  L 235.157924 242.440696  L 241.391724 242.096362  L 247.625524 242.029106  L 253.859324 242.259757  L 260.093124 242.811027  L 266.326923 243.702414  L 272.560723 244.944355  L 278.794523 246.532895  L 285.028323 248.446092  L 291.262123 250.643074  L 297.495923 253.066156  L 303.729723 255.645825  L 309.963523 258.307827  L 316.197322 260.981149  L 322.431122 263.605506  L 328.664922 266.137022  L 334.898722 268.551144  L 341.132522 270.842352  L 347.366322 273.020827  L 353.600122 275.106818  L 359.833922 277.123817  L 366.067721 279.091829  L 372.301521 281.021929  L 378.535321 282.912967  L 384.769121 284.750816  L 391.002921 286.510037  L 397.236721 288.157393  L 403.470521 289.656349  L 409.704321 290.9716  L 415.93812 292.072809  L 422.17192 292.936998  L 428.40572 293.549435  L 434.63952 293.903202  " clip-path="url(#trains-p43c545840a)" fill="none" stroke="#17365d" stroke-width="1.15" stroke-linecap="square" />
+   </g>
+   <g id="trains-patch_9">
+    <path d="M 35.676328 310.311239  L 35.676328 232.459688  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="trains-patch_10">
+    <path d="M 35.676328 310.311239  L 434.63952 310.311239  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="trains-text_38">
+    
+    <g transform="translate(35.676328 229.459688) scale(0.1 -0.1)" fill="#1c1c1c">
+     <defs>
+      <path id="trains-LinLibertineO-75" d="M 1389 -64  C 1638 -64 1939 64 2253 320  C 2285 346 2342 358 2349 314  C 2362 147 2419 -64 2419 -64  C 2470 -83 2496 -83 2541 -64  C 2682 51 2906 147 3296 192  C 3334 230 3334 326 3296 365  C 2886 397 2829 518 2829 832  L 2829 2061  C 2829 2253 2854 2720 2854 2720  C 2854 2739 2835 2758 2803 2758  C 2771 2752 2675 2746 2579 2746  C 2374 2746 2144 2752 1926 2758  C 1888 2720 1888 2586 1926 2547  C 2240 2528 2323 2451 2323 2029  L 2323 794  C 2323 672 2310 621 2221 544  C 1984 339 1741 237 1581 237  C 1389 237 1069 326 1069 896  L 1069 2061  C 1069 2253 1094 2720 1094 2720  C 1094 2739 1075 2758 1043 2758  C 1011 2752 915 2746 819 2746  C 614 2746 384 2752 166 2758  C 128 2720 128 2586 166 2547  C 474 2522 563 2451 563 2035  L 563 806  C 563 365 755 -64 1389 -64  z " transform="scale(0.015625)" />
+      <path id="trains-LinLibertineO-62" d="M 1114 2323  C 1280 2470 1472 2528 1658 2528  C 2048 2528 2368 2054 2368 1434  C 2368 704 2074 154 1466 154  C 1267 154 1133 294 1005 454  L 1005 2054  C 1005 2189 1030 2246 1114 2323  z M 1069 2522  C 1024 2483 1005 2496 1005 2554  L 1005 3731  C 1005 4147 1030 4403 1030 4403  C 1030 4448 1005 4467 947 4467  C 787 4403 307 4314 51 4294  C 38 4243 51 4141 90 4102  C 422 4083 499 4115 499 3578  L 499 454  C 499 205 493 90 474 0  C 506 -51 538 -77 614 -77  C 653 -45 717 19 762 77  C 832 154 870 154 941 90  C 1082 -32 1274 -64 1504 -64  C 2157 -64 2918 531 2918 1549  C 2918 2330 2342 2810 1786 2810  C 1510 2810 1267 2701 1069 2522  z " transform="scale(0.015625)" />
+     </defs>
+     <use xlink:href="#trains-LinLibertineO-64" />
+     <use xlink:href="#trains-LinLibertineO-69" transform="translate(50.599991 0)" />
+     <use xlink:href="#trains-LinLibertineO-73" transform="translate(77.699982 0)" />
+     <use xlink:href="#trains-LinLibertineO-74" transform="translate(116.699966 0)" />
+     <use xlink:href="#trains-LinLibertineO-75" transform="translate(148.299957 0)" />
+     <use xlink:href="#trains-LinLibertineO-72" transform="translate(201.399948 0)" />
+     <use xlink:href="#trains-LinLibertineO-62" transform="translate(238.599945 0)" />
+     <use xlink:href="#trains-LinLibertineO-65" transform="translate(287.899933 0)" />
+     <use xlink:href="#trains-LinLibertineO-64" transform="translate(332.59993 0)" />
+     <use xlink:href="#trains-LinLibertineO-5f" transform="translate(383.199921 0)" />
+     <use xlink:href="#trains-LinLibertineO-74" transform="translate(431.799911 0)" />
+     <use xlink:href="#trains-LinLibertineO-72" transform="translate(463.399902 0)" />
+     <use xlink:href="#trains-LinLibertineO-61" transform="translate(500.599899 0)" />
+     <use xlink:href="#trains-LinLibertineO-69" transform="translate(546.299896 0)" />
+     <use xlink:href="#trains-LinLibertineO-6e" transform="translate(573.399887 0)" />
+    </g>
+   </g>
+   <g id="trains-text_39">
+    
+    <g transform="translate(395.75952 229.459688) scale(0.09 -0.09)" fill="#1c1c1c">
+     <use xlink:href="#trains-LinLibertineO-50" transform="translate(0 0.796875)" />
+     <use xlink:href="#trains-LinLibertineO-6f" transform="translate(54.099991 0.796875)" />
+     <use xlink:href="#trains-LinLibertineO-73" transform="translate(104.499985 0.796875)" />
+     <use xlink:href="#trains-LinLibertineO-69" transform="translate(143.499969 0.796875)" />
+     <use xlink:href="#trains-LinLibertineO-74" transform="translate(170.59996 0.796875)" />
+     <use xlink:href="#trains-LinLibertineO-69" transform="translate(202.199951 0.796875)" />
+     <use xlink:href="#trains-LinLibertineO-6f" transform="translate(229.299942 0.796875)" />
+     <use xlink:href="#trains-LinLibertineO-6e" transform="translate(279.699936 0.796875)" />
+     <use xlink:href="#trains-LinLibertineO-20" transform="translate(333.899933 0.796875)" />
+     <use xlink:href="#trains-LinLibertineO-20" transform="translate(358.899918 0.796875)" />
+     <use xlink:href="#trains-LinLibertineOI-78" transform="translate(383.899902 0.796875)" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="trains-p74ad4b08ff">
+   <rect x="35.676328" y="15.019688" width="398.963192" height="77.851551" />
+  </clipPath>
+  <clipPath id="trains-pd0f24e4434">
+   <rect x="35.676328" y="123.739688" width="398.963192" height="77.851551" />
+  </clipPath>
+  <clipPath id="trains-p43c545840a">
+   <rect x="35.676328" y="232.459688" width="398.963192" height="77.851551" />
+  </clipPath>
+ </defs>
+</svg>

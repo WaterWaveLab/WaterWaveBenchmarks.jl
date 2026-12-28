@@ -1,0 +1,7 @@
+# Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org)
+case,coord,field,value
+v_basin_symmetric,"(0, 0.25)",η,-5.650928356174258345612066e-03
+v_basin_symmetric,"(0.5, 0.25)",ψ,-7.506924035050092809468594e-04
+stoker_dambreak,"(-2, 1)",H,1.335548480513763295744701e+00
+stoker_dambreak,"(2, 1)",u,2.278536792288387419542589e+00
+isgn_solitary,"(1, 0)",η,2.124521910742054917304369e-01

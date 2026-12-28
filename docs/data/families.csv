@@ -1,0 +1,7 @@
+# Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org)
+title,method,mean,worst,wave
+Schrödinger packets,"ModifiedLawson(LawsonDP54(), 2)",1.004340086660854,1.0130768507906345,bound_state
+Random seas,"GeneralizedLawson(LawsonDP54(), 2)",1.0214283383472857,1.055994876675067,damped_turbulence
+Korteweg–de Vries,ETDRK43(),1.8577633892131953,4.752336062406525,disturbed_train
+Serre,LawsonDP54(),1.100031619245134,1.1243981921853656,serre_cnoidal
+Viscous fronts and falling film,"GeneralizedLawson(LawsonDP54(), 1)",1.175233410878552,1.4102740669410916,carried_bore

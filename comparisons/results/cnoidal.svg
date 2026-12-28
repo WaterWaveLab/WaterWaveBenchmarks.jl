@@ -1,0 +1,79 @@
+<!-- Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org) -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 500" width="850" height="500" role="img" aria-labelledby="title desc">
+<title id="title">Travelling Korteweg–de Vries train at time five</title>
+<desc id="desc">Both axes are logarithmic. The key gives the ratio of evaluations on 257 points to those on 65 points.</desc>
+<rect width="850" height="500" fill="white"/>
+<g font-family="STIX Two Text, DejaVu Serif, serif" fill="#1C1C1C" font-size="17">
+<text x="425" y="35" text-anchor="middle" font-size="21">Travelling train at time 5, relative error 10⁻⁶</text>
+<text x="342" y="480" text-anchor="middle">Grid points</text>
+<text transform="translate(24 249) rotate(-90)" text-anchor="middle">Nonlinear evaluations</text>
+<text x="615" y="122" font-size="16" fill="#5C6670">Ratio of calls, 257 to 65</text>
+<path d="M105 417.0 H580" stroke="#C7CDD4"/>
+<text x="96" y="423.0" text-anchor="end" font-size="15">3 000</text>
+<path d="M105 347.15513032914566 H580" stroke="#C7CDD4"/>
+<text x="96" y="353.15513032914566" text-anchor="end" font-size="15">10 000</text>
+<path d="M105 283.42243483542717 H580" stroke="#C7CDD4"/>
+<text x="96" y="289.42243483542717" text-anchor="end" font-size="15">30 000</text>
+<path d="M105 213.57756516457283 H580" stroke="#C7CDD4"/>
+<text x="96" y="219.57756516457283" text-anchor="end" font-size="15">100 000</text>
+<path d="M105 149.84486967085434 H580" stroke="#C7CDD4"/>
+<text x="96" y="155.84486967085434" text-anchor="end" font-size="15">300 000</text>
+<path d="M105 80.0 H580" stroke="#C7CDD4"/>
+<text x="96" y="86.0" text-anchor="end" font-size="15">1 000 000</text>
+<path d="M125.0 80 V417" stroke="#C7CDD4" stroke-dasharray="3 4"/>
+<text x="125.0" y="445" text-anchor="middle">65</text>
+<path d="M341.89267435613476 80 V417" stroke="#C7CDD4" stroke-dasharray="3 4"/>
+<text x="341.89267435613476" y="445" text-anchor="middle">129</text>
+<path d="M560.0 80 V417" stroke="#C7CDD4" stroke-dasharray="3 4"/>
+<text x="560.0" y="445" text-anchor="middle">257</text>
+<g fill="#17365D">
+<g fill="none" stroke="#17365D" stroke-width="2.3" stroke-dasharray="none">
+<polyline points="125.0,395.30089438502046 341.89267435613476,395.3008940006265 560.0,395.30089442659227"/><path d="M615 165 h42"/></g>
+<g transform="translate(636 165)"><path d="M0 0 L-5 -6 H5 Z"/></g>
+<text x="670" y="170">ETDRK43()</text>
+<text x="670" y="190" font-size="15" fill="#5C6670">1.0 ×</text>
+<g transform="translate(125.0 395.30089438502046) scale(1.0)"><title>65 points, 4361 calls</title><path d="M0 0 L-5 -6 H5 Z"/></g>
+<g transform="translate(341.89267435613476 395.3008940006265) scale(1.0)"><title>129 points, 4361 calls</title><path d="M0 0 L-5 -6 H5 Z"/></g>
+<g transform="translate(560.0 395.30089442659227) scale(1.0)"><title>257 points, 4361 calls</title><path d="M0 0 L-5 -6 H5 Z"/></g>
+</g>
+<g fill="#8E2A3F">
+<g fill="none" stroke="#8E2A3F" stroke-width="2.3" stroke-dasharray="8 5">
+<polyline points="125.0,397.8531823897451 341.89267435613476,397.85318221037915 560.0,397.8531819252751"/><path d="M615 224 h42"/></g>
+<g transform="translate(636 224)"><path d="M0 0 L-5 6 H5 Z"/></g>
+<text x="670" y="229">Krogstad43()</text>
+<text x="670" y="249" font-size="15" fill="#5C6670">1.0 ×</text>
+<g transform="translate(125.0 397.8531823897451) scale(1.0)"><title>65 points, 4173 calls</title><path d="M0 0 L-5 6 H5 Z"/></g>
+<g transform="translate(341.89267435613476 397.85318221037915) scale(1.0)"><title>129 points, 4173 calls</title><path d="M0 0 L-5 6 H5 Z"/></g>
+<g transform="translate(560.0 397.8531819252751) scale(1.0)"><title>257 points, 4173 calls</title><path d="M0 0 L-5 6 H5 Z"/></g>
+</g>
+<g fill="#007F86">
+<g fill="none" stroke="#007F86" stroke-width="2.3" stroke-dasharray="none">
+<polyline points="125.0,264.29104920421855 341.89267435613476,182.26538660645465 560.0,101.46174250038251"/><path d="M615 283 h42"/></g>
+<g transform="translate(636 283)"><circle r="4.5"/></g>
+<text x="670" y="288">LawsonDP54()</text>
+<text x="670" y="308" font-size="15" fill="#5C6670">16.56 ×</text>
+<g transform="translate(125.0 264.29104920421855) scale(1.0)"><title>65 points, 41720 calls</title><circle r="4.5"/></g>
+<g transform="translate(341.89267435613476 182.26538660645465) scale(1.0)"><title>129 points, 171558 calls</title><circle r="4.5"/></g>
+<g transform="translate(560.0 101.46174250038251) scale(0.55)"><title>257 points, 690766 calls</title><circle r="4.5"/></g>
+</g>
+<g fill="#B66A19">
+<g fill="none" stroke="#B66A19" stroke-width="2.3" stroke-dasharray="12 5 2 5">
+<polyline points="125.0,339.7467358624024 341.89267435613476,214.89422523000542 560.0,91.68931695096188"/><path d="M615 342 h42"/></g>
+<g transform="translate(636 342)"><path d="M0 -5 L5 0 L0 5 L-5 0 Z"/></g>
+<text x="670" y="347">LawsonRK43()</text>
+<text x="670" y="367" font-size="15" fill="#5C6670">71.95 ×</text>
+<g transform="translate(125.0 339.7467358624024) scale(1.0)"><title>65 points, 11362 calls</title><path d="M0 -5 L5 0 L0 5 L-5 0 Z"/></g>
+<g transform="translate(341.89267435613476 214.89422523000542) scale(1.0)"><title>129 points, 97756 calls</title><path d="M0 -5 L5 0 L0 5 L-5 0 Z"/></g>
+<g transform="translate(560.0 91.68931695096188) scale(0.55)"><title>257 points, 817505 calls</title><path d="M0 -5 L5 0 L0 5 L-5 0 Z"/></g>
+</g>
+<g fill="#6E4B9E">
+<g fill="none" stroke="#6E4B9E" stroke-width="2.3" stroke-dasharray="3 4">
+<polyline points="125.0,408.2461192372433 341.89267435613476,408.246119764429 560.0,408.24611938161223"/><path d="M615 401 h42"/></g>
+<g transform="translate(636 401)"><rect x="-3" y="-3" width="6" height="6"/></g>
+<text x="670" y="406">DingKang43()</text>
+<text x="670" y="426" font-size="15" fill="#5C6670">1.0 ×</text>
+<g transform="translate(125.0 408.2461192372433) scale(1.0)"><title>65 points, 3489 calls</title><rect x="-3" y="-3" width="6" height="6"/></g>
+<g transform="translate(341.89267435613476 408.246119764429) scale(1.0)"><title>129 points, 3489 calls</title><rect x="-3" y="-3" width="6" height="6"/></g>
+<g transform="translate(560.0 408.24611938161223) scale(1.0)"><title>257 points, 3489 calls</title><rect x="-3" y="-3" width="6" height="6"/></g>
+</g>
+</g></svg>

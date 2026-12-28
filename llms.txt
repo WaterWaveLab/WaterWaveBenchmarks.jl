@@ -1,0 +1,36 @@
+<!-- Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org) -->
+
+# WaterWaveBenchmarks.jl
+
+> Compare time steppers on eighteen periodic waves (twelve with exact solutions) and whole water-wave solvers on fourteen exact analytical benchmarks in arbitrary precision, with work-precision pricing, time-reversal checks, multi-family scoring and a fifty-digit reference atlas.
+
+Use Julia 1.10 or later. Follow the installation steps at https://waterwavelab.org/docs/WaterWaveBenchmarks/.
+
+```julia
+using WaterWaveBenchmarks
+w = wave(:soliton)
+b = benchmark(:v_basin_rocking)
+@assert exact_solution(w, 0) == w.initial && bathymetry(b, 0.25) == 0.75
+```
+
+In the Julia REPL, open `?compare` for time-stepper sweeps, `?benchmark` and `?evaluate` for the fourteen exact analytical benchmarks (closed basins, Carrier–Greenspan run-up, Thacker bowls, Ritter and Stoker dam-breaks, steep-bed MSV flow, `iSGN(β)` and BBM solitary waves, and 2D linear gravity waves), `?compare_solvers` for arbitrary discretisations, `?time_reversal_benchmark` for long-horizon geometric reversibility, `?score_methods` and `?leave_one_out` for multi-family minimax scoring, `?reference_atlas` for fifty-digit CSV/Markdown verification tables, `?BenchmarkWave` to build a custom periodic wave, and `?WaterWaveBenchmarks` for an overview.
+
+Use `wave(:cnoidal, 129)` to set the grid size. The developed seas `wave(:focusing_sea)` and `wave(:defocusing_sea)` require 511 points. For linear and Serre waves, `volume`, `excess_volume` and `energy` are integrals over one period. Read `mean_energy` for the energy divided by the period length.
+
+The comparison covers thirty-two methods on sixteen waves. Repeat it into a new folder with `nice -n 15 julia --threads=1 --project=comparisons comparisons/time_steppers.jl`. Add `--processes=N` for N processes (default 2), `--out=FOLDER` for a folder of your choice, or `--replace` to overwrite the saved tables. Use `cost_at(table, 1e-6)` for nonlinear evaluations and `cost_at(table, 1e-6; cost = :seconds)` for elapsed time. The column `smallest_error` gives the smallest error that each solver reached.
+
+General adaptive methods are ranked by their worst ratio in calls at final error 10⁻⁶. The two general exponential pairs differ by less than ten per cent, so the long train decides. Start with `ETDRK43()`, which uses fewer calls at each of the three local tolerances. The estimate of `DingKang43()` can be blind, so check it against another method.
+
+With a linear part the default is `ETDRK43()`. For a wave of your own look first at two exceptions. Without a linear part keep `LawsonDP54()`. Under a random force keep the default with equal steps and halve the step until the means settle. Otherwise take a state `u` halfway through a short trial run, at its time `t`, compute `phase_ratio(u, w.problem, t)` and follow the table in the README. Before you drop empty harmonics to spare a Lawson method, check on a short run that the answer stays the same when you keep more of them.
+
+The function `compare` stops a run after 200,000 calls. For the disturbed train `wave(:disturbed_train)`, in which five pairs of harmonics are changed, give `max_evaluations = 5_000_000`.
+
+## Documentation
+
+- See [Getting started](https://raw.githubusercontent.com/WaterWaveLab/WaterWaveBenchmarks.jl/main/README.md) to run a comparison on a solitary packet.
+- See [Interface and tests](https://raw.githubusercontent.com/WaterWaveLab/WaterWaveBenchmarks.jl/main/AGENTS.md) to find the conventions and the test commands.
+- See [Module](https://raw.githubusercontent.com/WaterWaveLab/WaterWaveBenchmarks.jl/main/src/WaterWaveBenchmarks.jl) to read the module help and see the public names.
+- See [Choosing a method](https://raw.githubusercontent.com/WaterWaveLab/WaterWaveBenchmarks.jl/main/comparisons/results/README.md) to compare costs at the same accuracy.
+- See [Detailed rankings](https://raw.githubusercontent.com/WaterWaveLab/WaterWaveBenchmarks.jl/main/comparisons/results/ranking.md) for worst ratios, timings, grid checks and the long train.
+- See [Agent skill](https://raw.githubusercontent.com/WaterWaveLab/WaterWaveBenchmarks.jl/main/docs/agent/SKILL.md) for concise conventions, limits and call patterns.
+- See [Hands-on tutorials](https://waterwavelab.org/docs/WaterWaveBenchmarks/tutorials.html) for four end-to-end solver and multi-precision studies (`make tutorials`), with dedicated pages for [closed basins](https://waterwavelab.org/docs/WaterWaveBenchmarks/tutorial-basin.html), [finite-volume bores and shorelines](https://waterwavelab.org/docs/WaterWaveBenchmarks/tutorial-shallow.html), [multi-precision run-up and steep beds](https://waterwavelab.org/docs/WaterWaveBenchmarks/tutorial-runup-isgn.html), and [time reversal and fifty-digit atlases](https://waterwavelab.org/docs/WaterWaveBenchmarks/tutorial-atlas-reversal.html).

@@ -1,0 +1,9 @@
+# Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org)
+name,n,cutoff,factors,points
+cnoidal,65,32,2,128
+viscous_bore,577,288,2,1024
+falling_film,193,96,2,512
+soliton,511,255,3,1024
+turbulence,1023,511,3,2048
+serre_cnoidal,65,32,5,256
+serre_solitary,341,170,5,1024

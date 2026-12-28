@@ -1,0 +1,28 @@
+<!-- Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org) -->
+# Tutorial: Check time-reversal symmetry and fifty-digit reference atlases
+
+Contrast reversible and dissipative integrators with [`time_reversal_benchmark`](@ref) and generate, verify and reparse fifty-digit CSV and Markdown verification tables with [`reference_atlas`](@ref). All four blocks below share one Julia session (start Julia as on [the first page](index.md); the complete script is `docs/examples/tut_atlas_reversal.jl`).
+
+## Step 1: Reversible implicit midpoint and dissipative RK4 solvers
+
+Define two fixed-step integrators on `wave(:linear)` sharing the reversal involution `R(η, ψ) = (η, −ψ)`: the `R`-reversible implicit midpoint rule ([Hairer2002](@cite), §V.1, pp. 143 to 144, Eq. (1.2)) and classical `RK4`.
+
+[atlas part 1](@example:tut_atlas_reversal-1)
+
+## Step 2: Long-horizon time-reversal test
+
+Run [`time_reversal_benchmark`](@ref) up to half-trip duration `T = 20` s at `h = 0.2` s. Despite a large forward phase lag, implicit midpoint returns to 10⁻¹⁴ with zero energy drift, whereas dissipative `RK4` loses over seventy per cent of its energy (see [reversibility bound](@manual:reversal-growth)).
+
+[atlas part 2](@example:tut_atlas_reversal-2)
+
+## Step 3: Fifty-digit reference atlases and precision guardrails
+
+Generate fifty-digit reference tables with [`reference_atlas`](@ref) from exact rational coordinates, and verify that requesting fifty digits from a `Float64` benchmark is refused with `ArgumentError`.
+
+[atlas part 3](@example:tut_atlas_reversal-3)
+
+## Step 4: CSV and Markdown round-trip verification in 256-bit arithmetic
+
+Serialise each table to `MIME("text/csv")` and `MIME("text/markdown")`, reparse every entry into 256-bit `BigFloat` and verify agreement to within 5 × 10⁻⁵⁰. See [reversibility and atlas tutorial](@manual:tut-atlas-reversal) and return to [all tutorials](tutorials.md).
+
+[atlas part 4](@example:tut_atlas_reversal-4)

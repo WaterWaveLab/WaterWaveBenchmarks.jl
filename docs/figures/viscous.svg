@@ -1,0 +1,665 @@
+<!-- Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org) -->
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 439.679519 330.23952" role="img" aria-label="Bores at rest and in a unit current, then the initial thickness disturbance on the film." stroke-linejoin="round" stroke-linecap="butt">
+ <defs>
+  </defs>
+ <g id="viscous-figure_1">
+  <g id="viscous-patch_1">
+   <path d="M 0 330.23952  L 439.679519 330.23952  L 439.679519 0  L 0 0  L 0 330.23952  z " fill="none" />
+  </g>
+  <g id="viscous-axes_1">
+   <g id="viscous-patch_2">
+    <path d="M 40.626328 92.871239  L 428.378597 92.871239  L 428.378597 15.019688  L 40.626328 15.019688  L 40.626328 92.871239  z " fill="none" />
+   </g>
+   <g id="viscous-matplotlib.axis_1">
+    <g id="viscous-xtick_1">
+     <g id="viscous-line2d_1">
+      <defs>
+       <path id="viscous-m86321b823c" d="M 0 0  L 0 3  " stroke-width="0.7" />
+      </defs>
+      <g>
+       <use xlink:href="#viscous-m86321b823c" x="49.042971" y="92.871239" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="viscous-text_1">
+      
+      <g transform="translate(44.452971 105.652958) scale(0.09 -0.09)" fill="#1c1c1c">
+       <defs>
+        <path id="viscous-LinLibertineO-2212" d="M 2963 1446  C 3046 1446 3136 1594 3136 1658  C 3136 1709 3110 1766 3046 1766  L 544 1766  C 467 1766 384 1645 384 1549  C 384 1498 422 1446 480 1446  L 2963 1446  z " transform="scale(0.015625)" />
+        <path id="viscous-LinLibertineO-33" d="M 1376 3680  C 1651 3680 1907 3514 1907 3098  C 1907 2778 1536 2291 902 2202  L 934 1997  C 1043 2010 1158 2010 1242 2010  C 1606 2010 2080 1907 2080 1184  C 2080 333 1510 160 1286 160  C 960 160 902 307 826 422  C 762 512 678 589 550 589  C 416 589 282 467 282 365  C 282 109 819 -64 1203 -64  C 1965 -64 2643 429 2643 1274  C 2643 1971 2118 2221 1741 2285  L 1734 2298  C 2259 2541 2406 2810 2406 3142  C 2406 3334 2362 3494 2208 3654  C 2067 3795 1843 3904 1510 3904  C 570 3904 301 3290 301 3078  C 301 2989 365 2861 518 2861  C 742 2861 768 3072 768 3194  C 768 3603 1210 3680 1376 3680  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#viscous-LinLibertineO-2212" />
+       <use xlink:href="#viscous-LinLibertineO-33" transform="translate(54.999985 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="viscous-xtick_2">
+     <g id="viscous-line2d_2">
+      <g>
+       <use xlink:href="#viscous-m86321b823c" x="110.862802" y="92.871239" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="viscous-text_2">
+      
+      <g transform="translate(106.272802 105.652958) scale(0.09 -0.09)" fill="#1c1c1c">
+       <defs>
+        <path id="viscous-LinLibertineO-32" d="M 390 2995  C 390 2861 512 2746 646 2746  C 755 2746 947 2854 947 3002  C 947 3053 934 3091 922 3136  C 909 3181 870 3238 870 3290  C 870 3450 1037 3680 1504 3680  C 1734 3680 2061 3520 2061 2906  C 2061 2496 1914 2163 1536 1779  L 1062 1312  C 435 672 333 365 333 -13  C 333 -13 659 0 864 0  L 1984 0  C 2189 0 2483 -13 2483 -13  C 2566 326 2630 806 2637 998  C 2598 1030 2515 1043 2451 1030  C 2342 576 2234 416 2003 416  L 864 416  C 864 723 1306 1158 1338 1190  L 1984 1811  C 2349 2163 2624 2445 2624 2931  C 2624 3622 2061 3904 1542 3904  C 832 3904 390 3379 390 2995  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#viscous-LinLibertineO-2212" />
+       <use xlink:href="#viscous-LinLibertineO-32" transform="translate(54.999985 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="viscous-xtick_3">
+     <g id="viscous-line2d_3">
+      <g>
+       <use xlink:href="#viscous-m86321b823c" x="172.682632" y="92.871239" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="viscous-text_3">
+      
+      <g transform="translate(168.092632 105.652958) scale(0.09 -0.09)" fill="#1c1c1c">
+       <defs>
+        <path id="viscous-LinLibertineO-31" d="M 1843 781  L 1843 3002  C 1843 3386 1850 3776 1862 3859  C 1862 3885 1843 3891 1824 3891  C 1466 3667 1133 3514 570 3251  C 576 3174 608 3117 666 3078  C 954 3200 1101 3238 1222 3238  C 1325 3238 1350 3085 1350 2867  L 1350 781  C 1350 250 1178 218 730 198  C 691 160 691 26 730 -13  C 1043 -6 1267 0 1619 0  C 1920 0 2080 -6 2400 -13  C 2438 26 2438 160 2400 198  C 1952 218 1843 250 1843 781  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#viscous-LinLibertineO-2212" transform="translate(0 0.203125)" />
+       <use xlink:href="#viscous-LinLibertineO-31" transform="translate(54.999985 0.203125)" />
+      </g>
+     </g>
+    </g>
+    <g id="viscous-xtick_4">
+     <g id="viscous-line2d_4">
+      <g>
+       <use xlink:href="#viscous-m86321b823c" x="234.502463" y="92.871239" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="viscous-text_4">
+      
+      <g transform="translate(232.387463 105.652958) scale(0.09 -0.09)" fill="#1c1c1c">
+       <defs>
+        <path id="viscous-LinLibertineO-30" d="M 1485 3680  C 1594 3680 1696 3642 1773 3571  C 1971 3405 2144 2918 2144 2061  C 2144 1472 2125 1069 2035 742  C 1894 218 1581 160 1466 160  C 870 160 806 1254 806 1811  C 806 3386 1197 3680 1485 3680  z M 1459 -64  C 1952 -64 2701 435 2701 1939  C 2701 2573 2547 3117 2266 3488  C 2093 3706 1830 3904 1485 3904  C 851 3904 250 3149 250 1882  C 250 1197 454 550 806 205  C 992 19 1210 -64 1459 -64  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#viscous-LinLibertineO-30" />
+      </g>
+     </g>
+    </g>
+    <g id="viscous-xtick_5">
+     <g id="viscous-line2d_5">
+      <g>
+       <use xlink:href="#viscous-m86321b823c" x="296.322293" y="92.871239" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="viscous-text_5">
+      
+      <g transform="translate(294.207293 105.652958) scale(0.09 -0.09)" fill="#1c1c1c">
+       <use xlink:href="#viscous-LinLibertineO-31" transform="translate(0 0.203125)" />
+      </g>
+     </g>
+    </g>
+    <g id="viscous-xtick_6">
+     <g id="viscous-line2d_6">
+      <g>
+       <use xlink:href="#viscous-m86321b823c" x="358.142124" y="92.871239" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="viscous-text_6">
+      
+      <g transform="translate(356.027124 105.652958) scale(0.09 -0.09)" fill="#1c1c1c">
+       <use xlink:href="#viscous-LinLibertineO-32" />
+      </g>
+     </g>
+    </g>
+    <g id="viscous-xtick_7">
+     <g id="viscous-line2d_7">
+      <g>
+       <use xlink:href="#viscous-m86321b823c" x="419.961954" y="92.871239" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="viscous-text_7">
+      
+      <g transform="translate(417.846954 105.652958) scale(0.09 -0.09)" fill="#1c1c1c">
+       <use xlink:href="#viscous-LinLibertineO-33" />
+      </g>
+     </g>
+    </g>
+   </g>
+   <g id="viscous-matplotlib.axis_2">
+    <g id="viscous-ytick_1">
+     <g id="viscous-line2d_8">
+      <defs>
+       <path id="viscous-m0d1e5c4bb6" d="M 0 0  L -3 0  " stroke-width="0.7" />
+      </defs>
+      <g>
+       <use xlink:href="#viscous-m0d1e5c4bb6" x="40.626328" y="76.327055" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="viscous-text_8">
+      
+      <g transform="translate(18.826328 79.467914) scale(0.09 -0.09)" fill="#1c1c1c">
+       <defs>
+        <path id="viscous-LinLibertineO-2e" d="M 365 275  C 365 90 518 -64 704 -64  C 890 -64 1043 90 1043 275  C 1043 461 890 614 704 614  C 518 614 365 461 365 275  z " transform="scale(0.015625)" />
+        <path id="viscous-LinLibertineO-35" d="M 2042 1210  C 2042 602 1722 154 1338 154  C 1094 154 1011 314 915 442  C 832 550 723 646 589 646  C 467 646 346 538 346 410  C 346 147 890 -70 1254 -70  C 2048 -70 2611 518 2611 1325  C 2611 1946 2182 2502 1466 2502  C 1190 2502 954 2445 838 2400  L 966 3469  C 1203 3443 1408 3411 1715 3411  C 1907 3411 2125 3424 2387 3450  L 2490 3885  L 2445 3910  C 2080 3872 1734 3840 1395 3840  C 1158 3840 928 3853 704 3872  L 486 2029  C 826 2157 1069 2182 1299 2182  C 1715 2182 2042 1907 2042 1210  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#viscous-LinLibertineO-2212" transform="translate(0 0.90625)" />
+       <use xlink:href="#viscous-LinLibertineO-30" transform="translate(54.999985 0.90625)" />
+       <use xlink:href="#viscous-LinLibertineO-2e" transform="translate(101.499969 0.90625)" />
+       <use xlink:href="#viscous-LinLibertineO-35" transform="translate(123.499954 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="viscous-ytick_2">
+     <g id="viscous-line2d_9">
+      <g>
+       <use xlink:href="#viscous-m0d1e5c4bb6" x="40.626328" y="53.945463" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="viscous-text_9">
+      
+      <g transform="translate(23.776328 57.086323) scale(0.09 -0.09)" fill="#1c1c1c">
+       <use xlink:href="#viscous-LinLibertineO-30" />
+       <use xlink:href="#viscous-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#viscous-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="viscous-ytick_3">
+     <g id="viscous-line2d_10">
+      <g>
+       <use xlink:href="#viscous-m0d1e5c4bb6" x="40.626328" y="31.563872" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="viscous-text_10">
+      
+      <g transform="translate(23.776328 34.704731) scale(0.09 -0.09)" fill="#1c1c1c">
+       <use xlink:href="#viscous-LinLibertineO-30" transform="translate(0 0.90625)" />
+       <use xlink:href="#viscous-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#viscous-LinLibertineO-35" transform="translate(68.499969 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="viscous-text_11">
+     
+     <g transform="translate(12.368672 56.727963) rotate(-90) scale(0.105 -0.105)" fill="#1c1c1c">
+      <defs>
+       <path id="viscous-LinLibertineOI-75" d="M 3238 2253  C 3258 2362 3322 2560 3322 2637  C 3322 2746 3258 2810 3053 2810  C 2810 2810 2822 2528 2758 2285  L 2573 1581  C 2099 774 1786 320 1466 320  C 1350 320 1274 384 1274 557  C 1274 659 1286 794 1331 966  L 1606 2010  C 1658 2214 1741 2477 1741 2598  C 1741 2720 1702 2810 1510 2810  C 1203 2810 838 2592 544 2214  C 563 2157 602 2106 691 2106  C 858 2298 1069 2426 1133 2426  C 1178 2426 1197 2394 1197 2317  C 1197 2259 1158 2118 1114 1952  L 832 877  C 787 710 768 570 768 448  C 768 83 973 -64 1197 -64  C 1696 -64 2016 333 2470 998  L 2490 986  L 2419 736  C 2362 531 2310 269 2310 147  C 2310 26 2355 -64 2547 -64  C 2854 -64 3142 154 3437 531  C 3418 589 3379 640 3290 640  C 3123 448 2938 320 2874 320  C 2829 320 2810 352 2810 429  C 2810 486 2842 627 2880 794  L 3238 2253  z " transform="scale(0.015625)" />
+      </defs>
+      <use xlink:href="#viscous-LinLibertineOI-75" transform="translate(0 0.09375)" />
+     </g>
+    </g>
+   </g>
+   <g id="viscous-line2d_11">
+    <path d="M 40.626328 56.354765  L 41.97269 65.581378  L 43.319052 73.34682  L 43.992233 76.472327  L 44.665414 79.060547  L 45.338595 81.128112  L 46.011776 82.713867  L 46.684957 83.869913  L 47.358138 84.654107  L 48.031319 85.124523  L 48.7045 85.335821  L 49.377681 85.337218  L 50.050862 85.171609  L 51.397224 84.479309  L 52.743587 83.482308  L 55.436311 81.113462  L 59.475397 77.56628  L 62.168121 75.469399  L 64.860845 73.622866  L 67.553569 72.008333  L 70.919474 70.271968  L 74.285379 68.795714  L 78.324465 67.299133  L 82.363552 66.039699  L 87.075819 64.802989  L 92.461267 63.625075  L 98.519896 62.52616  L 105.924887 61.422961  L 114.676241 60.364319  L 124.773956 59.374818  L 136.891214 58.412992  L 152.374378 57.421846  L 171.896628 56.411679  L 198.150688 55.293413  L 245.273359 53.556498  L 287.010583 51.933486  L 310.571918 50.805541  L 328.074625 49.758018  L 341.538245 48.748043  L 352.982323 47.671066  L 362.406857 46.557752  L 369.811848 45.474824  L 376.543659 44.265851  L 381.929107 43.087937  L 386.641374 41.851227  L 390.68046 40.591793  L 394.719546 39.095212  L 398.085451 37.618958  L 401.451357 35.882593  L 404.144081 34.26806  L 406.836805 32.421527  L 409.529529 30.324647  L 412.895434 27.389199  L 416.261339 24.408618  L 417.607701 23.411617  L 418.954063 22.719317  L 419.627244 22.553709  L 420.300425 22.555105  L 420.973606 22.766404  L 421.646787 23.236819  L 422.319968 24.021013  L 422.993149 25.17706  L 423.66633 26.762814  L 424.339511 28.830379  L 425.012692 31.418599  L 426.359054 38.192183  L 427.705416 46.801582  L 428.378597 51.536161  L 428.378597 51.536161  " clip-path="url(#viscous-p005d714c4c)" fill="none" stroke="#17365d" stroke-width="1.15" stroke-linecap="square" />
+   </g>
+   <g id="viscous-line2d_12">
+    <path d="M 40.626328 54.027521  L 50.050862 56.220128  L 56.109492 57.383483  L 61.49494 58.183359  L 66.880388 58.755193  L 72.939017 59.152014  L 79.670827 59.344778  L 87.749 59.328667  L 98.519896 59.052883  L 116.022603 58.341056  L 165.164817 56.274598  L 204.209317 54.912171  L 314.611005 51.198782  L 350.96278 49.639422  L 373.850935 48.730378  L 383.94865 48.533196  L 392.026822 48.596329  L 398.758632 48.885754  L 404.144081 49.324318  L 409.529529 49.980412  L 414.914977 50.866047  L 420.973606 52.111313  L 428.378597 53.863405  L 428.378597 53.863405  " clip-path="url(#viscous-p005d714c4c)" fill="none" stroke-dasharray="4.625,2" stroke-dashoffset="0" stroke="#8e2a3f" stroke-width="1.25" />
+   </g>
+   <g id="viscous-patch_3">
+    <path d="M 40.626328 92.871239  L 40.626328 15.019688  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="viscous-patch_4">
+    <path d="M 40.626328 92.871239  L 428.378597 92.871239  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="viscous-text_12">
+    
+    <g transform="translate(40.626328 12.019688) scale(0.1 -0.1)" fill="#1c1c1c">
+     <defs>
+      <path id="viscous-LinLibertineO-76" d="M 2080 2547  C 2426 2522 2458 2438 2323 2118  L 1811 864  C 1702 608 1670 614 1574 883  L 1107 2118  C 998 2426 966 2502 1312 2547  C 1350 2586 1350 2720 1312 2758  C 1101 2752 877 2746 666 2746  C 454 2746 262 2752 70 2758  C 32 2720 32 2586 70 2547  C 410 2502 454 2400 582 2080  L 1402 58  C 1440 -38 1478 -77 1562 -77  C 1626 -77 1664 -38 1715 70  L 2566 2074  C 2688 2349 2758 2515 3117 2547  C 3155 2586 3155 2720 3117 2758  C 2989 2752 2835 2746 2669 2746  C 2458 2746 2240 2752 2080 2758  C 2042 2720 2042 2586 2080 2547  z " transform="scale(0.015625)" />
+      <path id="viscous-LinLibertineO-69" d="M 576 3834  C 576 3667 730 3501 883 3501  C 1062 3501 1216 3667 1216 3808  C 1216 3962 1082 4141 909 4141  C 755 4141 576 3987 576 3834  z M 1158 781  L 1158 2054  C 1158 2374 1184 2784 1184 2784  C 1184 2810 1152 2829 1101 2829  C 915 2758 666 2701 224 2643  C 211 2605 224 2502 237 2464  C 582 2426 653 2394 653 2029  L 653 781  C 653 250 582 230 192 198  C 154 160 154 26 192 -13  C 403 -6 653 0 909 0  C 1165 0 1408 -6 1619 -13  C 1658 26 1658 160 1619 198  C 1229 224 1158 250 1158 781  z " transform="scale(0.015625)" />
+      <path id="viscous-LinLibertineO-73" d="M 307 883  C 333 570 352 269 352 0  C 416 13 480 19 512 19  C 557 19 595 19 640 6  C 813 -38 986 -64 1222 -64  C 1581 -64 2240 109 2240 742  C 2240 1178 1926 1434 1491 1594  C 1101 1734 851 1837 851 2189  C 851 2451 1082 2598 1299 2598  C 1440 2598 1811 2547 1894 2003  C 1933 1965 2061 1971 2099 2010  C 2118 2240 2131 2477 2138 2688  C 1939 2720 1632 2810 1299 2810  C 826 2810 397 2502 397 2093  C 397 1626 608 1427 1101 1222  C 1632 1005 1754 870 1754 595  C 1754 282 1446 147 1210 147  C 960 147 819 230 755 301  C 614 448 544 730 506 890  C 467 928 346 922 307 883  z " transform="scale(0.015625)" />
+      <path id="viscous-LinLibertineO-63" d="M 2547 582  C 2522 640 2470 666 2413 672  C 2195 390 1920 250 1645 250  C 1178 250 787 723 787 1472  C 787 2176 1094 2598 1517 2598  C 1894 2598 1946 2374 1971 2150  C 1990 1978 2080 1920 2214 1920  C 2349 1920 2528 2003 2528 2202  C 2528 2554 2163 2810 1549 2810  C 915 2810 237 2240 237 1331  C 237 506 698 -64 1504 -64  C 1888 -64 2227 58 2547 582  z " transform="scale(0.015625)" />
+      <path id="viscous-LinLibertineO-6f" d="M 262 1312  C 262 659 698 -64 1606 -64  C 2016 -64 2323 77 2541 294  C 2829 570 2963 973 2963 1370  C 2963 2035 2598 2810 1619 2810  C 1197 2810 845 2637 614 2362  C 384 2086 262 1715 262 1312  z M 1523 2586  C 2074 2586 2413 2086 2413 1165  C 2413 358 1997 160 1696 160  C 1030 160 813 966 813 1459  C 813 2016 947 2586 1523 2586  z " transform="scale(0.015625)" />
+      <path id="viscous-LinLibertineO-75" d="M 1389 -64  C 1638 -64 1939 64 2253 320  C 2285 346 2342 358 2349 314  C 2362 147 2419 -64 2419 -64  C 2470 -83 2496 -83 2541 -64  C 2682 51 2906 147 3296 192  C 3334 230 3334 326 3296 365  C 2886 397 2829 518 2829 832  L 2829 2061  C 2829 2253 2854 2720 2854 2720  C 2854 2739 2835 2758 2803 2758  C 2771 2752 2675 2746 2579 2746  C 2374 2746 2144 2752 1926 2758  C 1888 2720 1888 2586 1926 2547  C 2240 2528 2323 2451 2323 2029  L 2323 794  C 2323 672 2310 621 2221 544  C 1984 339 1741 237 1581 237  C 1389 237 1069 326 1069 896  L 1069 2061  C 1069 2253 1094 2720 1094 2720  C 1094 2739 1075 2758 1043 2758  C 1011 2752 915 2746 819 2746  C 614 2746 384 2752 166 2758  C 128 2720 128 2586 166 2547  C 474 2522 563 2451 563 2035  L 563 806  C 563 365 755 -64 1389 -64  z " transform="scale(0.015625)" />
+      <path id="viscous-LinLibertineO-5f" d="M 3046 -704  L 64 -704  C 13 -755 13 -934 64 -986  L 3046 -986  C 3098 -934 3098 -755 3046 -704  z " transform="scale(0.015625)" />
+      <path id="viscous-LinLibertineO-62" d="M 1114 2323  C 1280 2470 1472 2528 1658 2528  C 2048 2528 2368 2054 2368 1434  C 2368 704 2074 154 1466 154  C 1267 154 1133 294 1005 454  L 1005 2054  C 1005 2189 1030 2246 1114 2323  z M 1069 2522  C 1024 2483 1005 2496 1005 2554  L 1005 3731  C 1005 4147 1030 4403 1030 4403  C 1030 4448 1005 4467 947 4467  C 787 4403 307 4314 51 4294  C 38 4243 51 4141 90 4102  C 422 4083 499 4115 499 3578  L 499 454  C 499 205 493 90 474 0  C 506 -51 538 -77 614 -77  C 653 -45 717 19 762 77  C 832 154 870 154 941 90  C 1082 -32 1274 -64 1504 -64  C 2157 -64 2918 531 2918 1549  C 2918 2330 2342 2810 1786 2810  C 1510 2810 1267 2701 1069 2522  z " transform="scale(0.015625)" />
+      <path id="viscous-LinLibertineO-72" d="M 1126 2291  C 1114 2547 1101 2707 1075 2778  C 1056 2803 1050 2829 998 2829  C 819 2758 653 2701 211 2643  C 198 2605 211 2502 224 2464  C 570 2432 640 2400 640 2029  L 640 781  C 640 250 563 224 166 198  C 128 160 128 26 166 -13  C 390 -6 640 0 896 0  C 1152 0 1446 -6 1670 -13  C 1709 26 1709 160 1670 198  C 1222 230 1146 250 1146 781  L 1146 1670  C 1146 1837 1222 1984 1299 2099  C 1370 2202 1517 2413 1594 2413  C 1651 2413 1709 2394 1754 2330  C 1805 2266 1875 2182 1990 2182  C 2144 2182 2291 2342 2291 2502  C 2291 2624 2176 2810 1907 2810  C 1606 2810 1344 2528 1197 2278  C 1158 2208 1126 2259 1126 2291  z " transform="scale(0.015625)" />
+      <path id="viscous-LinLibertineO-65" d="M 794 1805  C 915 2528 1363 2586 1517 2586  C 1760 2586 2048 2451 2048 1914  C 2048 1856 2022 1824 1952 1824  L 794 1805  z M 2470 595  C 2234 352 2048 250 1677 250  C 1446 250 1178 384 979 710  C 851 922 774 1216 774 1587  L 2477 1574  C 2554 1574 2598 1613 2598 1683  C 2598 2221 2406 2797 1517 2797  C 960 2797 237 2266 237 1293  C 237 934 326 589 538 346  C 755 90 1056 -64 1517 -64  C 2003 -64 2349 160 2605 493  C 2586 557 2547 589 2470 595  z " transform="scale(0.015625)" />
+     </defs>
+     <use xlink:href="#viscous-LinLibertineO-76" />
+     <use xlink:href="#viscous-LinLibertineO-69" transform="translate(49.699997 0)" />
+     <use xlink:href="#viscous-LinLibertineO-73" transform="translate(76.799988 0)" />
+     <use xlink:href="#viscous-LinLibertineO-63" transform="translate(115.799973 0)" />
+     <use xlink:href="#viscous-LinLibertineO-6f" transform="translate(158.59996 0)" />
+     <use xlink:href="#viscous-LinLibertineO-75" transform="translate(208.999954 0)" />
+     <use xlink:href="#viscous-LinLibertineO-73" transform="translate(262.099945 0)" />
+     <use xlink:href="#viscous-LinLibertineO-5f" transform="translate(301.09993 0)" />
+     <use xlink:href="#viscous-LinLibertineO-62" transform="translate(349.699921 0)" />
+     <use xlink:href="#viscous-LinLibertineO-6f" transform="translate(398.999908 0)" />
+     <use xlink:href="#viscous-LinLibertineO-72" transform="translate(449.399902 0)" />
+     <use xlink:href="#viscous-LinLibertineO-65" transform="translate(486.599899 0)" />
+    </g>
+   </g>
+   <g id="viscous-text_13">
+    
+    <g transform="translate(389.498597 12.019688) scale(0.09 -0.09)" fill="#1c1c1c">
+     <defs>
+      <path id="viscous-LinLibertineO-50" d="M 1210 3546  C 1210 3731 1306 3955 1766 3955  C 2208 3955 2650 3808 2650 2995  C 2650 2304 2317 2022 1696 2022  C 1536 2022 1280 2035 1210 2054  L 1210 3546  z M 666 3347  L 666 781  C 666 250 557 218 109 198  C 70 160 70 26 109 -13  C 397 -6 710 0 941 0  C 1165 0 1542 -6 1862 -13  C 1901 26 1901 160 1862 198  C 1363 224 1210 250 1210 781  L 1210 1869  C 1350 1824 1504 1805 1728 1805  C 2893 1805 3245 2566 3245 3110  C 3245 3488 2995 4173 1811 4173  C 1562 4173 1190 4128 934 4128  C 698 4128 365 4134 109 4141  C 70 4102 70 3968 109 3930  C 557 3910 666 3878 666 3347  z " transform="scale(0.015625)" />
+      <path id="viscous-LinLibertineO-74" d="M 275 2746  C 186 2746 160 2669 160 2618  L 160 2534  C 160 2502 166 2496 192 2496  L 570 2496  L 570 570  C 570 115 768 -64 1062 -64  C 1357 -64 1677 77 1926 358  C 1914 422 1875 461 1811 467  C 1645 339 1453 288 1286 288  C 1114 288 1075 480 1075 877  L 1075 2496  L 1741 2496  C 1805 2496 1894 2522 1894 2579  L 1894 2707  C 1894 2733 1875 2746 1843 2746  L 1075 2746  L 1075 2995  C 1075 3411 1101 3667 1101 3667  C 1101 3706 1082 3718 1050 3718  C 1018 3718 966 3693 909 3661  C 832 3622 768 3597 691 3571  C 614 3552 550 3526 550 3488  C 550 3411 570 3456 570 2746  L 275 2746  z " transform="scale(0.015625)" />
+      <path id="viscous-LinLibertineO-6e" d="M 1178 2291  C 1133 2246 1101 2227 1101 2291  C 1094 2464 1075 2707 1050 2778  C 1030 2803 1024 2829 973 2829  C 794 2758 627 2701 186 2643  C 173 2605 186 2502 198 2464  C 544 2432 614 2400 614 2029  L 614 781  C 614 256 550 230 166 198  C 128 160 128 26 166 -13  C 358 -6 614 0 870 0  C 1126 0 1318 -6 1510 -13  C 1549 26 1549 160 1510 198  C 1184 230 1120 256 1120 781  L 1120 1830  C 1120 1965 1178 2042 1229 2099  C 1472 2336 1760 2477 2010 2477  C 2138 2477 2272 2394 2349 2246  C 2413 2118 2426 1946 2426 1754  L 2426 781  C 2426 256 2362 230 2029 198  C 1997 160 1997 26 2029 -13  C 2221 -6 2426 0 2682 0  C 2938 0 3168 -6 3360 -13  C 3392 26 3392 160 3360 198  C 3002 230 2931 256 2931 781  L 2931 1734  C 2931 2086 2906 2394 2758 2592  C 2650 2733 2451 2810 2227 2810  C 1914 2810 1555 2726 1178 2291  z " transform="scale(0.015625)" />
+      <path id="viscous-LinLibertineO-20" transform="scale(0.015625)" />
+      <path id="viscous-LinLibertineOI-78" d="M 1376 1978  L 1600 1344  L 1005 467  C 934 365 870 346 826 346  C 774 346 704 358 653 384  C 595 410 531 422 467 422  C 326 422 224 320 224 179  C 224 13 448 -64 595 -64  C 813 -64 966 32 1248 435  L 1690 1069  L 1939 294  C 2016 38 2086 -64 2304 -64  C 2528 -64 2810 58 3008 390  C 2982 448 2925 499 2854 512  C 2688 301 2605 250 2534 250  C 2477 250 2432 326 2381 486  L 2035 1517  L 2522 2234  C 2618 2381 2778 2406 2822 2406  C 2874 2406 2957 2387 3014 2342  C 3059 2304 3162 2278 3226 2278  C 3315 2278 3430 2406 3430 2554  C 3430 2714 3258 2810 3110 2810  C 2790 2810 2579 2694 2266 2246  L 1946 1786  L 1766 2349  C 1658 2682 1587 2810 1427 2810  C 1274 2810 806 2541 582 2374  C 589 2304 614 2227 666 2176  C 742 2214 954 2317 1082 2317  C 1165 2317 1229 2298 1261 2246  C 1293 2195 1331 2086 1376 1978  z " transform="scale(0.015625)" />
+     </defs>
+     <use xlink:href="#viscous-LinLibertineO-50" transform="translate(0 0.796875)" />
+     <use xlink:href="#viscous-LinLibertineO-6f" transform="translate(54.099991 0.796875)" />
+     <use xlink:href="#viscous-LinLibertineO-73" transform="translate(104.499985 0.796875)" />
+     <use xlink:href="#viscous-LinLibertineO-69" transform="translate(143.499969 0.796875)" />
+     <use xlink:href="#viscous-LinLibertineO-74" transform="translate(170.59996 0.796875)" />
+     <use xlink:href="#viscous-LinLibertineO-69" transform="translate(202.199951 0.796875)" />
+     <use xlink:href="#viscous-LinLibertineO-6f" transform="translate(229.299942 0.796875)" />
+     <use xlink:href="#viscous-LinLibertineO-6e" transform="translate(279.699936 0.796875)" />
+     <use xlink:href="#viscous-LinLibertineO-20" transform="translate(333.899933 0.796875)" />
+     <use xlink:href="#viscous-LinLibertineO-20" transform="translate(358.899918 0.796875)" />
+     <use xlink:href="#viscous-LinLibertineOI-78" transform="translate(383.899902 0.796875)" />
+    </g>
+   </g>
+  </g>
+  <g id="viscous-axes_2">
+   <g id="viscous-patch_5">
+    <path d="M 40.626328 201.591239  L 428.378597 201.591239  L 428.378597 123.739688  L 40.626328 123.739688  L 40.626328 201.591239  z " fill="none" />
+   </g>
+   <g id="viscous-matplotlib.axis_3">
+    <g id="viscous-xtick_8">
+     <g id="viscous-line2d_13">
+      <g>
+       <use xlink:href="#viscous-m86321b823c" x="49.042971" y="201.591239" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="viscous-text_14">
+      
+      <g transform="translate(44.452971 214.372958) scale(0.09 -0.09)" fill="#1c1c1c">
+       <use xlink:href="#viscous-LinLibertineO-2212" />
+       <use xlink:href="#viscous-LinLibertineO-33" transform="translate(54.999985 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="viscous-xtick_9">
+     <g id="viscous-line2d_14">
+      <g>
+       <use xlink:href="#viscous-m86321b823c" x="110.862802" y="201.591239" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="viscous-text_15">
+      
+      <g transform="translate(106.272802 214.372958) scale(0.09 -0.09)" fill="#1c1c1c">
+       <use xlink:href="#viscous-LinLibertineO-2212" />
+       <use xlink:href="#viscous-LinLibertineO-32" transform="translate(54.999985 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="viscous-xtick_10">
+     <g id="viscous-line2d_15">
+      <g>
+       <use xlink:href="#viscous-m86321b823c" x="172.682632" y="201.591239" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="viscous-text_16">
+      
+      <g transform="translate(168.092632 214.372958) scale(0.09 -0.09)" fill="#1c1c1c">
+       <use xlink:href="#viscous-LinLibertineO-2212" transform="translate(0 0.203125)" />
+       <use xlink:href="#viscous-LinLibertineO-31" transform="translate(54.999985 0.203125)" />
+      </g>
+     </g>
+    </g>
+    <g id="viscous-xtick_11">
+     <g id="viscous-line2d_16">
+      <g>
+       <use xlink:href="#viscous-m86321b823c" x="234.502463" y="201.591239" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="viscous-text_17">
+      
+      <g transform="translate(232.387463 214.372958) scale(0.09 -0.09)" fill="#1c1c1c">
+       <use xlink:href="#viscous-LinLibertineO-30" />
+      </g>
+     </g>
+    </g>
+    <g id="viscous-xtick_12">
+     <g id="viscous-line2d_17">
+      <g>
+       <use xlink:href="#viscous-m86321b823c" x="296.322293" y="201.591239" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="viscous-text_18">
+      
+      <g transform="translate(294.207293 214.372958) scale(0.09 -0.09)" fill="#1c1c1c">
+       <use xlink:href="#viscous-LinLibertineO-31" transform="translate(0 0.203125)" />
+      </g>
+     </g>
+    </g>
+    <g id="viscous-xtick_13">
+     <g id="viscous-line2d_18">
+      <g>
+       <use xlink:href="#viscous-m86321b823c" x="358.142124" y="201.591239" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="viscous-text_19">
+      
+      <g transform="translate(356.027124 214.372958) scale(0.09 -0.09)" fill="#1c1c1c">
+       <use xlink:href="#viscous-LinLibertineO-32" />
+      </g>
+     </g>
+    </g>
+    <g id="viscous-xtick_14">
+     <g id="viscous-line2d_19">
+      <g>
+       <use xlink:href="#viscous-m86321b823c" x="419.961954" y="201.591239" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="viscous-text_20">
+      
+      <g transform="translate(417.846954 214.372958) scale(0.09 -0.09)" fill="#1c1c1c">
+       <use xlink:href="#viscous-LinLibertineO-33" />
+      </g>
+     </g>
+    </g>
+   </g>
+   <g id="viscous-matplotlib.axis_4">
+    <g id="viscous-ytick_4">
+     <g id="viscous-line2d_20">
+      <g>
+       <use xlink:href="#viscous-m0d1e5c4bb6" x="40.626328" y="185.047055" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="viscous-text_21">
+      
+      <g transform="translate(23.776328 188.187914) scale(0.09 -0.09)" fill="#1c1c1c">
+       <use xlink:href="#viscous-LinLibertineO-30" transform="translate(0 0.90625)" />
+       <use xlink:href="#viscous-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#viscous-LinLibertineO-35" transform="translate(68.499969 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="viscous-ytick_5">
+     <g id="viscous-line2d_21">
+      <g>
+       <use xlink:href="#viscous-m0d1e5c4bb6" x="40.626328" y="162.665463" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="viscous-text_22">
+      
+      <g transform="translate(23.776328 165.806323) scale(0.09 -0.09)" fill="#1c1c1c">
+       <use xlink:href="#viscous-LinLibertineO-31" />
+       <use xlink:href="#viscous-LinLibertineO-2e" transform="translate(46.499985 0)" />
+       <use xlink:href="#viscous-LinLibertineO-30" transform="translate(68.499969 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="viscous-ytick_6">
+     <g id="viscous-line2d_22">
+      <g>
+       <use xlink:href="#viscous-m0d1e5c4bb6" x="40.626328" y="140.283872" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="viscous-text_23">
+      
+      <g transform="translate(23.776328 143.424731) scale(0.09 -0.09)" fill="#1c1c1c">
+       <use xlink:href="#viscous-LinLibertineO-31" transform="translate(0 0.90625)" />
+       <use xlink:href="#viscous-LinLibertineO-2e" transform="translate(46.499985 0.90625)" />
+       <use xlink:href="#viscous-LinLibertineO-35" transform="translate(68.499969 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="viscous-text_24">
+     
+     <g transform="translate(17.318672 165.447963) rotate(-90) scale(0.105 -0.105)" fill="#1c1c1c">
+      <use xlink:href="#viscous-LinLibertineOI-75" transform="translate(0 0.09375)" />
+     </g>
+    </g>
+   </g>
+   <g id="viscous-line2d_23">
+    <path d="M 40.626328 165.074765  L 41.97269 174.301378  L 43.319052 182.06682  L 43.992233 185.192327  L 44.665414 187.780547  L 45.338595 189.848112  L 46.011776 191.433867  L 46.684957 192.589913  L 47.358138 193.374107  L 48.031319 193.844523  L 48.7045 194.055821  L 49.377681 194.057218  L 50.050862 193.891609  L 51.397224 193.199309  L 52.743587 192.202308  L 55.436311 189.833462  L 59.475397 186.28628  L 62.168121 184.189399  L 64.860845 182.342866  L 67.553569 180.728333  L 70.919474 178.991968  L 74.285379 177.515714  L 78.324465 176.019133  L 82.363552 174.759699  L 87.075819 173.522989  L 92.461267 172.345075  L 98.519896 171.24616  L 105.924887 170.142961  L 114.676241 169.084319  L 124.773956 168.094818  L 136.891214 167.132992  L 152.374378 166.141846  L 171.896628 165.131679  L 198.150688 164.013413  L 245.273359 162.276498  L 287.010583 160.653486  L 310.571918 159.525541  L 328.074625 158.478018  L 341.538245 157.468043  L 352.982323 156.391066  L 362.406857 155.277752  L 369.811848 154.194824  L 376.543659 152.985851  L 381.929107 151.807937  L 386.641374 150.571227  L 390.68046 149.311793  L 394.719546 147.815212  L 398.085451 146.338958  L 401.451357 144.602593  L 404.144081 142.98806  L 406.836805 141.141527  L 409.529529 139.044647  L 412.895434 136.109199  L 416.261339 133.128618  L 417.607701 132.131617  L 418.954063 131.439317  L 419.627244 131.273709  L 420.300425 131.275105  L 420.973606 131.486404  L 421.646787 131.956819  L 422.319968 132.741013  L 422.993149 133.89706  L 423.66633 135.482814  L 424.339511 137.550379  L 425.012692 140.138599  L 426.359054 146.912183  L 427.705416 155.521582  L 428.378597 160.256161  L 428.378597 160.256161  " clip-path="url(#viscous-p83b7823861)" fill="none" stroke="#17365d" stroke-width="1.15" stroke-linecap="square" />
+   </g>
+   <g id="viscous-line2d_24">
+    <path d="M 40.626328 166.886429  L 83.709914 165.075396  L 122.081232 163.724084  L 239.21473 159.760862  L 280.951953 157.953683  L 297.108298 157.3794  L 306.532832 157.245933  L 313.937824 157.350878  L 319.996453 157.642305  L 325.381901 158.10244  L 330.767349 158.782454  L 336.152797 159.691662  L 342.211426 160.958188  L 351.635961 163.211975  L 359.714133 165.058978  L 365.099581 166.084913  L 370.485029 166.889455  L 375.870478 167.465772  L 381.929107 167.866919  L 388.660917 168.06337  L 396.739089 168.050233  L 407.509986 167.776603  L 425.012692 167.065877  L 428.378597 166.916434  L 428.378597 166.916434  " clip-path="url(#viscous-p83b7823861)" fill="none" stroke-dasharray="4.625,2" stroke-dashoffset="0" stroke="#8e2a3f" stroke-width="1.25" />
+   </g>
+   <g id="viscous-patch_6">
+    <path d="M 40.626328 201.591239  L 40.626328 123.739688  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="viscous-patch_7">
+    <path d="M 40.626328 201.591239  L 428.378597 201.591239  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="viscous-text_25">
+    
+    <g transform="translate(40.626328 120.739688) scale(0.1 -0.1)" fill="#1c1c1c">
+     <defs>
+      <path id="viscous-LinLibertineO-61" d="M 1875 1491  L 1875 646  C 1875 563 1837 518 1786 480  C 1619 346 1402 198 1222 198  C 902 198 762 454 762 653  C 762 941 896 1235 1370 1357  L 1875 1491  z M 1875 307  C 1914 109 1978 -64 2304 -64  C 2547 -64 2778 45 2912 173  C 2899 250 2874 301 2803 346  C 2752 301 2643 243 2566 243  C 2381 243 2374 493 2374 787  L 2374 1728  C 2374 2637 1875 2810 1408 2810  C 883 2810 352 2464 352 2099  C 352 1946 429 1869 576 1869  C 762 1869 877 2003 877 2086  C 877 2131 870 2176 858 2202  C 851 2221 845 2259 845 2330  C 845 2528 1114 2598 1357 2598  C 1574 2598 1875 2490 1875 1766  C 1875 1722 1856 1696 1837 1690  L 1286 1555  C 672 1402 230 1062 230 627  C 230 102 589 -64 1037 -64  C 1254 -64 1453 -13 1734 205  L 1862 307  L 1875 307  z " transform="scale(0.015625)" />
+      <path id="viscous-LinLibertineO-64" d="M 2208 794  C 2208 672 2195 621 2106 544  C 1869 339 1664 237 1504 237  C 1158 237 800 614 800 1414  C 800 1875 890 2131 986 2266  C 1184 2566 1453 2586 1581 2586  C 1811 2586 1971 2502 2099 2355  C 2189 2253 2208 2208 2208 2010  L 2208 794  z M 2138 320  C 2163 346 2227 358 2234 314  C 2246 154 2304 -64 2304 -64  C 2355 -83 2387 -83 2426 -64  C 2566 51 2790 147 3181 192  C 3219 230 3219 326 3181 365  C 2771 397 2714 518 2714 832  L 2714 3731  C 2714 4147 2739 4403 2739 4403  C 2739 4448 2714 4467 2656 4467  C 2496 4403 2016 4314 1760 4294  C 1747 4243 1760 4141 1798 4102  C 2131 4083 2208 4115 2208 3578  L 2208 2758  C 2208 2714 2195 2701 2150 2701  C 2125 2701 1862 2810 1651 2810  C 1229 2810 947 2669 691 2426  C 416 2150 250 1773 250 1299  C 250 512 646 -64 1338 -64  C 1587 -64 1824 64 2138 320  z " transform="scale(0.015625)" />
+     </defs>
+     <use xlink:href="#viscous-LinLibertineO-63" />
+     <use xlink:href="#viscous-LinLibertineO-61" transform="translate(42.799988 0)" />
+     <use xlink:href="#viscous-LinLibertineO-72" transform="translate(88.499985 0)" />
+     <use xlink:href="#viscous-LinLibertineO-72" transform="translate(125.699982 0)" />
+     <use xlink:href="#viscous-LinLibertineO-69" transform="translate(162.899979 0)" />
+     <use xlink:href="#viscous-LinLibertineO-65" transform="translate(189.999969 0)" />
+     <use xlink:href="#viscous-LinLibertineO-64" transform="translate(234.699966 0)" />
+     <use xlink:href="#viscous-LinLibertineO-5f" transform="translate(285.299957 0)" />
+     <use xlink:href="#viscous-LinLibertineO-62" transform="translate(333.899948 0)" />
+     <use xlink:href="#viscous-LinLibertineO-6f" transform="translate(383.199936 0)" />
+     <use xlink:href="#viscous-LinLibertineO-72" transform="translate(433.59993 0)" />
+     <use xlink:href="#viscous-LinLibertineO-65" transform="translate(470.799927 0)" />
+    </g>
+   </g>
+   <g id="viscous-text_26">
+    
+    <g transform="translate(389.498597 120.739688) scale(0.09 -0.09)" fill="#1c1c1c">
+     <use xlink:href="#viscous-LinLibertineO-50" transform="translate(0 0.796875)" />
+     <use xlink:href="#viscous-LinLibertineO-6f" transform="translate(54.099991 0.796875)" />
+     <use xlink:href="#viscous-LinLibertineO-73" transform="translate(104.499985 0.796875)" />
+     <use xlink:href="#viscous-LinLibertineO-69" transform="translate(143.499969 0.796875)" />
+     <use xlink:href="#viscous-LinLibertineO-74" transform="translate(170.59996 0.796875)" />
+     <use xlink:href="#viscous-LinLibertineO-69" transform="translate(202.199951 0.796875)" />
+     <use xlink:href="#viscous-LinLibertineO-6f" transform="translate(229.299942 0.796875)" />
+     <use xlink:href="#viscous-LinLibertineO-6e" transform="translate(279.699936 0.796875)" />
+     <use xlink:href="#viscous-LinLibertineO-20" transform="translate(333.899933 0.796875)" />
+     <use xlink:href="#viscous-LinLibertineO-20" transform="translate(358.899918 0.796875)" />
+     <use xlink:href="#viscous-LinLibertineOI-78" transform="translate(383.899902 0.796875)" />
+    </g>
+   </g>
+  </g>
+  <g id="viscous-axes_3">
+   <g id="viscous-patch_8">
+    <path d="M 40.626328 310.311239  L 428.378597 310.311239  L 428.378597 232.459688  L 40.626328 232.459688  L 40.626328 310.311239  z " fill="none" />
+   </g>
+   <g id="viscous-matplotlib.axis_5">
+    <g id="viscous-xtick_15">
+     <g id="viscous-line2d_25">
+      <g>
+       <use xlink:href="#viscous-m86321b823c" x="40.626328" y="310.311239" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="viscous-text_27">
+      
+      <g transform="translate(38.511328 323.092958) scale(0.09 -0.09)" fill="#1c1c1c">
+       <use xlink:href="#viscous-LinLibertineO-30" />
+      </g>
+     </g>
+    </g>
+    <g id="viscous-xtick_16">
+     <g id="viscous-line2d_26">
+      <g>
+       <use xlink:href="#viscous-m86321b823c" x="118.168966" y="310.311239" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="viscous-text_28">
+      
+      <g transform="translate(113.983966 323.092958) scale(0.09 -0.09)" fill="#1c1c1c">
+       <use xlink:href="#viscous-LinLibertineO-32" />
+       <use xlink:href="#viscous-LinLibertineO-30" transform="translate(46.499985 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="viscous-xtick_17">
+     <g id="viscous-line2d_27">
+      <g>
+       <use xlink:href="#viscous-m86321b823c" x="195.711605" y="310.311239" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="viscous-text_29">
+      
+      <g transform="translate(191.526605 323.092958) scale(0.09 -0.09)" fill="#1c1c1c">
+       <defs>
+        <path id="viscous-LinLibertineO-34" d="M 1734 3245  L 1734 1402  L 512 1402  C 838 1926 1293 2637 1734 3245  z M 2752 1402  L 2221 1402  L 2221 3270  C 2221 3590 2221 3840 2234 3891  L 2221 3904  L 2016 3904  C 1971 3904 1933 3859 1914 3834  C 1510 3334 762 2285 179 1370  C 198 1274 237 1101 429 1101  L 1734 1101  L 1734 512  C 1734 218 1491 218 1216 198  C 1178 160 1178 26 1216 -13  C 1421 -6 1677 0 1971 0  C 2221 0 2464 -6 2669 -13  C 2707 26 2707 160 2669 198  C 2355 224 2221 211 2221 512  L 2221 1101  L 2662 1101  C 2752 1101 2848 1222 2848 1299  C 2848 1363 2822 1402 2752 1402  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#viscous-LinLibertineO-34" />
+       <use xlink:href="#viscous-LinLibertineO-30" transform="translate(46.499985 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="viscous-xtick_18">
+     <g id="viscous-line2d_28">
+      <g>
+       <use xlink:href="#viscous-m86321b823c" x="273.254243" y="310.311239" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="viscous-text_30">
+      
+      <g transform="translate(269.069243 323.092958) scale(0.09 -0.09)" fill="#1c1c1c">
+       <defs>
+        <path id="viscous-LinLibertineO-36" d="M 864 1965  C 1075 2099 1280 2112 1395 2112  C 2022 2112 2163 1498 2163 1178  C 2163 474 1894 154 1581 154  C 1178 154 813 371 813 1466  C 813 1606 826 1779 864 1965  z M 922 2195  C 1094 2778 1504 3424 2355 3744  C 2355 3821 2330 3878 2278 3910  C 1632 3718 1235 3450 877 3034  C 480 2573 282 1990 282 1485  C 282 186 1018 -70 1510 -70  C 2349 -70 2694 742 2694 1293  C 2694 1843 2400 2336 1530 2336  C 1363 2336 1114 2285 922 2195  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#viscous-LinLibertineO-36" transform="translate(0 0.90625)" />
+       <use xlink:href="#viscous-LinLibertineO-30" transform="translate(46.499985 0.90625)" />
+      </g>
+     </g>
+    </g>
+    <g id="viscous-xtick_19">
+     <g id="viscous-line2d_29">
+      <g>
+       <use xlink:href="#viscous-m86321b823c" x="350.796881" y="310.311239" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="viscous-text_31">
+      
+      <g transform="translate(346.611881 323.092958) scale(0.09 -0.09)" fill="#1c1c1c">
+       <defs>
+        <path id="viscous-LinLibertineO-38" d="M 1498 3680  C 1914 3680 2067 3405 2067 3110  C 2067 2765 1728 2477 1555 2349  L 1357 2470  C 954 2733 909 2944 909 3142  C 909 3437 1114 3680 1498 3680  z M 2515 3104  C 2515 3565 2157 3904 1530 3904  C 877 3904 454 3514 454 3021  C 454 2662 627 2400 1018 2157  L 1178 2054  C 992 1952 826 1843 666 1702  C 403 1472 294 1184 294 934  C 294 282 755 -64 1434 -64  C 2272 -64 2682 550 2682 1037  C 2682 1408 2522 1728 2182 1939  L 1728 2214  C 2029 2362 2515 2694 2515 3104  z M 1446 160  C 1158 160 723 358 723 934  C 723 1126 806 1574 1357 1939  L 1658 1760  C 2054 1517 2214 1216 2214 909  C 2214 269 1734 160 1446 160  z " transform="scale(0.015625)" />
+       </defs>
+       <use xlink:href="#viscous-LinLibertineO-38" />
+       <use xlink:href="#viscous-LinLibertineO-30" transform="translate(46.499985 0)" />
+      </g>
+     </g>
+    </g>
+    <g id="viscous-xtick_20">
+     <g id="viscous-line2d_30">
+      <g>
+       <use xlink:href="#viscous-m86321b823c" x="428.339519" y="310.311239" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="viscous-text_32">
+      
+      <g transform="translate(422.039519 323.092958) scale(0.09 -0.09)" fill="#1c1c1c">
+       <use xlink:href="#viscous-LinLibertineO-31" />
+       <use xlink:href="#viscous-LinLibertineO-30" transform="translate(46.499985 0)" />
+       <use xlink:href="#viscous-LinLibertineO-30" transform="translate(92.999969 0)" />
+      </g>
+     </g>
+    </g>
+   </g>
+   <g id="viscous-matplotlib.axis_6">
+    <g id="viscous-ytick_7">
+     <g id="viscous-line2d_31">
+      <g>
+       <use xlink:href="#viscous-m0d1e5c4bb6" x="40.626328" y="295.555945" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="viscous-text_33">
+      
+      <g transform="translate(24.946328 298.696805) scale(0.09 -0.09)" fill="#1c1c1c">
+       <use xlink:href="#viscous-LinLibertineO-2212" transform="translate(0 0.203125)" />
+       <use xlink:href="#viscous-LinLibertineO-31" transform="translate(54.999985 0.203125)" />
+      </g>
+     </g>
+    </g>
+    <g id="viscous-ytick_8">
+     <g id="viscous-line2d_32">
+      <g>
+       <use xlink:href="#viscous-m0d1e5c4bb6" x="40.626328" y="271.388243" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="viscous-text_34">
+      
+      <g transform="translate(29.896328 274.529103) scale(0.09 -0.09)" fill="#1c1c1c">
+       <use xlink:href="#viscous-LinLibertineO-30" />
+      </g>
+     </g>
+    </g>
+    <g id="viscous-ytick_9">
+     <g id="viscous-line2d_33">
+      <g>
+       <use xlink:href="#viscous-m0d1e5c4bb6" x="40.626328" y="247.220541" fill="#1c1c1c" stroke="#1c1c1c" stroke-width="0.7" />
+      </g>
+     </g>
+     <g id="viscous-text_35">
+      
+      <g transform="translate(29.896328 250.361401) scale(0.09 -0.09)" fill="#1c1c1c">
+       <use xlink:href="#viscous-LinLibertineO-31" transform="translate(0 0.203125)" />
+      </g>
+     </g>
+    </g>
+    <g id="viscous-text_36">
+     
+     <g transform="translate(18.488672 274.167963) rotate(-90) scale(0.105 -0.105)" fill="#1c1c1c">
+      <use xlink:href="#viscous-LinLibertineOI-75" transform="translate(0 0.09375)" />
+     </g>
+    </g>
+   </g>
+   <g id="viscous-line2d_34">
+    <path d="M 40.626328 247.220541  L 46.684957 244.99033  L 50.724043 243.675193  L 54.76313 242.526569  L 58.802216 241.567784  L 62.841302 240.820218  L 66.880388 240.302918  L 70.919474 240.032251  L 74.95856 240.021591  L 78.997646 240.28106  L 83.036733 240.817309  L 87.075819 241.633364  L 91.114905 242.72852  L 95.153991 244.098298  L 99.193077 245.734462  L 103.232163 247.625094  L 107.271249 249.754731  L 111.310336 252.104554  L 115.349422 254.652634  L 121.408051 258.791679  L 127.46668 263.227022  L 137.564395 270.99486  L 149.681654 280.304987  L 155.740283 284.697886  L 161.798912 288.778151  L 165.837998 291.278882  L 169.877085 293.575597  L 173.916171 295.64712  L 177.955257 297.47545  L 181.994343 299.045993  L 186.033429 300.347741  L 190.072515 301.373394  L 194.111601 302.119417  L 198.150688 302.586044  L 202.189774 302.777218  L 206.22886 302.700476  L 210.267946 302.366775  L 214.307032 301.790264  L 218.346118 300.98801  L 222.385204 299.979678  L 226.424291 298.787172  L 232.48292 296.705442  L 238.541549 294.348828  L 246.619721 290.934129  L 264.795609 283.125297  L 270.854238 280.761768  L 276.912867 278.621769  L 282.971496 276.747696  L 289.030126 275.166675  L 295.088755 273.889951  L 301.147384 272.912925  L 307.206013 272.215835  L 313.264642 271.765051  L 319.323272 271.514931  L 327.401444 271.396897  L 347.596875 271.231557  L 353.655504 270.951606  L 359.714133 270.462643  L 365.772762 269.720878  L 371.831391 268.694877  L 377.890021 267.367334  L 383.94865 265.736259  L 390.007279 263.815558  L 396.065908 261.634962  L 402.124538 259.239308  L 410.20271 255.813609  L 426.359054 248.840885  L 428.378597 248.01958  L 428.378597 248.01958  " clip-path="url(#viscous-p3dfc19922a)" fill="none" stroke="#17365d" stroke-width="1.15" stroke-linecap="square" />
+   </g>
+   <g id="viscous-patch_9">
+    <path d="M 40.626328 310.311239  L 40.626328 232.459688  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="viscous-patch_10">
+    <path d="M 40.626328 310.311239  L 428.378597 310.311239  " fill="none" stroke="#1c1c1c" stroke-width="0.7" stroke-linejoin="miter" stroke-linecap="square" />
+   </g>
+   <g id="viscous-text_37">
+    
+    <g transform="translate(40.626328 229.459688) scale(0.1 -0.1)" fill="#1c1c1c">
+     <defs>
+      <path id="viscous-LinLibertineO-66" d="M 1120 781  L 1120 2496  L 1715 2496  C 1773 2496 1862 2522 1862 2579  L 1862 2707  C 1862 2733 1843 2746 1811 2746  L 1120 2746  L 1120 3110  C 1120 4096 1414 4250 1626 4250  C 1818 4250 1920 4173 2010 3949  C 2061 3834 2131 3744 2266 3744  C 2374 3744 2528 3878 2528 4006  C 2528 4115 2458 4230 2323 4333  C 2157 4448 1990 4467 1747 4467  C 1210 4467 614 4000 614 3002  L 614 2746  L 288 2746  C 173 2746 141 2669 141 2618  L 141 2534  C 141 2502 147 2496 173 2496  L 614 2496  L 614 781  C 614 250 512 224 166 198  C 128 160 128 26 166 -13  C 390 -6 614 0 870 0  C 1126 0 1434 -6 1658 -13  C 1696 26 1696 160 1658 198  C 1158 224 1120 250 1120 781  z " transform="scale(0.015625)" />
+      <path id="viscous-LinLibertineO-6c" d="M 608 781  C 608 250 538 218 147 198  C 109 160 109 26 147 -13  C 371 -6 608 0 864 0  C 1120 0 1363 -6 1574 -13  C 1613 26 1613 160 1574 198  C 1184 218 1114 250 1114 781  L 1114 3731  C 1114 4147 1139 4403 1139 4403  C 1139 4448 1114 4467 1056 4467  C 896 4403 416 4314 160 4294  C 147 4243 160 4141 198 4102  C 570 4077 608 4058 608 3578  L 608 781  z " transform="scale(0.015625)" />
+      <path id="viscous-LinLibertineO-67" d="M 2042 1786  C 2042 1190 1741 1069 1504 1069  C 966 1069 909 1523 909 1933  C 909 2381 1069 2611 1421 2611  C 1824 2611 2042 2317 2042 1786  z M 845 -64  C 915 -83 1018 -96 1101 -96  C 1299 -96 1478 -77 1568 -77  C 1888 -77 2157 -83 2342 -186  C 2592 -326 2669 -416 2669 -582  C 2669 -1043 1990 -1286 1414 -1286  C 1184 -1286 646 -1101 646 -666  C 646 -448 659 -288 845 -64  z M 2842 2477  C 2963 2477 3078 2592 3078 2720  C 3078 2854 2957 2957 2784 2957  C 2618 2957 2310 2848 2144 2630  C 2067 2682 1856 2810 1478 2810  C 909 2810 384 2426 384 1837  C 384 1491 538 1293 717 1120  C 538 966 435 691 435 474  C 435 243 563 64 730 -19  C 384 -224 205 -518 205 -794  C 205 -1350 730 -1523 1222 -1523  C 2086 -1523 3021 -1107 3021 -416  C 3021 -211 2925 -51 2739 102  C 2490 307 2042 314 1805 314  C 1690 314 1530 301 1376 282  C 1280 275 1216 269 1184 269  C 998 269 774 358 774 634  C 774 762 813 896 890 1005  C 1043 915 1222 870 1472 870  C 2035 870 2554 1222 2554 1850  C 2554 2150 2464 2323 2278 2515  C 2323 2579 2451 2669 2534 2669  C 2579 2669 2624 2650 2662 2592  C 2688 2541 2771 2477 2842 2477  z " transform="scale(0.015625)" />
+      <path id="viscous-LinLibertineO-6d" d="M 1088 2291  C 1075 2477 1062 2707 1037 2778  C 1018 2803 1011 2829 960 2829  C 781 2758 614 2701 173 2643  C 160 2605 173 2502 186 2464  C 531 2432 602 2400 602 2029  L 602 781  C 602 256 518 224 166 198  C 128 160 128 26 166 -13  C 358 -6 602 0 858 0  C 1114 0 1306 -6 1498 -13  C 1536 26 1536 160 1498 198  C 1178 230 1107 256 1107 781  L 1107 1830  C 1107 1965 1165 2042 1216 2099  C 1466 2342 1709 2477 1907 2477  C 2150 2477 2330 2323 2330 1894  L 2330 781  C 2330 256 2278 224 1933 198  C 1901 160 1901 26 1933 -13  C 2093 -6 2330 0 2586 0  C 2842 0 3053 -6 3213 -13  C 3245 26 3245 160 3213 198  C 2893 224 2835 256 2835 781  L 2835 1798  C 2835 1888 2835 1978 2829 2054  C 3136 2394 3424 2477 3674 2477  C 3917 2477 4058 2336 4058 1907  L 4058 781  C 4058 256 3994 224 3661 198  C 3629 160 3629 26 3661 -13  C 3821 -6 4058 0 4314 0  C 4570 0 4794 -6 4973 -13  C 5005 26 5005 160 4973 198  C 4621 224 4563 256 4563 781  L 4563 1792  C 4563 2362 4467 2810 3904 2810  C 3571 2810 3181 2688 2848 2336  C 2829 2317 2790 2285 2778 2336  C 2714 2598 2470 2810 2138 2810  C 1766 2810 1427 2586 1165 2291  C 1133 2253 1088 2214 1088 2291  z " transform="scale(0.015625)" />
+     </defs>
+     <use xlink:href="#viscous-LinLibertineO-66" />
+     <use xlink:href="#viscous-LinLibertineO-61" transform="translate(30.999985 0)" />
+     <use xlink:href="#viscous-LinLibertineO-6c" transform="translate(76.699982 0)" />
+     <use xlink:href="#viscous-LinLibertineO-6c" transform="translate(103.099976 0)" />
+     <use xlink:href="#viscous-LinLibertineO-69" transform="translate(129.499969 0)" />
+     <use xlink:href="#viscous-LinLibertineO-6e" transform="translate(156.59996 0)" />
+     <use xlink:href="#viscous-LinLibertineO-67" transform="translate(210.799957 0)" />
+     <use xlink:href="#viscous-LinLibertineO-5f" transform="translate(260.799942 0)" />
+     <use xlink:href="#viscous-LinLibertineO-66" transform="translate(309.399933 0)" />
+     <use xlink:href="#viscous-LinLibertineO-69" transform="translate(340.399918 0)" />
+     <use xlink:href="#viscous-LinLibertineO-6c" transform="translate(367.499908 0)" />
+     <use xlink:href="#viscous-LinLibertineO-6d" transform="translate(393.899902 0)" />
+    </g>
+   </g>
+   <g id="viscous-text_38">
+    
+    <g transform="translate(389.498597 229.459688) scale(0.09 -0.09)" fill="#1c1c1c">
+     <use xlink:href="#viscous-LinLibertineO-50" transform="translate(0 0.796875)" />
+     <use xlink:href="#viscous-LinLibertineO-6f" transform="translate(54.099991 0.796875)" />
+     <use xlink:href="#viscous-LinLibertineO-73" transform="translate(104.499985 0.796875)" />
+     <use xlink:href="#viscous-LinLibertineO-69" transform="translate(143.499969 0.796875)" />
+     <use xlink:href="#viscous-LinLibertineO-74" transform="translate(170.59996 0.796875)" />
+     <use xlink:href="#viscous-LinLibertineO-69" transform="translate(202.199951 0.796875)" />
+     <use xlink:href="#viscous-LinLibertineO-6f" transform="translate(229.299942 0.796875)" />
+     <use xlink:href="#viscous-LinLibertineO-6e" transform="translate(279.699936 0.796875)" />
+     <use xlink:href="#viscous-LinLibertineO-20" transform="translate(333.899933 0.796875)" />
+     <use xlink:href="#viscous-LinLibertineO-20" transform="translate(358.899918 0.796875)" />
+     <use xlink:href="#viscous-LinLibertineOI-78" transform="translate(383.899902 0.796875)" />
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="viscous-p005d714c4c">
+   <rect x="40.626328" y="15.019688" width="387.752269" height="77.851551" />
+  </clipPath>
+  <clipPath id="viscous-p83b7823861">
+   <rect x="40.626328" y="123.739688" width="387.752269" height="77.851551" />
+  </clipPath>
+  <clipPath id="viscous-p3dfc19922a">
+   <rect x="40.626328" y="232.459688" width="387.752269" height="77.851551" />
+  </clipPath>
+ </defs>
+</svg>

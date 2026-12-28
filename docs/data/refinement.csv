@@ -1,0 +1,61 @@
+# Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org)
+wave,points,method,calls
+cnoidal,65,DingKang43(),3488.633277637993
+cnoidal,65,Krogstad43(),4173.109956236891
+cnoidal,65,ETDRK43(),4360.80823039925
+cnoidal,65,LawsonRK43(),11362.172220954508
+cnoidal,65,LawsonDP54(),41720.0
+cnoidal,129,DingKang43(),3488.6332459349373
+cnoidal,129,Krogstad43(),4173.109969139634
+cnoidal,129,ETDRK43(),4360.80825929445
+cnoidal,129,LawsonRK43(),97755.92843318156
+cnoidal,129,LawsonDP54(),171558.3883407233
+cnoidal,257,DingKang43(),3488.633268956163
+cnoidal,257,Krogstad43(),4173.109989648675
+cnoidal,257,ETDRK43(),4360.808227274263
+cnoidal,257,LawsonDP54(),690766.4474435401
+cnoidal,257,LawsonRK43(),817505.0
+disturbed_train,65,LawsonRK4(),16101.383752384016
+disturbed_train,65,LawsonRK43(),20400.658275531267
+disturbed_train,65,LawsonCashKarp54(),26015.407849782216
+disturbed_train,65,LawsonAdamsBashforth(4),28440.39228227167
+disturbed_train,65,LawsonBS32(),34933.1420502494
+disturbed_train,65,LawsonAdamsBashforth(3),37305.91758173445
+disturbed_train,65,"ModifiedLawson(LawsonDP54(), 1)",39944.0
+disturbed_train,65,OptimizedLawson(LawsonDP54()),40190.0
+disturbed_train,65,"ModifiedLawson(LawsonDP54(), 2)",40214.0
+disturbed_train,65,"ModifiedLawson(LawsonDP54(), 0)",40256.0
+disturbed_train,65,"GeneralizedLawson(LawsonDP54(), 2)",40280.0
+disturbed_train,65,LawsonDP54(),40316.0
+disturbed_train,65,"GeneralizedLawson(LawsonDP54(), 1)",41846.1310702828
+disturbed_train,65,Relaxation(LawsonDP54()),43687.0
+disturbed_train,65,LawsonTsit54(),45200.0
+disturbed_train,65,LawsonDP54() with equal steps,49153.0
+disturbed_train,65,LawsonVerner(6),53366.0
+disturbed_train,65,Krogstad4(),59959.87522202591
+disturbed_train,65,ETDRK4(),61200.062311387046
+disturbed_train,65,DingKang43(),61212.579758634165
+disturbed_train,65,LawsonVerner(9),64429.0
+disturbed_train,65,LawsonVerner(7),65288.0
+disturbed_train,65,HochbruckOstermann4(),72663.99860405423
+disturbed_train,65,Krogstad43(),74968.6461331959
+disturbed_train,65,ETDRK43(),76519.18666110105
+disturbed_train,65,"ModifiedLawson(LawsonVerner(8), 1)",85382.0
+disturbed_train,65,"GeneralizedLawson(LawsonVerner(8), 1)",85889.0349547119
+disturbed_train,65,LawsonVerner(8),86185.1325467668
+disturbed_train,65,LawsonVerner(8) with equal steps,86259.695595925
+disturbed_train,65,OptimizedLawson(LawsonVerner(8)),88018.92428281874
+disturbed_train,65,ETDHeun21(),1.3143728329605944e6
+disturbed_train,65,ClassicalRK4(),1.321124e6
+disturbed_train,129,LawsonRK43(),39774.52579361148
+disturbed_train,129,DingKang43(),61212.5797583409
+disturbed_train,129,Krogstad43(),74968.64611534671
+disturbed_train,129,ETDRK43(),76519.1866241152
+disturbed_train,129,"GeneralizedLawson(LawsonDP54(), 1)",166075.23522184524
+disturbed_train,129,LawsonDP54(),166794.3336394127
+disturbed_train,257,DingKang43(),61212.57976431124
+disturbed_train,257,Krogstad43(),74968.64615466281
+disturbed_train,257,ETDRK43(),76519.18665176297
+disturbed_train,257,LawsonRK43(),578993.6231458908
+disturbed_train,257,LawsonDP54(),680996.0
+disturbed_train,257,"GeneralizedLawson(LawsonDP54(), 1)",686894.0
