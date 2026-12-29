@@ -148,7 +148,13 @@ end
 end
 
 @testset "seek a counted hit and check every finer error" begin
-    visitor(w,n) = (n == 2 && (w.evaluations[] += 2); n == 3 ? w.initial : TARGET)
+    function visitor(w, n)
+        t0 = time_ns()
+        while time_ns() == t0
+        end
+        n == 2 && (w.evaluations[] += 2)
+        return n == 3 ? w.initial : TARGET
+    end
     t = compare(WAVE, visitor; settings = [1,2], target = TARGET)
     @test_logs (:warn, r"Skipping runs with no counted evaluations") @test cost_at(t,1e-6)[1][3] == 2
     @test cost_at(t,1e-6; cost = :seconds)[1][3] == first(t).seconds
