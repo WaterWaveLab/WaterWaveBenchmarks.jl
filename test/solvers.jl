@@ -92,7 +92,8 @@ end
     @test c_cost[1].case === :bbm_solitary && c_cost[1].method == "Fourier spectral"
     @test !ismissing(c_cost[1][3]) && !ismissing(c_cost[2][3]) && c_cost[1][3] < c_cost[2][3]
     c_sec = cost_at(t, 1e-3; cost = :seconds)
-    @test c_sec[1].method == "Fourier spectral" && c_sec[1][3] > 0
+    @test length(c_sec) == 2 && all(r -> !ismissing(r[3]) && r[3] > 0, c_sec)
+    @test Set(r.method for r in c_sec) == Set(["Fourier spectral", "2nd-order FD"])
     c_bytes = cost_at(t, 1e-3; cost = :bytes)
     @test c_bytes[1][3] > 0
 end
