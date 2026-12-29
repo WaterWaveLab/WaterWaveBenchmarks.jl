@@ -1,7 +1,7 @@
 <!-- Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org) -->
 # Tutorial: Compare finite-volume schemes on bores and moving shorelines
 
-We test whether upgrading first-order Rusanov to second-order MUSCL–Hancock ([Toro2009](@cite), §14.4, pp. 505 to 508) with hydrostatic reconstruction ([Audusse2004](@cite), §2, p. 2053, Eqs. (2.9) to (2.14)) pays back its extra stencil work across Stoker's wet-bed dam-break and Thacker's parabolic canal (see [shallow-water proofs](@manual:shallow-benchmarks)). All five blocks below share one Julia session (start Julia as on [the first page](index.md); the complete script is `docs/examples/tut_shallow.jl`).
+We compare first-order Rusanov against second-order MUSCL–Hancock with hydrostatic reconstruction across discontinuous bores and moving shorelines. The schemes follow [Toro2009](@cite), §14.4, pp. 505 to 508, and [Audusse2004](@cite), §2, p. 2053, Eqs. (2.9) to (2.14), tested on the wet-bed dam-break of [Stoker1957](@cite), §10.8, pp. 334 to 337, and the parabolic canal of [Thacker1981](@cite), pp. 503 to 504 (see [shallow-water proofs](@manual:shallow-benchmarks)). All five blocks below share one Julia session (start Julia as on [the first page](index.md); the complete script is `docs/examples/tut_shallow.jl`).
 
 ## Step 1: Exact Rankine–Hugoniot jump, Thacker volume and numerical fluxes
 

@@ -28,6 +28,18 @@ function calJ_series(ν::T, z::T) where {T<:AbstractFloat}
     end
 end
 
+"""
+    calJ(ν, z)
+
+Evaluate the normalized Bessel eigenfunction
+`calJ(ν, z) = ₀F₁(; ν + 1; −z²/4) = 2^ν Γ(ν + 1) z^(−ν) J_ν(z)` in generic
+floating-point precision for real order `ν > −1` and real argument `z`, used in
+the sloping-beach and power-law bay run-up solutions of
+[Carrier and Greenspan (1958)](@cite:Carrier1958) and
+[Rybkin et al. (2014)](@cite:Rybkin2014). Uses the direct hypergeometric series
+for `|z| ⩽ 2` and Miller's stable downward recurrence for `|z| > 2`
+([Press et al. (2007)](@cite:Press2007), §5.4.1, pp. 220 to 221).
+"""
 function calJ(ν::T, z::T) where {T<:AbstractFloat}
     ν > -one(T) || throw(DomainError(ν, "order ν must satisfy ν > −1"))
     isfinite(z) || throw(DomainError(z, "argument z must be finite"))
@@ -47,7 +59,15 @@ function calJ(ν::T, z::T) where {T<:AbstractFloat}
     return c_curr
 end
 
-# Evaluate (calJ(ν, z), calJ(ν + 1, z), calJ(ν + 2, z)) in a single downward sweep.
+"""
+    calJ_triple(ν, z)
+
+Evaluate `(calJ(ν, z), calJ(ν + 1, z), calJ(ν + 2, z))` in a single downward
+Miller recurrence sweep ([Press et al. (2007)](@cite:Press2007), §5.4.1,
+pp. 220 to 221) for the potential and velocity derivatives in
+[Carrier and Greenspan (1958)](@cite:Carrier1958) and
+[Rybkin et al. (2014)](@cite:Rybkin2014).
+"""
 function calJ_triple(ν::T, z::T) where {T<:AbstractFloat}
     ν > -one(T) || throw(DomainError(ν, "order ν must satisfy ν > −1"))
     isfinite(z) || throw(DomainError(z, "argument z must be finite"))
@@ -76,8 +96,14 @@ function calJ_triple(ν::T, z::T) where {T<:AbstractFloat}
     return (c_curr, c1, c2)
 end
 
-# Gauss-Legendre nodes and weights on [−1, 1] of order N in generic precision T,
-# computed by Newton iteration on P_N(x) = 0 with Tricomi initial guesses.
+"""
+    gauss_legendre(T, N)
+
+Compute the `N`-point Gauss–Legendre nodes and weights on `[−1, 1]` in generic
+floating-point precision `T` by Newton iteration on the Legendre polynomial
+recurrence ([Press et al. (2007)](@cite:Press2007), §4.6.1, pp. 183 to 184,
+Eqs. (4.6.10) and (4.6.16)).
+"""
 function gauss_legendre(::Type{T}, N::Int) where {T<:AbstractFloat}
     m = (N + 1) ÷ 2
     nodes = Vector{T}(undef, N)

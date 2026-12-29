@@ -1,7 +1,7 @@
 <!-- Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org) -->
 # Tutorial: Verify a closed-basin potential-flow solver
 
-Closed tanks with rigid sloping walls catch boundary-condition errors that periodic grids never see. Here we check the exact geometry, frequencies and wall impermeability `u = w` of Lamb's 45° V-shaped basin modes (`:v_basin_rocking` and `:v_basin_symmetric`, see [closed basins](@manual:basins)), then compare a harmonic Trefftz boundary-collocation Dirichlet–Neumann solver ([Kita1995](@cite), §1, p. 3) with and without rigid-wall rows. All four blocks below share one Julia session (start Julia as on [the first page](index.md); the complete script is `docs/examples/tut_basin.jl`).
+Closed tanks with rigid sloping walls catch boundary-condition errors that periodic grids never see. Here we check the exact geometry, frequencies and wall impermeability `u = w` of the 45° V-shaped basin modes of [Lamb1916](@cite), §258, pp. 435 to 436 (`:v_basin_rocking` and `:v_basin_symmetric`, see [closed basins](@manual:basins)), then compare a harmonic Trefftz boundary-collocation Dirichlet–Neumann solver ([Kita1995](@cite), §1, p. 3) with and without rigid-wall rows. All four blocks below share one Julia session (start Julia as on [the first page](index.md); the complete script is `docs/examples/tut_basin.jl`).
 
 ## Step 1: Exact basin geometry, frequencies and wall impermeability
 

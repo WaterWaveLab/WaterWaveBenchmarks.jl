@@ -31,7 +31,7 @@ julia --project=comparisons -e '
   display(cost_at(vcat(train_trials.(TRAIN_GRIDS)...), 1e-6))'
 ```
 
-First collect counts on eligible methods. Exclude backwards stages on damped waves, optimised frames without diagonal rates and relaxation without an invariant. The solitary Serre trials for Heun can run separately. Merge before pricing. After all counts, regenerate the targets and time the selected hit and preceding successful miss where available at 10⁻⁶. Require identical counts and errors. Only the three exponential pairs receive extra grid timings.
+First collect counts on eligible methods, including the undamped higher-order pairs of [Cash1990](@cite) and [Verner1978](@cite). Exclude backwards stages on damped waves, optimised frames ([Lovisetto2022](@cite)) without diagonal rates and relaxation ([Ketcheson2019](@cite); [Ranocha2020](@cite)) without an invariant. The solitary Serre trials for Heun can run separately. Merge before pricing. After all counts, regenerate the targets and time the selected hit and preceding successful miss where available at 10⁻⁶. Require identical counts and errors. Only the three exponential pairs ([Cox2002](@cite); [Kassam2005](@cite); [Krogstad2005](@cite); [Ding2017a](@cite)) receive extra grid timings.
 
 Each sweep records wave, method, setting, error, calls, seconds, failure and grid size, then reference label, precision, parameters, automatic selection and both reference discrepancies. Compare like sweeps by method and setting. Count unmatched keys and changes to calls, errors and failures. Ignore seconds. The largest finite relative change uses `max(|old|, 10⁻³⁰⁰)` in the denominator. See [full protocol](@manual:protocol) for the full protocol.
 
@@ -50,11 +50,11 @@ To replace the full collection run `nice -n 15 julia --project=comparisons compa
 ## Can I reproduce every count?
 
 The saved results come from Julia 1.13.5 with Float64. Another version can
-round differently. Most counts then stay the same, but `Relaxation` corrects each
-step to conserve the energy, and roundoff can change the number of corrections
-and the next step. The table gives the estimated calls of
-`Relaxation(LawsonDP54())` at final error 10⁻⁶ on two versions. The differences
-leave the choice of method unchanged.
+round differently. Most counts then stay the same, but `Relaxation` ([Ketcheson2019](@cite);
+[Ranocha2020](@cite)) corrects each step to conserve the energy, and roundoff can change
+the number of corrections and the next step. The table gives the estimated calls of
+`Relaxation(LawsonDP54())` ([Lawson1967](@cite); [Dormand1980](@cite)) at final error
+10⁻⁶ on two versions. The differences leave the choice of method unchanged.
 
 | Wave | Julia 1.13.5 | Julia 1.10.14 |
 | --- | ---: | ---: |

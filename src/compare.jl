@@ -71,10 +71,17 @@ Agreement gives evidence of accuracy, never a bound. The last distance also
 includes the effects of the grid, finite domain and rounding.
 
 The state comes from `LawsonVerner(9)` at the relative tolerance `50eps(T)` and
-is compared with `LawsonVerner(7)`. When `w.parameters.damped` is true these are
-`LawsonVerner(6)` and `LawsonTsit54()`, whose stages never go back in time. For
-the film they are `Krogstad4()` and `HochbruckOstermann4()` with 10,000 equal
-steps each.
+is compared with `LawsonVerner(7)`, combining the integrating factor of
+[Lawson (1967)](@cite:Lawson1967) with the embedded high-order pairs of
+[Verner (1978)](@cite:Verner1978). When `w.parameters.damped` is true these are
+`LawsonVerner(6)` and `LawsonTsit54()` ([Tsitouras (2011)](@cite:Tsitouras2011)),
+whose stages never go back in time. For the falling film
+([Kassam and Trefethen (2005)](@cite:Kassam2005), p. 1222) they are
+`Krogstad4()` ([Krogstad (2005)](@cite:Krogstad2005)) and
+`HochbruckOstermann4()` ([Hochbruck and Ostermann (2005)](@cite:Hochbruck2005);
+[Hochbruck and Ostermann (2010)](@cite:Hochbruck2010)) with 10,000 equal steps
+each, separating temporal integration error from grid truncation as in
+[Roache (1997)](@cite:Roache1997), p. 123.
 
 ```jldoctest
 julia> using WaterWaveBenchmarks
@@ -164,7 +171,12 @@ finished, and a run stopped by its budget reads `evaluation budget exhausted`.
 With `target = nothing` the reference is `reference(w).state`.
 
 Adaptive methods start at tolerance 0.01 and descend by decades to machine
-precision. Fixed methods double from eight steps. Stop below the smallest
+precision, building work-precision sweeps in the sense of
+[Hairer et al. (1993)](@cite:Hairer1993a), §II.10, pp. 249 to 253, for
+integrating-factor ([Lawson (1967)](@cite:Lawson1967)) and exponential
+integrators ([Cox and Matthews (2002)](@cite:Cox2002);
+[Kassam and Trefethen (2005)](@cite:Kassam2005);
+[Krogstad (2005)](@cite:Krogstad2005)). Fixed methods double from eight steps. Stop below the smallest
 request, on exhausting the budget after a run that stayed within it or
 after three budget stops in a row. Try two logarithmically spaced
 settings inside each crossing interval and each interval touching a budget
@@ -359,8 +371,10 @@ solver stands out from a slow one.
 
 Read settings from coarse to fine. A breakdown counts as a miss. Ignore
 budget stops. Between the last miss and the next hit, interpolate in both
-logarithms if costs increase and the two errors are positive and finite.
-Otherwise use the observed hit. This describes only the settings tested.
+logarithms if costs increase and the two errors are positive and finite,
+evaluating work at equal global accuracy following
+[Hairer et al. (1993)](@cite:Hairer1993a), §II.10, pp. 249 to 253, Figs. 10.5
+and 10.6. Otherwise use the observed hit. This describes only the settings tested.
 Automatic sweeps require two successive finished hits. An explicit list
 uses only the trials supplied. Uncounted runs still test accuracy. For a
 price in evaluations continue to the first counted hit. Never pool rows

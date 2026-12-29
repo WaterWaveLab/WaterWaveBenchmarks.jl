@@ -13,4 +13,4 @@ Check the number of fields, their axes and their element types against `w.initia
 
 ## Why did the ranking change?
 
-Compare the wave, grid, precision and [reference](trust.md) first. Then look at the [worst ratio](scores.md) and the wave that sets it. A single difficult wave can decide the order. A comparison at equal local tolerance answers a different question from a comparison at equal final error.
+Compare the wave, grid, precision and [reference](trust.md) first, separating grid errors from time errors as in [Roache1997](@cite), p. 123. Then look at the [worst ratio](scores.md) and the wave that sets it. A single difficult wave can decide the order. A comparison at equal local tolerance answers a different question from a work-precision comparison at equal final error ([Hairer1993a](@cite), §II.10, pp. 249 to 253).

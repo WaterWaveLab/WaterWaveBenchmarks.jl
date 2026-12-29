@@ -17,7 +17,7 @@
     "suits": "Use it for one low wave at any depth. The test checks the direction and the speed of the crest. It also fixes the sign of the potential, which a correct amplitude cannot show.",
     "conserves": "The volume and the sum of kinetic and potential energy stay constant. The travelling sine has mean energy ``g a^2/2`` per unit density and horizontal area.",
     "solutions": "With amplitude ``a`` and wavenumber ``\\kappa`` (or ``(\\kappa_x,\\kappa_y)`` in two horizontal directions with ``\\kappa=\\sqrt{\\kappa_x^2+\\kappa_y^2}``), take ``\\eta=a\\cos\\theta`` and ``\\psi=(ag/\\omega)\\sin\\theta``, where ``\\theta=\\kappa\\cdot x-\\omega t`` and ``\\omega^2=g\\kappa\\tanh(\\kappa d)``.",
-    "source": "Laplace stated the formula for the frequency in 1776 and Poisson derived it soundly in 1818, see [Craik2004](@cite), pp. 3 and 6. Negate the potential of [Dean1991](@cite), p. 62, Eqs. (3.42) to (3.43), at the level of still water.",
+    "source": "Laplace stated the formula for the frequency in 1776 and Poisson derived it soundly in 1818, see [Craik2004](@cite), pp. 3 and 6. For the linearised surface system see [Craig1993](@cite), §2, p. 75, Eqs. (2.7) and (2.10), and [Lannes2013](@cite), §1.3.2, pp. 14 to 15, Eqs. (1.18) and (1.22). Negate the potential of [Dean1991](@cite), p. 62, Eqs. (3.42) to (3.43), at the level of still water.",
     "use": "Set `w = wave(:linear)` for one horizontal dimension or `b = benchmark(:linear_2d)` for an oblique two-dimensional wave.",
     "covers": ["linear", "linear_2d"]
   },
@@ -35,7 +35,7 @@
     "suits": "Use it for a narrow group of low waves on deep water. The tests check whether a packet recovers its shape and its phase after compression. An error in phase alone leaves the modulus unchanged.",
     "conserves": "The action and momentum are the spatial means of ``\\lvert\\psi\\rvert^2`` and ``\\mathrm{Im}(\\overline{\\psi}\\,\\psi_x)``.",
     "solutions": "A solitary packet travels unchanged and a bound pair narrows and widens on the line. A periodic breather grows from a uniform background and returns to it in modulus. The test starts at maximum compression.",
-    "source": "For the deep water envelope see [Zakharov1968](@cite), pp. 192 to 193, Eqs. (2.9) and (2.11). For the breather see [Akhmediev1986](@cite), p. 1090, Eq. (11), with the phase factor ``-i\\exp(it)``.",
+    "source": "For the deep water envelope see [Zakharov1968](@cite), pp. 192 to 193, Eqs. (2.9) and (2.11). For the bright soliton see [Zakharov1972](@cite), pp. 62 to 63, Eqs. (3) and (6), and for both the soliton and the bound pair of Satsuma and Yajima (1974) see [Agrawal2007a](@cite), pp. 130, 132, 135 and 172, Eqs. (5.2.13) and (5.2.23). For the periodic breather see [Akhmediev1985](@cite), pp. 895 to 896, Eqs. (9) and (11), [Akhmediev1986](@cite), p. 1090, Eq. (11) (with phase factor ``-i\\exp(it)``), and [Akhmediev1987](@cite), pp. 814 and 818.",
     "use": "Choose `wave(:soliton)`, `wave(:bound_state)` or `wave(:breather)`. Use [`on_grid`](@ref) to see the complex field.",
     "covers": ["soliton", "bound_state", "breather"]
   },
@@ -53,7 +53,7 @@
     "suits": "Use it for long low waves that run one way. The tests look for cancellation in a stationary train and for the displacement left by a collision. In the disturbed train five pairs of modes no longer travel together.",
     "conserves": "The mean and mean square stay constant. The library calls them `mass` and `momentum`.",
     "solutions": "The periodic trains have ``u=c/6+\\mathrm{cn}^2(x-ct\\,|\\,1/2)`` with elliptic parameter one half and speed zero or one. Two solitary waves overtake on the line. The disturbed train needs a numerical reference.",
-    "source": "[Boussinesq1877](@cite) printed the equation before Korteweg and de Vries in 1895, see p. 360, footnote 1, Eq. (283 bis). For the periodic waves see [Whitham1974](@cite), pp. 469 to 470, Eqs. (13.108) to (13.116).",
+    "source": "The equation appeared in [Boussinesq1877](@cite), p. 360, footnote 1, Eq. (283 bis), and was studied with its periodic cnoidal waves in [Korteweg1895](@cite), pp. 424, 428 and 431 to 434, Eq. (11) and §III. For the cnoidal solution see [Whitham1974](@cite), pp. 469 to 470, Eqs. (13.108) to (13.116), [Drazin1989](@cite), p. 28, Eq. (2.14), and [Ablowitz2011](@cite), pp. 190 to 191, Eqs. (8.5) to (8.6); for the two-soliton collision see [Hirota2004](@cite), pp. 43, 49 and 195, Eqs. (1.222) to (1.225).",
     "use": "Choose `wave(:steady_train)`, `wave(:cnoidal)`, `wave(:disturbed_train)` or `wave(:overtaking)`.",
     "covers": ["cnoidal", "steady_train", "disturbed_train", "overtaking"]
   },
@@ -72,7 +72,7 @@
     "suits": "Use it for a steep front that viscosity smooths. The two tests measure the extra work of carrying the same front in a uniform current. The current also increases the norm in the denominator of the relative error.",
     "conserves": "The mean velocity stays at the current ``U``. Viscosity drains the mean square at twice ``\\nu`` times the mean of ``u_x^2``.",
     "solutions": "Take ``u=U-2\\nu\\partial_x\\ln(1+b\\cos(x-Ut))`` with ``b=0.99\\exp(-\\nu t)``. The current is zero or one and ``\\nu=0.05``.",
-    "source": "For Bateman’s use of the equation in 1915 and Burgers’ model of turbulence see [Cole1951](@cite), p. 225. For the heat transformation see [Hopf1950](@cite), pp. 203 to 204, and [Cole1951](@cite), p. 230.",
+    "source": "For Bateman’s use of the equation in 1915 and Burgers’ model of turbulence see [Cole1951](@cite), p. 225. For the heat transformation see [Hopf1950](@cite), pp. 203 to 204, [Cole1951](@cite), p. 230, and [Whitham1974](@cite), pp. 97 to 98, Eqs. (4.6) to (4.7).",
     "use": "Compare `wave(:viscous_bore)` with `wave(:carried_bore)`.",
     "covers": ["viscous_bore", "carried_bore"]
   },
@@ -90,7 +90,7 @@
     "suits": "Use it for slow ripples on a film that runs down a plane. The test shows how a solver treats short waves that decay much faster than the long waves grow.",
     "conserves": "The mean thickness stays fixed. The mean square of the disturbance can rise or fall.",
     "solutions": "Every constant solves the equation. The growing disturbance in this test needs a numerical reference.",
-    "source": "Homsy and Nepomnyashchy derived the equation for films in 1974, see [Saprykin2005](@cite), pp. 117105-1 and 117105-15. For the work of Nepomnyashchy see also [Oron1997](@cite), p. 971, Eq. (6.7). For the initial condition see [Kassam2005](@cite), p. 1222, Eq. (3.3).",
+    "source": "Homsy and Nepomnyashchy derived the equation for films in 1974, see [Saprykin2005](@cite), pp. 117105-1 and 117105-15. For the work of Nepomnyashchy, Kuramoto and Tsuzuki (1975, 1976) and Sivashinsky (1977) see [Oron1997](@cite), p. 971, Eq. (6.7). For the initial condition see [Kassam2005](@cite), p. 1222, Eq. (3.3).",
     "use": "Use `w = wave(:falling_film)` and compare with [`reference`](@ref).",
     "covers": ["falling_film"]
   },
@@ -113,7 +113,7 @@
     "suits": "Use it for a sea of many weak waves with the frequencies of deep water. The tests check the frequency of one mode and compare a random sea with and without damping.",
     "conserves": "Without damping the action and momentum of the complex field stay constant. Drag acts most strongly on long waves and viscosity on short ones. Both remove action and spare the mean. Only `damped_turbulence` uses ``\\gamma(k)=1/(20\\lvert k\\rvert)+(k/J)^8`` for ``k\\neq 0``, with ``J`` set by `largest`.",
     "solutions": "An undamped mode ``A\\exp(i(\\kappa x-\\omega t))`` with positive wavenumber and real amplitude has ``\\omega=\\sqrt{\\kappa}+A^2/\\kappa``. Both random seas need numerical references.",
-    "source": "For the conservative part see [Majda1997](@cite), p. 11, Eq. (2.1), with ``\\alpha=1/2`` and ``\\beta=1`` in their convention.",
+    "source": "For the conservative part see [Majda1997](@cite), p. 11, Eq. (2.1), with ``\\alpha=1/2`` and ``\\beta=1`` in their convention. For the sign convention see [Cousins2014](@cite), p. 49, Eq. (1), for the exact nonlinear plane wave see [Du2023](@cite), §2, p. 5, after Eq. (4), and for the deterministic phase generator see [Press2007](@cite), §7.1.2, p. 348, generator C1.",
     "use": "Use `wave(:plane_wave)`, `wave(:turbulence)` or `wave(:damped_turbulence)`. Keep `largest` fixed when refining a sea.",
     "covers": ["plane_wave", "turbulence", "damped_turbulence"]
   },
@@ -138,7 +138,7 @@
     "suits": "Use it for a sea that is fed and damped for a long time. The two tests follow sharp peaks after many waves have already interacted. The focusing sea has ``\\lambda=-1`` and ``\\nu=2.1\\times10^{-47}``. The defocusing sea has ``\\lambda=1`` and ``\\nu=5.39\\times10^{-48}``.",
     "conserves": "The mean stays zero. The gain is ``F=0.2`` on ``6\\leqslant\\lvert k\\rvert\\leqslant 9`` and zero elsewhere. It adds action in proportion to the action already in each mode. Total action may rise or fall.",
     "solutions": "A single mode with ``k\\neq 0`` stays a single mode and its modulus changes by the factor ``\\exp(-\\gamma(k)t)``. Both developed seas need numerical references.",
-    "source": "[Majda1997](@cite) introduced the conservative model, see p. 11, Eq. (2.1). For both signs of ``\\lambda`` see [Zakharov2001](@cite), p. 575, Eq. (2.1), and for the forcing and damping pp. 591 to 592, Eq. (12.1) and Section 13. Here the forcing acts on both signs of ``k`` and the short wave sink moves to mode 255.",
+    "source": "The conservative model was introduced in [Majda1997](@cite), p. 11, Eq. (2.1). For both signs of ``\\lambda`` see [Zakharov2001](@cite), p. 575, Eq. (2.1), and for the forcing and damping pp. 591 to 592, Eq. (12.1) and Section 13. Here the forcing acts on both signs of ``k`` and the short wave sink moves to mode 255.",
     "use": "Choose `wave(:focusing_sea)` or `wave(:defocusing_sea)`.",
     "covers": ["focusing_sea", "defocusing_sea"]
   },
@@ -161,7 +161,7 @@
     "suits": "Use them for long waves, low or high, that run both ways. The two tests measure the cost of recovering the velocity from two fields at every evaluation of the flux.",
     "conserves": "Volume and the integral of ``G=Hq`` stay constant, where ``q=u-(H^3u_x)_x/(3H)``. The continuous equations also conserve energy. On a finite Fourier band the energy can drift a little either way when the wave is well resolved.",
     "solutions": "A solitary crest of height ``a`` travels at ``c=\\sqrt{g(d+a)}``. The second test follows a periodic train. Both have ``u=c\\eta/H``.",
-    "source": "[Serre1953a](@cite) derived the equations, see p. 860, Eq. (22). [Su1969](@cite) found them again, see p. 536, and [Green1976](@cite) did so over an uneven bed, see p. 244. For this form see [LeMetayer2010](@cite), p. 2038, Eqs. (10) to (12), and for the profiles [Carter2011](@cite), pp. 260 to 261, Eqs. (6), (7) and (9). The solitary one is known by the name of Rayleigh.",
+    "source": "The flat-bed equations were derived in [Serre1953a](@cite), p. 860, Eq. (22), rediscovered in [Su1969](@cite), p. 536, and extended to an uneven bed in [Green1976](@cite), p. 244. For the conservation-law form in ``(H,G)`` see [LeMetayer2010](@cite), p. 2038, Eqs. (10) to (12), [Dutykh2011a](@cite), p. 766, Eqs. (2.13) to (2.15) at ``\\beta=1/3``, and [Zoppou2017](@cite), p. 74, Eqs. (12) to (13); for the travelling profiles see [El2006](@cite), p. 027104-4, Eqs. (8) to (10), and [Carter2011](@cite), pp. 260 to 261, Eqs. (6), (7) and (9). The solitary profile goes back to Rayleigh (1876).",
     "use": "Use `wave(:serre_solitary)` or `wave(:serre_cnoidal)`. Read the mean of ``G`` as `momentum` in [`conserved_quantities`](@ref).",
     "covers": ["serre_solitary", "serre_cnoidal"]
   },
@@ -183,7 +183,7 @@
     "suits": "Use these benchmarks to verify boundary-integral, finite-element and spectral-element solvers on impermeable corners, sloping walls and moving contact lines.",
     "conserves": "Excess water volume vanishes identically and total linear energy stays constant: ``L g a^2/4`` in a rectangle of length ``L``, ``g a^2 d/3`` for the V-basin rocking mode, and ``(g a^2 d/8)(1/\\cos^2 s + 1/\\cosh^2 s)`` for the symmetric V-basin mode where ``\\tan s + \\tanh s = 0``.",
     "solutions": "Standing modes separate in space and time with frequencies ``\\omega = \\sqrt{g k \\tanh(kd)}`` in a rectangle, ``\\omega = \\sqrt{g/d}`` for the antisymmetric V-basin rocking mode, and ``\\omega = \\sqrt{g k \\tanh(kd)}`` with ``kd = s \\approx 2.36502`` for the symmetric two-node V-basin mode.",
-    "source": "[Lamb1916](@cite), §257, p. 433, Eqs. (1) to (5), and §258, pp. 435 to 436, Eqs. (2) to (5) and (11) to (13) (with the velocity potential sign reversed and Eq. (13) divided by ``g``); [Dean1991](@cite), pp. 62 to 63.",
+    "source": "Standing modes in rectangular and V-shaped basins are derived in [Lamb1916](@cite), §257, p. 433, Eqs. (1) to (5), and §258, pp. 435 to 436, Eqs. (2) to (5) and (11) to (13) (with the velocity potential sign reversed and Eq. (13) divided by ``g``); see also [Dean1991](@cite), pp. 62 to 63.",
     "use": "Call `benchmark(:rectangular_sloshing)`, `benchmark(:v_basin_rocking)` or `benchmark(:v_basin_symmetric)` and query [`evaluate`](@ref) on the surface or in the interior.",
     "covers": ["rectangular_sloshing", "v_basin_rocking", "v_basin_symmetric"]
   },
@@ -208,7 +208,7 @@
     "suits": "Use these six benchmarks to test wet-dry shoreline tracking, non-breaking run-up, rotating parabolic oscillations, dry-bed rarefactions and shock-capturing bores.",
     "conserves": "Total water volume is conserved across moving shorelines; smooth flows conserve mechanical energy, whereas the Stoker bore dissipates energy across the shock while conserving mass and momentum flux through the Rankine–Hugoniot jump.",
     "solutions": "Includes Carrier–Greenspan periodic, power-law bay and three-harmonic packet run-up in the seaward hodograph chart ``\\sigma = 4\\sqrt{m H}``, Thacker’s planar oscillation in a parabolic canal, Ritter’s dry-bed rarefaction, and Stoker’s wet-bed rarefaction plus bore.",
-    "source": "[Carrier1958](@cite), pp. 98 to 101, Eqs. (2.1) to (2.16); [Thacker1981](@cite), pp. 503 to 504, Eqs. (33) to (35); [Stoker1957](@cite), §10.5, pp. 312 to 313, Eqs. (10.5.7) to (10.5.9), and §10.8, pp. 334 to 337, Eqs. (10.8.1) to (10.8.9).",
+    "source": "Sloping-beach run-up is derived in [Carrier1958](@cite), pp. 98 to 101, Eqs. (2.1) to (2.16) (see also [Synolakis1987](@cite), §2, pp. 524 to 526), and extended to power-law bays in [Rybkin2014](@cite), §2, pp. 419 to 421, Eqs. (2.15) to (2.28). Planar parabolic-canal oscillations appear in [Thacker1981](@cite), pp. 503 to 504, Eqs. (33) to (35), while the dry-bed rarefaction of Ritter (1892) and the wet-bed bore are presented in [Stoker1957](@cite), §10.5, pp. 312 to 313, Eqs. (10.5.7) to (10.5.9), and §10.8, pp. 334 to 337, Eqs. (10.8.1) to (10.8.9).",
     "use": "Call `benchmark` with `:thacker_planar`, `:ritter_dambreak`, `:stoker_dambreak`, or the three Carrier–Greenspan names (`:carrier_greenspan_periodic`, `:carrier_greenspan_bay`, `:carrier_greenspan_packet`); track fronts with [`shoreline`](@ref).",
     "covers": ["carrier_greenspan_periodic", "carrier_greenspan_bay", "carrier_greenspan_packet", "thacker_planar", "ritter_dambreak", "stoker_dambreak"]
   },
@@ -233,7 +233,7 @@
     "suits": "Use this benchmark to verify two-dimensional wetting-and-drying schemes, rotational symmetry preservation on Cartesian grids and Coriolis balance.",
     "conserves": "Total water volume ``V = \\pi L^2 d_0/2`` and total mechanical energy stay constant over every oscillation cycle of angular frequency ``\\omega = \\sqrt{8 g d_0/L^2 + f^2}``.",
     "solutions": "Thacker’s axisymmetric curved-surface oscillation contracts and expands with shoreline radius ``R(t) = L (1 - A^2)^{-1/4} \\sqrt{1 - A\\cos(\\omega t)}`` and linear radial and azimuthal velocity components.",
-    "source": "[Thacker1981](@cite), pp. 504 to 505, Eqs. (43), (50) and (51), with the exact volume ``V = \\pi L^2 d_0/2`` correcting the printed factor ``\\eta`` in Eq. (47).",
+    "source": "The axisymmetric rotating bowl oscillation is derived in [Thacker1981](@cite), pp. 504 to 505, Eqs. (43), (50) and (51), with the exact volume ``V = \\pi L^2 d_0/2`` correcting the printed factor ``\\eta`` in Eq. (47).",
     "use": "Call `benchmark(:thacker_bowl; f = 0.0)` and query `evaluate(b, x, y, t)` and `shoreline(b, t)`.",
     "covers": ["thacker_bowl"]
   },
@@ -257,7 +257,7 @@
     "suits": "Use this benchmark to verify steep-bed hyperbolic solvers, exact well-balanced steady states and the non-hydrostatic bed-slope momentum term.",
     "conserves": "Steady flows conserve the discharge ``Q = H u = d_0 u_0`` and the steep-bed Bernoulli head ``g\\eta + u^2(1 + d_x^2)/2 = u_0^2/2`` everywhere.",
     "solutions": "Over a smooth bump the normalised depth ``Z = H/d_0`` solves the exact cubic ``Z^3 - (d(x)/d_0 + \\mathrm{Fr}^2/2) Z^2 + (\\mathrm{Fr}^2/2)(1 + d_x^2) = 0`` with supercritical and subcritical smooth branches whenever ``4\\alpha^3 > 27\\beta``.",
-    "source": "[Dutykh2013](@cite), pp. 9770 to 9772, Eqs. (2.12) to (2.13) and §2.3, and [Clamond2024](@cite), §4.7.3, with the exact depth term ``d(x)/d_0`` restored in the Bernoulli cubic.",
+    "source": "The steep-bed variational system and steady bump flows are derived in [Dutykh2013](@cite), pp. 9770 to 9772, Eqs. (2.12) to (2.13) and §2.3, and in [Clamond2024](@cite), §4.7.3, with the exact depth term ``d(x)/d_0`` restored in the Bernoulli cubic.",
     "use": "Call `benchmark(:msv_steady_flow; branch = :supercritical)` or `:subcritical` and evaluate `H`, `η`, `u`, `w_bed` and `U`.",
     "covers": ["msv_steady_flow"]
   },
@@ -281,7 +281,7 @@
     "suits": "Use this benchmark to verify high-order dispersive shallow-water solvers and compare classical Serre (``\\beta = 0``) against improved dispersion (``\\beta = 2/15``) to arbitrary floating-point precision.",
     "conserves": "Mass, momentum and the modified variational energy ``\\int (H u^2/2 + (2 + 3\\beta) H^3 u_x^2/12 + g H^2(1 + \\beta H_x^2/2)/2)\\,\\mathrm{d}x`` stay constant along smooth solutions; the solitary wave travels at speed ``c = \\sqrt{g(d + a)}``.",
     "solutions": "In parametric coordinate ``\\xi`` the elevation is ``\\eta = a/\\cosh^2(\\kappa\\xi/2)`` with ``\\kappa d = \\sqrt{6(F - 1)/((2 + 3\\beta)F - 3\\beta)}``, ``F = 1 + a/d``, and physical position given by an explicit monotonic quadrature ``x(\\xi)``.",
-    "source": "[Clamond2015c](@cite), pp. 249 to 251, Eqs. (29) to (37) and (47) to (50).",
+    "source": "The variational improved-dispersion system and its exact parametric solitary wave are derived in [Clamond2015c](@cite), pp. 249 to 251, Eqs. (29) to (37) and (47) to (50).",
     "use": "Call `benchmark(:isgn_solitary; β = 2/15, a = 0.25)` or set `β = 0.0` to recover the classical Serre solitary wave.",
     "covers": ["isgn_solitary"]
   },
@@ -303,7 +303,7 @@
     "suits": "Use this benchmark to compare whole spatial discretisations (pseudospectral, finite difference, finite element) on a dimensional solitary wave with three exact invariants.",
     "conserves": "Exactly three local invariants are conserved: excess volume ``\\int \\eta\\,\\mathrm{d}x``, wave momentum ``\\rho\\sqrt{g/d}\\int(\\eta^2 + d^2\\eta_x^2/6)\\,\\mathrm{d}x`` and wave energy ``\\rho g\\int(\\eta^2 + \\eta^3/(2d))\\,\\mathrm{d}x`` per unit width.",
     "solutions": "A solitary crest of any height ``a > 0`` travels unchanged as ``\\eta = a/\\cosh^2(\\kappa(x - x_0 - c t))`` with ``c = c_0(1 + a/(2d))`` and ``\\kappa = \\sqrt{3a/(2d^2(2d + a))}``.",
-    "source": "[Peregrine1966](@cite), pp. 322 to 323, Eq. (3); [Benjamin1972a](@cite), pp. 48 to 50; [Cheviakov2023](@cite), §2.2, p. 3, Eqs. (2.8) to (2.11).",
+    "source": "The regularised long-wave equation was proposed in [Peregrine1966](@cite), pp. 322 to 323, Eq. (3), analysed in [Benjamin1972a](@cite), pp. 48 to 50, and its three exact invariants are collected in [Cheviakov2023](@cite), §2.2, p. 3, Eqs. (2.8) to (2.11).",
     "use": "Call `benchmark(:bbm_solitary)` and check [`conserved_quantities`](@ref) or pass it to [`compare_solvers`](@ref).",
     "covers": ["bbm_solitary"]
   }

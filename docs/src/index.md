@@ -20,7 +20,7 @@ Start Julia with `julia --project=@WaterWaveLab` for comparisons of your own and
 
 ## The trap in a tolerance
 
-At one tolerance, counting calls favours a run that misses the target. At final relative error 10⁻⁶ the order reverses. The example is chosen from the archive for this contrast. The wave, a random sea, has the name [wave](@number).
+At one tolerance, counting calls favours a run that misses the target. At final relative error 10⁻⁶, measured on a work-precision curve as in [Hairer1993a](@cite), §II.10, pp. 249 to 253, the order reverses. The example is chosen from the archive for this contrast. The wave, a random sea in the dispersive turbulence model of [Majda1997](@cite) and [Zakharov2001](@cite), has the name [wave](@number).
 
 [fair](@table)
 

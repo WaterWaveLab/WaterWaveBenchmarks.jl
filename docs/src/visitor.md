@@ -7,7 +7,7 @@ Enter your own solver or wave in a comparison and check that the work is counted
 
 Count every nonlinear evaluation, including rejected steps and any extra stages. Calling `w.problem.nonlinear!` does this automatically. Otherwise increment `w.evaluations[]` yourself. Leave the original fields and rates unchanged. Returning a different element type in even one field fails the trial, and so does an exception. The table keeps its first line and the comparison goes on. The check cannot detect lower precision used internally.
 
-The following program uses a midpoint in rotating coordinates for a single diagonal field. It calls the same padded product as the built-in solver.
+The following program uses a midpoint in rotating coordinates, following the integrating-factor transformation of [Lawson1967](@cite), pp. 372 to 374, for a single diagonal field. It calls the same padded product as the built-in solver.
 
 [visitor](@example)
 
@@ -23,11 +23,11 @@ The target is the exact wave, so that the error of its derivatives counts as wel
 
 ## Bring a wave
 
-The cubic equation admits a single mode with `ω = k²/2 − a²`. This example gives an ordinary problem, the initial state and the exact wave to the constructor [`BenchmarkWave`](@ref), which counts the calls itself.
+The cubic equation of [Zakharov1968](@cite) admits a single mode with `ω = k²/2 − a²`. This example gives an ordinary problem, the initial state and the exact wave to the constructor [`BenchmarkWave`](@ref), which counts the calls itself.
 
 [add](@example)
 
-Give the full spectrum `fft(u) ./ n` with the wavenumbers of `fftfreq(n, n)`, also for a real wave. Pass the resulting wave directly to [`compare`](@ref). For a wave of many modes evaluate the product on a finer grid, see [padding](@manual). A sea over a rectangle takes the pairs `x = (x, y)` and `k = (kx, ky)`, matrices of coefficients `fft(u) ./ length(u)` with x along the first axis, and an exact wave `profile(x, y, t)`. For a lasting addition register it in `src/waves.jl`, document parameters and units and test the equation independently. A new family member requires new comparisons and complete coverage for any score involving it. Keep single-frequency controls outside the ranking. See [new](@manual).
+Give the full spectrum `fft(u) ./ n` with the wavenumbers of `fftfreq(n, n)`, also for a real wave. Pass the resulting wave directly to [`compare`](@ref). For a wave of many modes evaluate the product on a finer zero-padded grid ([Canuto2006](@cite), §3.4.2, pp. 134 to 135), see [padding](@manual). A sea over a rectangle takes the pairs `x = (x, y)` and `k = (kx, ky)`, matrices of coefficients `fft(u) ./ length(u)` with x along the first axis, and an exact wave `profile(x, y, t)`. For a lasting addition register it in `src/waves.jl`, document parameters and units and test the equation independently. A new family member requires new comparisons and complete coverage for any score involving it. Keep single-frequency controls outside the ranking. See [new](@manual).
 
 ## What can the comparison detect?
 
@@ -43,4 +43,4 @@ Here the same carrier runs on 65 points for five time units. The constructor acc
 
 [plane](@example)
 
-For one diagonal field read the linear rates from `w.problem.linear.rates[1]`. Each visitor starts fresh. A split step can be a visitor too. It alternates half a step of dispersion, a rotation of the samples from `ψ` to `ψ exp(ih|ψ|²)` and another half step of dispersion. For the packet `:soliton` it takes the cubic term on the original 511 points. At the start this term differs from the padded product by about `2 × 10⁻¹²` in relative Euclidean norm. The difference grows on coarser grids. Transform lengths also differ, so equal counts need not mean equal times.
+For one diagonal field read the linear rates from `w.problem.linear.rates[1]`. Each visitor starts fresh. A split step can be a visitor too. It alternates half a step of dispersion, a rotation of the samples from `ψ` to `ψ exp(ih|ψ|²)` and another half step of dispersion, as in [Agrawal2007a](@cite). For the packet `:soliton` ([Zakharov1972](@cite)) it takes the cubic term on the original 511 points. At the start this term differs from the padded product by about `2 × 10⁻¹²` in relative Euclidean norm. The difference grows on coarser grids. Transform lengths also differ, so equal counts need not mean equal times.

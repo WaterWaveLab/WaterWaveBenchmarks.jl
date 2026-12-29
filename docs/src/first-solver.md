@@ -18,21 +18,21 @@ Then paste the six parts below one after the other into the same session.
 
 ## The equation and its exact wave
 
-In the approximation of Boussinesq, for long waves of small height, waves that travel to the right over water of constant depth `d` satisfy
+In the approximation of [Boussinesq1877](@cite), for long waves of small height, waves that travel to the right over water of constant depth `d` satisfy
 
 `η_t + c₀ η_x + (3c₀/2d) η η_x − (d²/6) η_xxt = 0` with `c₀ = √(gd)`.
 
-[Peregrine1966](@cite) derived this equation for the mean velocity of the water, see p. 322, Eq. (3). This velocity is `c₀η/d` to leading order. [Benjamin1972a](@cite) studied its mathematics. On an unbounded line a solitary wave of any height `a > 0` solves it exactly,
+This regularised equation was derived for the mean velocity of the water in [Peregrine1966](@cite), p. 322, Eq. (3). This velocity is `c₀η/d` to leading order. Its well-posedness and mathematical structure were analysed in [Benjamin1972a](@cite), pp. 48 to 50. On an unbounded line a solitary wave of any height `a > 0` solves it exactly,
 
 `η = a sech²(κ(x − x₀ − ct))` with `c = c₀(1 + a/2d)` and `κ² = 3a/(2d²(2d + a))`.
 
 To see this, insert a wave that moves at the speed `c` and integrate once. This leaves `(c₀ − c)η + (3c₀/4d)η² + (cd²/6)η″ = 0`. The profile obeys `η″ = 4κ²η − 6κ²η²/a`. The terms in `η` give `c − c₀ = (2/3)cd²κ²`, those in `η²` give `3c₀/4d = cd²κ²/a`, and together they give the two formulas. On the period of 240 m the tails of the wave are smaller than the rounding errors where the two ends meet.
 
-In Fourier space the derivative in time is alone on its side after a division by `1 + d²k²/6`. With `G = −ik/(1 + d²k²/6)` each coefficient `û` of `η` follows `dû/dt = c₀Gû + (3c₀/4d)G F(η²)`, where `F(η²)` is the coefficient of `η²`. The first term is the linear part, which WaveTimeSteppers advances exactly. The second is the force. The program leaves the upper third of the wavenumbers out of the initial wave and of the force, before the product and after it. No product of two waves then comes back disguised as a longer one.
+In Fourier space the derivative in time is alone on its side after a division by `1 + d²k²/6`. With `G = −ik/(1 + d²k²/6)` each coefficient `û` of `η` follows `dû/dt = c₀Gû + (3c₀/4d)G F(η²)`, where `F(η²)` is the coefficient of `η²`. The first term is the linear part, which WaveTimeSteppers advances exactly. The second is the force. Following the two-thirds dealiasing rule of Orszag (1971) reviewed in [Canuto2006](@cite), §3.4.2, pp. 134 to 135, the program leaves the upper third of the wavenumbers out of the initial wave and of the force, before the product and after it. No product of two waves then comes back disguised as a longer one.
 
 [first-1](@example)
 
-A phase ratio below one says that the force changes more slowly once the rotation of the free waves is taken out. The [rule](https://waterwavelab.org/docs/WaveTimeSteppers/choose.html) of WaveTimeSteppers then proposes `LawsonDP54()`.
+A phase ratio below one says that the force changes more slowly once the rotation of the free waves is taken out. The [rule](https://waterwavelab.org/docs/WaveTimeSteppers/choose.html) of WaveTimeSteppers then proposes `LawsonDP54()`, which pairs the integrating factor of [Lawson1967](@cite) with the embedded pair of [Dormand1980](@cite).
 
 ## The solver
 
@@ -62,7 +62,7 @@ The volume, the momentum and the way back still pass, because they hold for both
 
 ## The price
 
-Three methods follow the wave for ten seconds. The last column estimates the calls of the force that each needs for a final relative error of 10⁻⁶.
+Three methods follow the wave for ten seconds, compared on a common achieved final error as in the work-precision studies of [Hairer1993a](@cite), §II.10, pp. 249 to 253. The last column estimates the calls of the force that each needs for a final relative error of 10⁻⁶.
 
 [first-5](@example)
 
@@ -70,7 +70,7 @@ The rule was right. The default needs four times as many calls on this wave. See
 
 ## A question without a formula
 
-A high wave overtakes a low one. For the equation of Korteweg and de Vries on the line a formula shows that both come out in the end as they went in, only displaced. Here no formula is known, and the encounter leaves something behind, see [Cheviakov2023](@cite), p. 2. The period is 900 m long, and each wave passes its end once.
+A high wave overtakes a low one. For the equation of [Korteweg1895](@cite) on the line, the two-soliton formula of [Hirota2004](@cite), pp. 43 and 49, shows that both come out in the end as they went in, only displaced. Here no formula is known, and the encounter leaves something behind, see [Cheviakov2023](@cite), p. 2. The period is 900 m long, and each wave passes its end once.
 
 [first-6](@example)
 

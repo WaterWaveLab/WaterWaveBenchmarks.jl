@@ -1,7 +1,7 @@
 <!-- Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org) -->
 # Compare costs
 
-Estimate how many nonlinear calls or seconds two solvers need to reach the same final error, and so which solver is faster. Call [`compare`](@ref) for the raw trials and [`cost_at`](@ref) for prices at one or more positive final errors. Use `cost=:seconds` for elapsed time. Read `failure` before interpreting a missing price.
+Estimate how many nonlinear calls or seconds two solvers need to reach the same final error, and so which solver is faster. Comparing work against achieved global accuracy rather than nominal tolerance follows the work-precision standard of [Hairer1993a](@cite), §II.10, pp. 249 to 253, Figs. 10.5 and 10.6. Call [`compare`](@ref) for the raw trials and [`cost_at`](@ref) for prices at one or more positive final errors. Use `cost=:seconds` for elapsed time. Read `failure` before interpreting a missing price.
 
 ## Search the settings
 
@@ -37,10 +37,10 @@ Use `repeats=0` for counts alone. The default warms up first and reports the sho
 
 ## When does a polynomial help?
 
-For `u′ = λu + N`, generalized and modified Lawson methods can integrate a polynomial approximation to a slow force with the linear part. Otherwise the underlying Lawson method takes over. The scalar tests are as follows.
+For `u′ = λu + N`, generalized and modified Lawson methods, combining the integrating factor of [Lawson1967](@cite) with the polynomial force subtraction of [Eichwald2013](@cite), Chapter IV, pp. 61 to 64, can integrate a polynomial approximation to a slow force with the linear part. Otherwise the underlying Lawson method takes over. The scalar tests are as follows.
 
 * Require `|Im(hλ)| + Re(hλ) ⩽ 1`.
 * Require `|λu + N| ⩽ |N|`. For `Re(hλ) ⩽ −1` use `Re((λu + N) N̄) ⩽ |N|²` instead.
 * From the second step require `|hN′| ⩽ |N|` and `|N′| ⩽ |N′ − λN|` for the last difference quotient.
 
-Without arguments `GeneralizedLawson()` takes `LawsonDP54()` and degree two. On the solitary packet `:soliton` degree one costs nearly the same.
+Without arguments `GeneralizedLawson()` takes `LawsonDP54()` (using the pair of [Dormand1980](@cite)) and degree two. On the solitary packet `:soliton` degree one costs nearly the same.

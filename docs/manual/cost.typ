@@ -24,7 +24,7 @@ The default `max_evaluations` is 200,000 per invocation. The disturbed train and
 
 == Interpolation inside a measured interval <price>
 
-Let the last miss have error $a$ and cost $A$, and the selected hit error $b$ and cost $B$. For $a>ε>b>0$ and $0<A<B$ with finite data, draw the straight line in the plane of log error and log cost. Its value at $ε$ gives
+Let the last miss have error $a$ and cost $A$, and the selected hit error $b$ and cost $B$. For $a>ε>b>0$ and $0<A<B$ with finite data, draw the straight line in the work-precision plane of log error and log cost (#cite(<Hairer1993a>,supplement:[§II.10, pp. 249--253, Figs. 10.5--10.6])). Its value at $ε$ gives
 $ θ=(ln(ε\/b))/(ln(a\/b)), quad C(ε)=B^(1-θ) A^θ. $ <interpolation>
 In computation subtract logarithms to avoid forming a large ratio. The following brackets are for @fig-switch. The last column uses the full data before rounding.
 
@@ -53,9 +53,9 @@ A missing trial and a costly one answer different questions. Here is how to reco
 
 Supply positive finite targets and distinct method labels. All built-in solvers in one explicit sweep receive the same settings. These must be positive whole counts in increasing order or tolerances strictly between zero and one in decreasing order, allowing equal neighbours. A solver of your own, which @visitor calls a visitor, needs explicit settings. The final prices sort by wave, then point count, then price at the first target with missing prices last within the group.
 
-*Choose the field of competitors.* Start with the thirteen adaptive candidates in @worst. Add `DingKang43()`, the optimised Dormand and Prince frame, equal steps of Dormand and Prince, the classical fourth order formula with and without an integrating factor, the two Adams formulas of orders three and four with that factor, and the fixed exponential formulas of Cox and Matthews, Krogstad and Hochbruck and Ostermann.
+*Choose the field of competitors.* Start with the thirteen adaptive candidates in @worst, built on the integrating factor of @Lawson1967, the Runge–Kutta pairs of @Bogacki1989, @Dormand1980, @Tsitouras2011 and @Verner1978, the exponential pairs of @Cox2002, @Kassam2005 and @Krogstad2005, and the polynomial force subtraction of @Eichwald2013. Add `DingKang43()` (@Ding2017a), the optimised Dormand and Prince frame (@Lovisetto2022), equal steps of Dormand and Prince, the classical fourth order formula (@Hairer1993a) with and without an integrating factor, the two Adams formulas of orders three and four with that factor, and the fixed exponential formulas of @Cox2002, @Krogstad2005 and @Hochbruck2005.
 
-For an undamped wave also try Cash and Karp, Verner of orders seven to nine, the modified and generalized forms of Verner of order eight with linear force prediction, its optimised frame and its equal steps, and relaxed Dormand and Prince. Backwards stages can amplify a damped mode. In both lists restrict optimised frames to diagonal linear parts and relaxation to a supplied invariant. In particular the Serre energy of @water is unavailable for relaxation.
+For an undamped wave also try the pair of @Cash1990, the high-order pairs of @Verner1978 of orders seven to nine, the modified and generalized forms of Verner of order eight with linear force prediction, its optimised frame (@Lovisetto2022) and its equal steps, and relaxed Dormand and Prince (@Ketcheson2019; @Ranocha2020). Backwards stages can amplify a damped mode. In both lists restrict optimised frames to diagonal linear parts and relaxation to a supplied invariant. In particular the Serre energy of @water is unavailable for relaxation.
 
 *Measure work first.* Give each eligible method the target of @recipe. The travelling train, the disturbed train and the carried front have the further grids of @long. Independent sweeps may run concurrently. The slow second order Heun trials for the solitary Serre wave can run separately. Reunite the remaining methods and then Heun before pricing. The order of completion gives no advantage.
 

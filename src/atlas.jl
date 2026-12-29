@@ -111,7 +111,10 @@ Generate a high-precision reference table of exact physical field values to
 When called with a benchmark symbol `name`, the benchmark is constructed in
 `BigFloat` at working precision `max(256, ceil(Int, digits * log2(10)) + 64)`
 bits so that every rational default parameter and transcendental root is
-accurate well beyond `digits` figures. Pass exact rational or integer values
+accurate well beyond `digits` figures, supporting independent cross-language
+code verification in the sense of [Roache (1997)](@cite:Roache1997), p. 123,
+using arbitrary-precision quadrature and special-function algorithms from
+[Press et al. (2007)](@cite:Press2007). Pass exact rational or integer values
 (such as `points = [0, 1//2, 1]` and `times = [0, 1//2]`) to avoid binary
 rounding of the sample coordinates.
 

@@ -14,7 +14,14 @@ which prescribes periodic Fourier coefficients for time-stepper comparisons, an
 `AnalyticalBenchmark` supplies exact physical fields, bathymetry, moving
 shorelines or wave fronts where present, and exact conserved quantities on a
 `WaterWaveBase` domain (`BoundedBasinDomain`, `CoastalGridDomain`, or
-`PeriodicBoxDomain`).
+`PeriodicBoxDomain`). Its fourteen benchmarks draw on classical and modern
+derivations including [Lamb (1916)](@cite:Lamb1916),
+[Stoker (1957)](@cite:Stoker1957),
+[Carrier and Greenspan (1958)](@cite:Carrier1958),
+[Peregrine (1966)](@cite:Peregrine1966),
+[Thacker (1981)](@cite:Thacker1981),
+[Dutykh and Clamond (2016)](@cite:Dutykh2013) and
+[Clamond et al. (2017)](@cite:Clamond2015c).
 
 Query its geometry with `domain(b)`, its horizontal dimension with
 `horizontal_dimension(b)`, its still-water depth with [`bathymetry`](@ref), its
@@ -125,8 +132,14 @@ Evaluate the exact physical fields of `b` at the given space and time coordinate
 returning a named tuple. One-dimensional benchmarks accept `(x, t)` for surface
 or depth-averaged fields (and `(x, z, t)` when an interior potential field is
 defined); two-dimensional benchmarks accept `(x, y, t)` (and `(x, y, z, t)` for
-interior fields). Carrier–Greenspan run-up benchmarks also accept
-`evaluate(b, σ, λ; chart = :hodograph)` for direct hodograph evaluation.
+interior fields). Run-up benchmarks following
+[Carrier and Greenspan (1958)](@cite:Carrier1958) and
+[Rybkin et al. (2014)](@cite:Rybkin2014) also accept
+`evaluate(b, σ, λ; chart = :hodograph)` for direct hodograph evaluation, using
+Miller's downward Bessel recurrence ([Press et al. (2007)](@cite:Press2007),
+§5.4.1). Improved-dispersion solitary profiles invert the parametric quadrature
+of [Clamond et al. (2017)](@cite:Clamond2015c) by adaptive Gauss–Legendre
+integration ([Press et al. (2007)](@cite:Press2007), §4.6.1).
 
 ```jldoctest
 julia> using WaterWaveBenchmarks
@@ -160,9 +173,15 @@ end
     shoreline(b::AnalyticalBenchmark, t_or_λ)
 
 Return the moving shoreline, contact point, or wave-front positions of the
-analytical benchmark `b` at physical time `t` (or hodograph time `λ` for
-Carrier–Greenspan benchmarks, returning `t`, `x_s`, `runup`, `u_s` and `J_c`).
-Throws `ArgumentError` when `b` has fixed boundaries without a moving front.
+analytical benchmark `b` at physical time `t` (or hodograph time `λ` for the
+sloping-beach and bay run-up benchmarks of
+[Carrier and Greenspan (1958)](@cite:Carrier1958) and
+[Rybkin et al. (2014)](@cite:Rybkin2014), returning `t`, `x_s`, `runup`, `u_s`
+and `J_c`). Also tracks wet-dry boundaries of
+[Thacker (1981)](@cite:Thacker1981), contact points of
+[Lamb (1916)](@cite:Lamb1916), and rarefaction and bore fronts of
+[Stoker (1957)](@cite:Stoker1957). Throws `ArgumentError` when `b` has fixed
+boundaries without a moving front.
 
 ```jldoctest
 julia> using WaterWaveBenchmarks
@@ -184,7 +203,9 @@ end
 
 Return the exact analytical invariants or headline diagnostic numbers of `b`
 as a named tuple (energies, volumes, frequencies, shock speeds, breaking
-margins or Froude numbers according to the benchmark).
+margins or Froude numbers according to the benchmark), including the corrected
+bowl volume of [Thacker (1981)](@cite:Thacker1981), p. 505, and the three
+exact invariants of [Cheviakov and Dutykh (2023)](@cite:Cheviakov2023), p. 3.
 
 ```jldoctest
 julia> using WaterWaveBenchmarks
@@ -1287,20 +1308,20 @@ floating-point type `T`, forwarding any benchmark-specific keyword parameters.
 
 | name | benchmark | equation |
 | --- | --- | --- |
-| `:rectangular_sloshing` | linear standing mode in a rectangular tank | linear potential flow |
-| `:v_basin_rocking` | antisymmetric rocking mode in a 45° V-basin | linear potential flow |
-| `:v_basin_symmetric` | even two-node mode in a 45° V-basin | linear potential flow |
-| `:carrier_greenspan_periodic` | periodic nonlinear run-up on a plane beach | nonlinear shallow water |
-| `:carrier_greenspan_bay` | periodic nonlinear run-up in a power-law bay | bay shallow water |
-| `:carrier_greenspan_packet` | three-harmonic nonlinear Bessel run-up packet | nonlinear shallow water |
-| `:thacker_planar` | planar surface oscillation in a parabolic canal | nonlinear shallow water |
-| `:thacker_bowl` | axisymmetric curved oscillation in a circular parabolic bowl | 2D shallow water |
-| `:ritter_dambreak` | dry-bed dam-break rarefaction wave | nonlinear shallow water |
-| `:stoker_dambreak` | wet-bed dam-break with rarefaction and bore | nonlinear shallow water |
-| `:msv_steady_flow` | steep-bed steady flow over a smooth bump | modified Saint-Venant |
-| `:isgn_solitary` | solitary wave of the improved Serre equations | improved Serre–Green–Naghdi |
-| `:bbm_solitary` | solitary wave of the BBM equation | Benjamin–Bona–Mahony |
-| `:linear_2d` | oblique linear gravity wave on a 2D periodic rectangle | 2D linear potential flow |
+| `:rectangular_sloshing` | linear standing mode in a rectangular tank | linear potential flow ([Dean and Dalrymple (1991)](@cite:Dean1991); [Lamb (1916)](@cite:Lamb1916), §257) |
+| `:v_basin_rocking` | antisymmetric rocking mode in a 45° V-basin | linear potential flow ([Lamb (1916)](@cite:Lamb1916), §258, Eqs. (11)–(13)) |
+| `:v_basin_symmetric` | even two-node mode in a 45° V-basin | linear potential flow ([Lamb (1916)](@cite:Lamb1916), §258, Eqs. (2)–(5)) |
+| `:carrier_greenspan_periodic` | periodic nonlinear run-up on a plane beach | nonlinear shallow water ([Carrier and Greenspan (1958)](@cite:Carrier1958); [Synolakis (1987)](@cite:Synolakis1987)) |
+| `:carrier_greenspan_bay` | periodic nonlinear run-up in a power-law bay | bay shallow water ([Carrier and Greenspan (1958)](@cite:Carrier1958); [Rybkin et al. (2014)](@cite:Rybkin2014)) |
+| `:carrier_greenspan_packet` | three-harmonic nonlinear Bessel run-up packet | nonlinear shallow water ([Carrier and Greenspan (1958)](@cite:Carrier1958)) |
+| `:thacker_planar` | planar surface oscillation in a parabolic canal | nonlinear shallow water ([Thacker (1981)](@cite:Thacker1981), pp. 503–504) |
+| `:thacker_bowl` | axisymmetric curved oscillation in a circular parabolic bowl | 2D shallow water ([Thacker (1981)](@cite:Thacker1981), pp. 504–505) |
+| `:ritter_dambreak` | dry-bed dam-break rarefaction wave | nonlinear shallow water ([Stoker (1957)](@cite:Stoker1957), §10.5) |
+| `:stoker_dambreak` | wet-bed dam-break with rarefaction and bore | nonlinear shallow water ([Stoker (1957)](@cite:Stoker1957), §10.8) |
+| `:msv_steady_flow` | steep-bed steady flow over a smooth bump | modified Saint-Venant ([Dutykh and Clamond (2016)](@cite:Dutykh2013); [Clamond et al. (2024)](@cite:Clamond2024), §4.7.3) |
+| `:isgn_solitary` | solitary wave of the improved Serre equations | improved Serre–Green–Naghdi ([Clamond et al. (2017)](@cite:Clamond2015c), p. 251) |
+| `:bbm_solitary` | solitary wave of the BBM equation | Benjamin–Bona–Mahony ([Peregrine (1966)](@cite:Peregrine1966); [Benjamin et al. (1972)](@cite:Benjamin1972a); [Cheviakov and Dutykh (2023)](@cite:Cheviakov2023)) |
+| `:linear_2d` | oblique linear gravity wave on a 2D periodic rectangle | 2D linear potential flow ([Craik (2004)](@cite:Craik2004); [Dean and Dalrymple (1991)](@cite:Dean1991); [Lannes (2013)](@cite:Lannes2013)) |
 
 ```jldoctest
 julia> using WaterWaveBenchmarks

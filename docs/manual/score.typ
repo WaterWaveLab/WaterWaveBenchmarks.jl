@@ -2,13 +2,13 @@
 #import "/WaterWaveDocs/manual.typ": *
 = Can one number represent sixteen waves? <scores>
 
-On each wave $w$ let $C_(m w)$ be the price of method $m$ for the same error and cost unit. The denominator is the least available positive price on that wave. Include specialists and calibrated fixed steps when forming it. A solver eligible on only one wave can therefore raise everyone else's ratio there.
+On each wave $w$ let $C_(m w)$ be the work-precision price (#cite(<Hairer1993a>,supplement:[§II.10, pp. 249--253])) of method $m$ for the same error and cost unit. The denominator is the least available positive price on that wave. Include specialists and calibrated fixed steps when forming it. A solver eligible on only one wave can therefore raise everyone else's ratio there.
 $ R_(m w)=C_(m w)/(min_j C_(j w)), quad W_m=max_w R_(m w). $ <ratios>
 Every ratio is at least one. Multiplying every price on a given wave by the same positive constant changes none of them. Thus an expensive collision cannot dominate merely because it lasts longer. Conversely a very cheap equilibrium can determine the worst ratio.
 
 == Who gets a vote? <families>
 
-The five families in order are the three Schrödinger packets, the four seas, the three Korteweg–de Vries trains with the collision, the two Serre waves and the two viscous fronts with the film. Controls and extra grids receive no votes. For each family $F$ use
+The five families in order are the three Schrödinger packets (@Zakharov1968), the four seas (@Majda1997; @Zakharov2001), the three Korteweg–de Vries trains with the collision (@Boussinesq1877; @Korteweg1895), the two Serre waves (@Serre1953a) and the two viscous fronts with the film (@Hopf1950; @Cole1951; @Oron1997). Controls and extra grids receive no votes. For each family $F$ use
 $ ln G_(m F)=1/abs(F) sum_(w in F) ln R_(m w), quad
  ln G_m = 1/5 sum_F ln G_(m F). $ <means>
 Here $abs(F)$ counts waves. Each member of a pair has weight $1\/10$ and each member of a quartet has weight $1\/20$. A missing cost leaves a score over the affected set undefined. Within a family only the methods compete that could lead on all the waves. The section on the worst wave, @worst, says which these are. One of them replaces the overall choice when its geometric mean in calls at $10^(-6)$ is at least ten per cent lower on that family. Otherwise the overall choice stays. The following rows give no guarantee for a particular member.
@@ -30,9 +30,9 @@ The table lists the general candidates in registry order at $10^(-6)$. Mean and 
 
 #align(center)[#numbers-table("scores",compact:true)]
 
-Every Lawson candidate in this table has its worst ratio on the steady train, and the ratio can reach thousands. In that wave the linear and the nonlinear term cancel in each harmonic, and nothing moves. A Lawson method turns the two apart, by the angle $k^3 h$ in a step $h$, and has to resolve this turn. An exponential method integrates a constant force exactly and keeps the balance.
+Every Lawson candidate (@Lawson1967) in this table has its worst ratio on the steady train, and the ratio can reach thousands. In that wave the linear and the nonlinear term cancel in each harmonic, and nothing moves. A Lawson method turns the two apart, by the angle $k^3 h$ in a step $h$, and has to resolve this turn. An exponential method (@Cox2002; @Krogstad2005; @Hochbruck2010) integrates a constant force exactly and keeps the balance.
 
-The full ordering uses the worst ratio in calls, then the mean and finally a short method code to resolve exact ties. The general list requires automatic error control and support across the problem classes. The rules of @protocol exclude fixed steps, methods restricted to diagonal linear parts, methods needing an invariant, schemes excluded on damped waves and `DingKang43()` whose estimator can miss an error. Eligibility is a policy applied separately from measuring work.
+The full ordering uses the worst ratio in calls, then the mean and finally a short method code to resolve exact ties. The general list requires automatic error control and support across the problem classes. The rules of @protocol exclude fixed steps, methods restricted to diagonal linear parts, methods needing an invariant, schemes excluded on damped waves and `DingKang43()` (@Ding2017a) whose estimator can miss an error. Eligibility is a policy applied separately from measuring work.
 
 == Why do calls and seconds differ? <clock>
 
@@ -68,7 +68,7 @@ The search requires the strict test above. Failure stops the comparison without 
 
 To measure sensitivity, omit one wave at a time from every row and repeat the ordering for each of the four measures. Keep the original minima on the remaining waves and redistribute the weight within each family. List only complete candidates. This differs from omitting each method’s own worst wave in @worst.
 
-*How do ties end?* The codes in the order of the candidate table are `BS`, `RK`, `DP`, `Ts`, `V6`, `Heun`, `K`, `ETD`, `M0`, `M1`, `M2`, `G1` and `G2`. For the general order minimise the worst ratio, then the mean, then the code in alphabetical order. Missing scores come last. Without a complete candidate there is no general choice. Apply the duration test in @long to this order before looking at families. Within a family minimise the mean first, then the worst ratio and code. The best method of a family replaces the general choice there if its mean is at most nine tenths of the mean of the general choice *on the same family*. The replacement saves $100(1-G_"best"/G_"chosen")$ per cent there.
+*How do ties end?* The codes in the order of the candidate table are `BS` (@Bogacki1989), `RK`, `DP` (@Dormand1980), `Ts` (@Tsitouras2011), `V6` (@Verner1978), `Heun`, `K` (@Krogstad2005), `ETD` (@Cox2002; @Kassam2005), `M0`, `M1`, `M2`, `G1` and `G2` (@Eichwald2013). For the general order minimise the worst ratio, then the mean, then the code in alphabetical order. Missing scores come last. Without a complete candidate there is no general choice. Apply the duration test in @long to this order before looking at families. Within a family minimise the mean first, then the worst ratio and code. The best method of a family replaces the general choice there if its mean is at most nine tenths of the mean of the general choice *on the same family*. The replacement saves $100(1-G_"best"/G_"chosen")$ per cent there.
 
 *Which refinements enter?* For the travelling train on each of 65, 129 and 257 points take `ETDRK43()`, `Krogstad43()`, `LawsonDP54()`, `LawsonRK43()` and `DingKang43()`. The grid comparison matches methods by name. Only a full rectangle of prices gives the plot with both axes logarithmic. Its key divides the finest price by the coarsest. On the two finer disturbed grids add the generalized Dormand and Prince method of degree one and ask for all three targets. For the carried front compare 577 with 1153 points. Take the three exponential pairs, Dormand and Prince and its generalized form of degree two. The fine price divided by the coarse one measures the extra calls at the middle target. No refinement receives a second vote.
 

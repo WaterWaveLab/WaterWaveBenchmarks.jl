@@ -5,7 +5,7 @@ Contrast reversible and dissipative integrators with [`time_reversal_benchmark`]
 
 ## Step 1: Reversible implicit midpoint and dissipative RK4 solvers
 
-Define two fixed-step integrators on `wave(:linear)` sharing the reversal involution `R(η, ψ) = (η, −ψ)`: the `R`-reversible implicit midpoint rule ([Hairer2002](@cite), §V.1, pp. 143 to 144, Eq. (1.2)) and classical `RK4`.
+Define two fixed-step integrators on `wave(:linear)` ([Craik2004](@cite), pp. 5 to 6; [Lannes2013](@cite), §1.3.2, pp. 14 to 15) sharing the reversal involution `R(η, ψ) = (η, −ψ)`: the `R`-reversible implicit midpoint rule ([Hairer2002](@cite), §V.1, pp. 143 to 144, Eq. (1.2)) and classical `RK4` ([Hairer1993a](@cite), §II.1, pp. 134 to 136).
 
 [atlas part 1](@example:tut_atlas_reversal-1)
 

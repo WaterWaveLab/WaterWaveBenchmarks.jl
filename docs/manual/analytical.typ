@@ -37,7 +37,7 @@ The function #name("benchmark") returns fourteen solver-agnostic problems as #na
 
 == Standing gravity modes in closed basins <basins>
 
-Closed tanks with rigid impermeable walls expose boundary-condition errors, corner singularities and contact-line geometry that periodic grids never test. The library supplies three linear potential-flow benchmarks in bounded domains: standing modes of arbitrary mode number in a rectangular tank and both exact analytical modes of Horace Lamb in a $45 degree$ V-shaped basin (@fig-basins).
+Closed tanks with rigid impermeable walls expose boundary-condition errors, corner singularities and contact-line geometry that periodic grids never test. The library supplies three linear potential-flow benchmarks in bounded domains: standing modes of arbitrary mode number in a rectangular tank (#cite(<Dean1991>,supplement:[pp. 62--63]); #cite(<Lamb1916>,supplement:[§257, p. 433, Eqs. (1)--(5)])) and both exact analytical modes of #cite(<Lamb1916>,supplement:[§258, pp. 435--436, Eqs. (2)--(5) and (11)--(13)]) in a $45 degree$ V-shaped basin (@fig-basins).
 
 #drawing("basins",width:95%,placement:none,caption:[Exact standing free-surface elevations (amplified to $a=0.08$ m for visibility and drawn strictly up to their rigid-wall intersections) at peak potential energy $ω t=π\/2$ above the rigid bed shaded in sand. Left: antisymmetric rocking mode (solid) and symmetric two-node mode (dashed) in the $45 degree$ V-shaped basin of still depth $d=1$ m. Right: first and second standing modes in a closed rectangular tank of length $L=2π$ m and depth $d=1$ m.]) <fig-basins>
 
@@ -75,7 +75,7 @@ $ ℋ = (g a^2 d)/(8 cos^2 s cosh^2 s) (cos^2 s + cosh^2 s) = (g a^2 d)/8 (sec^2
 
 == Nonlinear sloping-beach and parabolic-bowl run-up <runup>
 
-Tracking a moving wet-dry shoreline tests positivity preservation, mass conservation and nonlinear wave steepening without artificial walls. The library provides three hodograph run-up solutions of Carrier and Greenspan together with both parabolic-basin oscillations of Thacker (@fig-runup).
+Tracking a moving wet-dry shoreline tests positivity preservation, mass conservation and nonlinear wave steepening without artificial walls. The library provides three hodograph run-up solutions following #cite(<Carrier1958>,supplement:[pp. 98--101, Eqs. (2.1)--(2.16)]), #cite(<Synolakis1987>,supplement:[§2, pp. 524--526]), and #cite(<Rybkin2014>,supplement:[§2, pp. 419--421, Eqs. (2.15)--(2.28)]), together with both parabolic-basin oscillations of #cite(<Thacker1981>,supplement:[pp. 503--505]) (@fig-runup).
 
 #drawing("runup",width:95%,placement:none,caption:[Exact moving-shoreline profiles with dry beds shaded in sand and instantaneous contact points marked by hollow circles. Left: Carrier–Greenspan periodic standing wave ($A=0.6$, $k=1$) on a plane sloping beach at maximum run-up (solid) and maximum run-down (dashed). Right: Thacker planar surface oscillation ($d_0=1$ m, $L=10$ m, horizontal shoreline excursion $η_0=3$ m) in a parabolic canal at $t=0$ (solid) and $t=T\/2$ (dashed).]) <fig-runup>
 
@@ -85,7 +85,7 @@ Tracking a moving wet-dry shoreline tests positivity preservation, mass conserva
 $ φ_(λ λ) = φ_(σ σ) + (2m-1)/σ φ_σ. $ <cg-pde>
 Separation of variables produces exact modes in terms of the normalised Bessel eigenfunction
 $ cal(J)_ν (z) = ""_0 F_1 (; ν+1; -z^2\/4) = 2^ν Γ(ν+1) z^(-ν) J_ν (z), quad ν=m-1. $
-For any finite superposition $φ(σ,λ)=sum_j A_j cal(J)_(m-1) (k_j σ) cos(k_j λ + θ_j)$, differentiation via $cal(J)'_ν (z) = -z cal(J)_(ν+1) (z)\/(2(ν+1))$ gives exact closed expressions for $u$, $u_σ$, $u_λ$, $H=σ^2\/(16m)$, $η=φ_λ\/4-u^2\/2$, $x=H-η$ and $t=u-λ\/2$. To support every floating-point precision without external libraries, the library computes $cal(J)_ν (z)$ by its positive-term power series for $abs(z) lt.eq.slant 2$ and by Miller's stable downward recurrence from order $ν+ceil(z^2\/2)$ for $abs(z)>2$.
+For any finite superposition $φ(σ,λ)=sum_j A_j cal(J)_(m-1) (k_j σ) cos(k_j λ + θ_j)$, differentiation via $cal(J)'_ν (z) = -z cal(J)_(ν+1) (z)\/(2(ν+1))$ gives exact closed expressions for $u$, $u_σ$, $u_λ$, $H=σ^2\/(16m)$, $η=φ_λ\/4-u^2\/2$, $x=H-η$ and $t=u-λ\/2$. To support every floating-point precision without external libraries, the library computes $cal(J)_ν (z)$ by its positive-term power series for $abs(z) lt.eq.slant 2$ and by Miller's stable downward recurrence from order $ν+ceil(z^2\/2)$ for $abs(z)>2$ (#cite(<Press2007>,supplement:[§5.4.1, pp. 220--221])).
 
 #proposition[For any power-law bay exponent $m>0$ and finite harmonic superposition $φ(σ,λ)=sum_j A_j cal(J)_(m-1) (k_j σ) cos(k_j λ+θ_j)$, the hodograph coordinate map $(σ,λ) mapsto (x,t)$ has Jacobian determinant
 $ det (partial(x,t))/(partial(σ,λ)) = -σ/(16 m) J_c, quad J_c = (1 - 2 u_λ)^2 - (2 u_σ)^2. $
@@ -158,8 +158,9 @@ Multiplying through by $Z^2 > 0$ gives $Z^3 - (d(x)\/d_0 + "Fr"^2\/2) Z^2 + ("Fr
 
 #model("isgn")
 
-*Improved Serre–Green–Naghdi solitary wave.* For `:isgn_solitary`, let $F=1+a\/d$ and $r=H\/d in [1,F]$. Eliminating $u=c(1-d\/H)$ in the steady variational equations of #cite(<Clamond2015c>,supplement:[p. 251, Eqs. (47)–(50)]) yields the first-order differential equation
-$ ((dif r)/(dif x))^2 = (6 (r-1)^2 (F-r))/(d^2 ((2+3β) F - 3β r^3)). $ <isgn-ode>
+*Improved Serre–Green–Naghdi solitary wave.* For `:isgn_solitary`, let $F=1+a\/d$ and $r=H\/d in [1,F]$. Eliminating $u=c(1-d\/H)$ in the steady variational equations of #cite(<Clamond2015c>,supplement:[p. 251, Eqs. (47)--(50)]) yields the first-order differential equation
+$ ((dif r)/(dif x))^2 = (6 (r-1)^2 (F-r))/(d^2 ((2+3β) F - 3β r^3)), $ <isgn-ode>
+whose parametric quadrature $x(ξ)$ is evaluated by adaptive Gauss–Legendre panels computed via #cite(<Press2007>,supplement:[§4.6.1, pp. 183--184, Eqs. (4.6.10) and (4.6.16)]).
 
 #proposition[For $β>0$, the solitary wave of @isgn-ode is smooth at its crest $r=F$ if and only if $a\/d < sqrt(1+2\/(3β))-1$. Under this bound, the substitution $r(ξ)=1+(F-1) sech^2(κ ξ\/2)$ with $κ d = sqrt(6(F-1)\/((2+3β)F-3β))$ maps $ξ in RR$ strictly monotonically onto $x in RR$ via
 $ (dif x)/(dif ξ) = sqrt(((β + 2/3) F - β r(ξ)^3)/((β + 2/3) F - β)) > 0. $] <isgn-ceiling>
@@ -169,4 +170,4 @@ The denominator $(2+3β)F - 3β r^3$ decreases with $r$ for $β>0$ and attains i
 
 #model("bbm")
 
-*BBM solitary wave and two-dimensional oblique linear wave.* The benchmark `:bbm_solitary` packages the exact dimensional Peregrine–BBM solitary wave $η(x,t)=a sech^2(κ(x-x_0-c t))$ with $c=c_0(1+a\/(2d))$, $κ=sqrt(3a\/(2d^2(2d+a)))$, and all three exact invariants (`excess_volume`, `momentum` and `energy`) from #cite(<Cheviakov2023>,supplement:[§2.2, p. 3, Eqs. (2.8)–(2.11)]), ready to test spatial discretisations on a single dimensional benchmark. Finally, `:linear_2d` extends @model-small to two horizontal dimensions $(x,y)$ on a periodic rectangle with oblique wavevector $(k_x,k_y)$, interior velocity potential $φ(x,y,z,t)$ and exact energy $L_x L_y g a^2\/2$.
+*BBM solitary wave and two-dimensional oblique linear wave.* The benchmark `:bbm_solitary` packages the exact dimensional solitary wave $η(x,t)=a sech^2(κ(x-x_0-c t))$ with $c=c_0(1+a\/(2d))$, $κ=sqrt(3a\/(2d^2(2d+a)))$ of #cite(<Peregrine1966>,supplement:[pp. 322--323, Eq. (3)]) and #cite(<Benjamin1972a>,supplement:[pp. 48--50]), together with all three exact invariants (`excess_volume`, `momentum` and `energy`) from #cite(<Cheviakov2023>,supplement:[§2.2, p. 3, Eqs. (2.8)--(2.11)]), ready to test spatial discretisations on a single dimensional benchmark. Finally, `:linear_2d` extends @model-small (#cite(<Craik2004>,supplement:[pp. 5--6]); #cite(<Dean1991>,supplement:[p. 62]); #cite(<Lannes2013>,supplement:[§1.3.2, pp. 14--15])) to two horizontal dimensions $(x,y)$ on a periodic rectangle with oblique wavevector $(k_x,k_y)$, interior velocity potential $φ(x,y,z,t)$ and exact energy $L_x L_y g a^2\/2$.

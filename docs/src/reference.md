@@ -1,7 +1,7 @@
 <!-- Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org) -->
 # Public names
 
-Find the call and a working example for each step from setting up a wave to pricing a trial.
+Find the call and a working example for each step from setting up a wave to pricing a trial. Every benchmark problem, exact wave formula and numerical benchmarking rule is linked to its primary mathematical source in the bibliography below, spanning water-wave theory ([Whitham1974](@cite); [Lannes2013](@cite)) and numerical integration ([Hairer1993a](@cite); [Hairer2002](@cite)).
 
 ## Overview
 

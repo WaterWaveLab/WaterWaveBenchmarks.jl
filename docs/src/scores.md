@@ -1,11 +1,11 @@
 <!-- Dr. Denys Dutykh (WaterWaveLab, https://waterwavelab.org) -->
 # Read the scores
 
-Identify the wave that costs a method most and see how much it changes the ranking. Divide each price by the least available price for the same wave, error and unit. Include specialist methods and equal steps in that minimum. Compare unrounded ratios.
+Identify the wave that costs a method most and see how much it changes the ranking. Normalising each method's work-precision price (in the sense of [Hairer1993a](@cite), §II.10, pp. 249 to 253) by the least available price for the same wave, error and unit puts all sixteen waves on a dimensionless scale. Include specialist methods and equal steps in that minimum. Compare unrounded ratios.
 
 ## Five families
 
-The families in order are Schrödinger packets, random seas, Korteweg–de Vries waves, Serre waves, and viscous fronts with the falling film. Within a family only the general candidates of the next section compete. One of them replaces the overall choice when its geometric mean in calls at 10⁻⁶ is at least ten per cent lower on that family.
+The families in order are Schrödinger packets ([Zakharov1968](@cite)), random seas ([Majda1997](@cite); [Zakharov2001](@cite)), Korteweg–de Vries waves ([Boussinesq1877](@cite); [Korteweg1895](@cite)), Serre waves ([Serre1953a](@cite)), and viscous fronts with the falling film ([Hopf1950](@cite); [Cole1951](@cite); [Oron1997](@cite)). Within a family only the general candidates of the next section compete. One of them replaces the overall choice when its geometric mean in calls at 10⁻⁶ is at least ten per cent lower on that family.
 
 [groups](@table)
 
@@ -21,9 +21,9 @@ General eligibility also requires adaptive control and support across problem ty
 
 A family winner may lose on an individual wave. The fronts and film form one family. The three trains and the overtaking waves form another. The two single-frequency controls stay outside the ranking.
 
-The method `DingKang43()` reuses the last force at the next step, saving one call per adaptive step after the first. Its error estimate can miss a large error even for autonomous forcing. It competes on individual waves but cannot set the default.
+The method `DingKang43()` ([Ding2017a](@cite)) reuses the last force at the next step, saving one call per adaptive step after the first. Its error estimate can miss a large error even for autonomous forcing. It competes on individual waves but cannot set the default.
 
-For exact ties compare codes alphabetically. In table order these are `BS RK DP Ts V6 Heun K ETD M0 M1 M2 G1 G2`. Within a family minimise mean first, then worst ratio and code. Compare with the general choice on that same family. For a restricted method skip ineligible waves and empty families, with equal weight on the families left. For a sensitivity check remove the same wave from every row, keep the other minima and recompute the means. See [decision rule](@manual:decision).
+For exact ties compare codes alphabetically. In table order these are `BS RK DP Ts V6 Heun K ETD M0 M1 M2 G1 G2`, spanning the integrating-factor Runge–Kutta pairs of [Lawson1967](@cite), [Bogacki1989](@cite), [Dormand1980](@cite), [Tsitouras2011](@cite) and [Verner1978](@cite), the exponential pairs of [Krogstad2005](@cite), [Cox2002](@cite) and [Kassam2005](@cite), and the modified and generalized Lawson schemes of [Eichwald2013](@cite). Within a family minimise mean first, then worst ratio and code. Compare with the general choice on that same family. For a restricted method skip ineligible waves and empty families, with equal weight on the families left. For a sensitivity check remove the same wave from every row, keep the other minima and recompute the means. See [decision rule](@manual:decision).
 
 ## Refine one wave
 

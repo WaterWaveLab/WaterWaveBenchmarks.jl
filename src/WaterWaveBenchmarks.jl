@@ -8,16 +8,21 @@ whole solvers are compared, together with the tools to compare, score and
 verify them.
 
 Periodic time-stepper problems live in [`wave`](@ref) (eighteen waves across
-seven wave models) and are compared with [`compare`](@ref). Solver-agnostic
-exact analytical benchmarks live in [`benchmark`](@ref) (fourteen closed-basin,
-run-up, parabolic-bowl, dam-break, steep-bed, improved Serre, BBM and
-two-dimensional solutions in arbitrary floating-point precision) and are
-queried with [`evaluate`](@ref), [`bathymetry`](@ref), [`shoreline`](@ref) and
-[`conserved_quantities`](@ref). Whole solvers of any discretisation are
-compared with [`compare_solvers`](@ref), timed for geometric integrity with
-[`time_reversal_benchmark`](@ref), priced with [`cost_at`](@ref), scored across
-benchmark families with [`score_methods`](@ref) and [`leave_one_out`](@ref),
-and tabulated to fifty decimal digits with [`reference_atlas`](@ref).
+seven wave models rooted in [Whitham (1974)](@cite:Whitham1974) and
+[Lannes (2013)](@cite:Lannes2013)) and are compared with [`compare`](@ref).
+Solver-agnostic exact analytical benchmarks live in [`benchmark`](@ref)
+(fourteen closed-basin, run-up, parabolic-bowl, dam-break, steep-bed, improved
+Serre, BBM and two-dimensional solutions in arbitrary floating-point precision,
+spanning classical treatises through [Clamond et al. (2024)](@cite:Clamond2024))
+and are queried with [`evaluate`](@ref), [`bathymetry`](@ref),
+[`shoreline`](@ref) and [`conserved_quantities`](@ref). Whole solvers of any
+discretisation are compared with [`compare_solvers`](@ref), timed for geometric
+integrity with [`time_reversal_benchmark`](@ref)
+([Hairer et al. (2006)](@cite:Hairer2002)), priced at equal achieved accuracy
+with [`cost_at`](@ref) ([Hairer et al. (1993)](@cite:Hairer1993a)), scored
+across benchmark families with [`score_methods`](@ref) and
+[`leave_one_out`](@ref), and tabulated to fifty decimal digits with
+[`reference_atlas`](@ref).
 
 # Example
 

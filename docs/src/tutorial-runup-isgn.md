@@ -5,7 +5,7 @@ Check physical-chart inversion on sloping bays across three precisions, test the
 
 ## Step 1: Power-law bay run-up across Float32, Float64 and BigFloat
 
-In a power-law bay `S(H) = C H^m` (`:carrier_greenspan_bay`, [Rybkin2014](@cite), §2, pp. 419 to 421), check dry-bed masking landward of [`shoreline`](@ref) and verify physical-chart inversion across `Float32`, `Float64` and 256-bit `BigFloat` (see [caustic Jacobian](@manual:cg-caustic)).
+In a power-law bay `S(H) = C H^m` (`:carrier_greenspan_bay`, extending the sloping-beach transformation of [Carrier1958](@cite), pp. 98 to 101, as formulated in [Rybkin2014](@cite), §2, pp. 419 to 421), check dry-bed masking landward of [`shoreline`](@ref) and verify physical-chart inversion across `Float32`, `Float64` and 256-bit `BigFloat` (see [caustic Jacobian](@manual:cg-caustic)).
 
 [runup part 1](@example:tut_runup_isgn-1)
 

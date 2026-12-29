@@ -21,9 +21,9 @@ This is why the Fourier norm measures root mean square error without reconstruct
 
 == Why does a product need more points? <padding>
 
-A product of $p$ factors supported on modes $-K,…,K$ reaches $p K$ in modulus. On $m$ equally spaced points an unwanted mode $q$ aliases into a retained mode $j$ only if $q-j$ is a nonzero multiple of $m$. Since $abs(q-j) ⩽ (p+1) K$, the strict inequality $m>(p+1)K$ prevents every such collision. At equality, for $K⩾1$, the product of $p$ copies of the last positive harmonic folds into $-K$.
+A product of $p$ factors supported on modes $-K,…,K$ reaches $p K$ in modulus. On $m$ equally spaced points an unwanted mode $q$ aliases into a retained mode $j$ only if $q-j$ is a nonzero multiple of $m$. Since $abs(q-j) lt.eq.slant (p+1) K$, the strict inequality $m>(p+1)K$ prevents every such collision. At equality, for $K gt.eq.slant 1$, the product of $p$ copies of the last positive harmonic folds into $-K$.
 
-The library pads to the smallest power of two satisfying this test, multiplies on the fine grid and retains the original band. A solver using pointwise multiplication on the original grid changes the equation. It can converge in time to a different answer. Note also that the test says nothing about the error from discarding the modes outside the band.
+Following the zero-padding dealiasing rule of Orszag (1971) analysed in #cite(<Canuto2006>,supplement:[§3.4.2, pp. 134--135, Eqs. (3.4.9)--(3.4.16)]) and #cite(<Gottlieb1977>,supplement:[§10, pp. 117--118]), the library pads to the smallest power of two satisfying this test, multiplies on the fine grid and retains the original band. A solver using pointwise multiplication on the original grid changes the equation. It can converge in time to a different answer. Note also that the test says nothing about the error from discarding the modes outside the band.
 
 == What can an integral check? <integrals>
 
@@ -45,7 +45,7 @@ A repeated doubling is enough. Take the smallest power of two $m⩾(p+1)K+1$. Th
 
 #model("small")
 
-*Which way does the crest travel?* The case `linear` uses $(L,n,T)=(2π,17,10)$, $κ=2$, $a=0.1$, $d=2$ and $g=9.81$. At nonzero wavenumber the harmonic potential between bed and surface has vertical factor $cosh(k(z+d))\/cosh(k d)$, with zero derivative at the bed. Its vertical derivative at the still surface $z=0$ supplies the first multiplier. The second equation is the linear pressure condition. Eliminating the potential gives a harmonic oscillator. Taking $ω>0$ sends the crest to the right. Reversing the sign of the initial potential sends it to the left.
+*Which way does the crest travel?* The case `linear` uses $(L,n,T)=(2π,17,10)$, $κ=2$, $a=0.1$, $d=2$ and $g=9.81$, instantiating the linearised surface system of #cite(<Craig1993>,supplement:[§2, p. 75, Eqs. (2.7) and (2.10)]) and #cite(<Lannes2013>,supplement:[§1.3.2, pp. 14--15, Eqs. (1.18) and (1.22)]) with the dispersion history of #cite(<Craik2004>,supplement:[pp. 3 and 6]) and the potential sign convention of #cite(<Dean1991>,supplement:[p. 62, Eqs. (3.42)--(3.43)]). At nonzero wavenumber the harmonic potential between bed and surface has vertical factor $cosh(k(z+d))\/cosh(k d)$, with zero derivative at the bed. Its vertical derivative at the still surface $z=0$ supplies the first multiplier. The second equation is the linear pressure condition. Eliminating the potential gives a harmonic oscillator. Taking $ω>0$ sends the crest to the right. Reversing the sign of the initial potential sends it to the left.
 
 *What a sign error can preserve.* The zero mode of $η$ stays fixed since the multiplier vanishes there. With $M_j=k_j tanh(k_j d)$ the energy is
 $ ℋ = L/2 sum_j (g abs(hat(η)_j)^2 + M_j abs(hat(ψ)_j)^2). $
@@ -53,7 +53,7 @@ For each mode the derivative is proportional to $"Re"(overline(hat(η)_j) hat(ψ
 
 #model("schrodinger")
 
-*What the envelope measures.* Let a carrier wave have the amplitude $a$, the wavenumber $k$, the steepness $ε=k a$ and the frequency $ω=sqrt(g k)$. Write the leading surface wave as $a "Re"(overline(ψ) exp(i(k X-ω τ)))$, with the position $X$ and the time $τ$ of the laboratory. For waves along the carrier direction the dispersion curvature is $-ω\/(4k^2)$. One scaling for deep water takes $x=sqrt(2) ε k(X-ω τ\/(2k))$ and $t=ω ε^2 τ\/2$. Here the overline denotes complex conjugation. It fixes the sign of the phase. For example, a uniform envelope $ψ=exp(i t)$ raises the carrier frequency by $ω ε^2\/2$. Compare the complex field even when only its modulus is visible.
+*What the envelope measures.* Following the deep-water modulation equation of #cite(<Zakharov1968>,supplement:[pp. 192--193, Eqs. (2.9) and (2.11)]), let a carrier wave have the amplitude $a$, the wavenumber $k$, the steepness $ε=k a$ and the frequency $ω=sqrt(g k)$. Write the leading surface wave as $a "Re"(overline(ψ) exp(i(k X-ω τ)))$, with the position $X$ and the time $τ$ of the laboratory. For waves along the carrier direction the dispersion curvature is $-ω\/(4k^2)$. One scaling for deep water takes $x=sqrt(2) ε k(X-ω τ\/(2k))$ and $t=ω ε^2 τ\/2$. Here the overline denotes complex conjugation. It fixes the sign of the phase. For example, a uniform envelope $ψ=exp(i t)$ raises the carrier frequency by $ω ε^2\/2$. Compare the complex field even when only its modulus is visible.
 
 *Two checks for a packet.* Write $R=abs(ψ)^2$. The library reports action $A$ and momentum $M$,
 $ A=⟨ R ⟩=sum_j abs(hat(ψ)_j)^2, quad M=⟨ "Im"(overline(ψ) ψ_x) ⟩=sum_j k_j abs(hat(ψ)_j)^2. $ <packet-laws>
@@ -71,9 +71,9 @@ The three packets of @fig-packets have exact solutions. The first travels unchan
 
 *Compression.* For `bound_state` take $(64,1023,π\/2)$. The line solution is
 $ ψ=4 e^(i t\/2) (cosh(3x)+3 e^(4i t) cosh x)/(cosh(4x)+4 cosh(2x)+3 cos(4t)). $
-Its modulus recurs while its phase advances. For both line solutions take propagation distance $t$ and retarded time $x$ in #cite(<Agrawal2007a>,supplement:[pp. 130, 132, 135, 172]). Agrawal credits Zakharov and Shabat (1972) for the scattering solution and Satsuma and Yajima (1974) for the bound pair. Use unit amplitude, frequency $-v$ and zero shifts in Eq. (5.2.13) for the pulse and Eq. (5.2.23) for the pair.
+Its modulus recurs while its phase advances. The inverse-scattering derivation of the bright soliton appears in #cite(<Zakharov1972>,supplement:[pp. 62--63, Eqs. (3) and (6)]), and both line solutions appear with propagation distance $t$ and retarded time $x$ in #cite(<Agrawal2007a>,supplement:[pp. 130, 132, 135, 172]), which credits Satsuma and Yajima (1974) for the bound pair. Use unit amplitude, frequency $-v$ and zero shifts in Eq. (5.2.13) for the pulse and Eq. (5.2.23) for the pair.
 
-*Return to a background.* For `breather` take $(2π/sqrt(2),63,5)$. Put $b=cos(sqrt(2)x)\/(sqrt(2)cosh t)$. Then $ψ=e^(i t)(b+i tanh t)\/(1-b)$. The phase convention above uses zero shift. The account in #cite(<Akhmediev1987>,supplement:[pp. 814, 818]) traces the family to the 1985 paper by Akhmediev, Eleonskii and Kulagin. Check the background phase as the crest subsides.
+*Return to a background.* For `breather` take $(2π/sqrt(2),63,5)$. Put $b=cos(sqrt(2)x)\/(sqrt(2)cosh t)$. Then $ψ=e^(i t)(b+i tanh t)\/(1-b)$. The phase convention above uses zero shift, matching the periodic modulation solution of #cite(<Akhmediev1985>,supplement:[pp. 895--896, Eqs. (9) and (11)]), #cite(<Akhmediev1986>,supplement:[p. 1090, Eq. (11)]), and #cite(<Akhmediev1987>,supplement:[pp. 814 and 818]). Check the background phase as the crest subsides.
 
 == Why do both packet formulas solve the same equation? <packet-proof>
 
@@ -95,7 +95,7 @@ Each equality follows by writing $2 thin cosh(j x)=y^j+y^(-j)$ with $y=e^x$ and 
 
 #model("kdv")
 
-*What moves with the observer?* In Boussinesq’s footnote take still water and the positive speed $c_0=sqrt(g d)$. Its $h',H,s$ become elevation $η$, depth $d$ and laboratory position $X$. With the three factors $k,k',k''$ set to one the flux inside the derivative is $η+3η^2\/(4d)+d^2η_(X X)\/6$. For a length scale $ℓ$ and the time $τ$ of the laboratory make the substitution
+*What moves with the observer?* In the footnote of #cite(<Boussinesq1877>,supplement:[p. 360, Eq. (283 bis)]), take still water and the positive speed $c_0=sqrt(g d)$. Its $h',H,s$ become elevation $η$, depth $d$ and laboratory position $X$. With the three factors $k,k',k''$ set to one the flux inside the derivative is $η+3η^2\/(4d)+d^2η_(X X)\/6$. For a length scale $ℓ$ and the time $τ$ of the laboratory make the substitution
 $ x=(X-c_0 τ)/ℓ, quad t=(c_0 d^2 τ)/(6ℓ^3), quad η=(2d^3)/(3ℓ^2) u. $
 The moving frame cancels the linear transport. The remaining terms give the coefficients six and one above. Thus the stationary train travels at $c_0$ in the laboratory.
 
@@ -109,7 +109,7 @@ Write $Y(z)="cn"^2(z | 1\/2)$ with elliptic parameter one half, and let $K_0$ be
 
 #drawing("trains",width:90%,placement:auto,caption:[The first two panels show the initial profile (solid) and the exact one at $t=1$ (dashed) on the same scale. The two lines of `steady_train` coincide. The last panel shows only the initial state of `disturbed_train`.]) <fig-trains>
 
-*Balance and travel.* In `steady_train` set $c=0$, and in `cnoidal` set $c=1$. For both use $Y$ as the varying part of the profile. Korteweg and de Vries named these trains after the elliptic function in them, see #cite(<Whitham1974>,supplement:[p. 470]). In the scaled equation the roots of #cite(<Ablowitz2011>,supplement:[p. 190, Eq. (8.5)]) are $c\/6-1,c\/6,c\/6+1$. Their sum is $c\/2$. The ratio of the upper gap to the full gap gives the parameter $1\/2$, the square of the modulus. The first integral becomes $(Y')^2=2Y(1-Y^2)$. Differentiation and continuity give $Y''=1-3Y^2$ and $Y'''=-6Y Y'$. The speed term cancels the added mean exactly. In the stationary test both parts of the evolution are active although their sum vanishes.
+*Balance and travel.* In `steady_train` set $c=0$, and in `cnoidal` set $c=1$. For both use $Y$ as the varying part of the profile. These periodic trains were named cnoidal waves after the Jacobian elliptic cosine in #cite(<Korteweg1895>,supplement:[pp. 424, 428 and 431--434, Eq. (11) and §III]); see also #cite(<Whitham1974>,supplement:[pp. 469--470, Eqs. (13.108)--(13.116)]) and #cite(<Drazin1989>,supplement:[p. 28, Eq. (2.14)]). In the scaled equation the roots of #cite(<Ablowitz2011>,supplement:[p. 190, Eq. (8.5)]) are $c\/6-1,c\/6,c\/6+1$. Their sum is $c\/2$. The ratio of the upper gap to the full gap gives the parameter $1\/2$, the square of the modulus. The first integral becomes $(Y')^2=2Y(1-Y^2)$. Differentiation and continuity give $Y''=1-3Y^2$ and $Y'''=-6Y Y'$. The speed term cancels the added mean exactly. In the stationary test both parts of the evolution are active although their sum vanishes.
 
 *If you open that book.* The two integration constants printed below Eq. (8.5) of #cite(<Ablowitz2011>,supplement:[p. 190]) are twice too large, and the first $γ$ there stands for the speed $C$. On p. 191 the wavelength lacks a square root. It is $2K\/sqrt((γ-α)\/2)$.
 
@@ -119,9 +119,9 @@ Write $Y(z)="cn"^2(z | 1\/2)$ with elliptic parameter one half, and let $K_0$ be
 
 == How long is one period? <quarter>
 
-A small error in a period spoils a phase comparison after many turns. The period of $Y$ in @trains is $2K_0$. To find $K_0$, start with $a=1$, $b=1/sqrt(2)$ and replace both at once by
+A small error in a period spoils a phase comparison after many turns. The period of $Y$ in @trains is $2K_0$. To find $K_0$, apply Gauss's arithmetic–geometric mean iteration as analysed in #cite(<Borwein1984>,supplement:[§3, pp. 354--355, Eqs. (3.6)--(3.9)]): start with $a=1$, $b=1/sqrt(2)$ and replace both at once by
 $ a_1=(a+b)/2, quad b_1=sqrt(a b). $
-Stop before the next update when $a-b⩽2 ε_"mach"$ and take $π/(a+b)$. Here $ε_"mach"$ is the distance from one to the next larger number of the machine.
+Stop before the next update when $a-b lt.eq.slant 2 ε_"mach"$ and take $π/(a+b)$. Here $ε_"mach"$ is the distance from one to the next larger number of the machine.
 
 #proposition[In exact arithmetic the two values bracket a common limit $M$. With $b_0=1/sqrt(2)$ every pair $a⩾b$ of the iteration satisfies
 $ 0⩽a_1-b_1⩽(a-b)^2/(8 b_0), quad 0⩽ K_0-π/(a+b) ⩽ (π(a-b)^2)/(16 b_0^3). $]
@@ -134,7 +134,7 @@ where $t=b thin tan θ$. Now $s=(t-a b/t)/2$ runs through the real line. Since $
 
 At the stop the last bound is at most $(π\/sqrt(2)) ε_"mach"^2$, so the rule loses nothing to rounding.
 
-*How many harmonics?* Put $q=e^(-π)$ and $p=π/K_0$. The formula proved in @nome is
+*How many harmonics?* Put $q=e^(-π)$ and $p=π/K_0$. Following the classical Jacobi nome expansions of #cite(<Whittaker1996>,supplement:[§22.6, pp. 510--511, and §22.735, p. 520]), the formula proved in @nome is
 $ Y(z)=π/(2 K_0^2)+4p^2 sum_(j⩾1) (j q^j thin cos(j p z))/(1-q^(2j)). $ <cn-series>
 Sum while $j^2 q^j>ε_"mach"/100$, replacing the cosine by $-j p thin sin(j p z)$ for the first derivative. For the second use $1-3Y^2$. The next table counts mean updates and terms. The last column gives the largest defect in $(Y')^2=2Y(1-Y^2)$ at 65 equally spaced points starting at zero in one period.
 
@@ -210,7 +210,7 @@ At time zero divide the larger modulus at the two ends by the largest sampled mo
 
 #model("burgers")
 
-*What does a current change?* Both fronts use $(L,n,T)=(2π,577,5)$. Set $U=0$ for `viscous_bore` and $U=1$ for `carried_bore`. With $z=x-U t$ and $b$ as above, put $φ=1+b cos z$. At fixed $z$, $φ_t=ν φ_(z z)$ and $φ>0$ for $t ⩾ 0$. More generally require $b<1$, or $t>ln(0.99)\/ν$ here. At equality the heat solution touches zero. The test uses the rounded $b$. Thus $f=ln φ$ satisfies $f_t=ν(f_(z z)+f_z^2)$. Differentiate and multiply by $-2ν$ to obtain the velocity equation for $-2ν f_z$. The added current cancels the translation term but remains in the computed flux. See Eqs. (4) to (5) of Hopf and Eqs. (20) to (21) of Cole.
+*What does a current change?* Both fronts use $(L,n,T)=(2π,577,5)$. Set $U=0$ for `viscous_bore` and $U=1$ for `carried_bore`. With $z=x-U t$ and $b$ as above, put $φ=1+b cos z$. At fixed $z$, $φ_t=ν φ_(z z)$ and $φ>0$ for $t gt.eq.slant 0$. More generally require $b<1$, or $t>ln(0.99)\/ν$ here. At equality the heat solution touches zero. The test uses the rounded $b$. Thus $f=ln φ$ satisfies $f_t=ν(f_(z z)+f_z^2)$. Differentiate and multiply by $-2ν$ to obtain the velocity equation for $-2ν f_z$. The added current cancels the translation term but remains in the computed flux. See #cite(<Hopf1950>,supplement:[pp. 203--204, Eqs. (4)--(5)]), #cite(<Cole1951>,supplement:[p. 230, Eqs. (20)--(21)]), and #cite(<Whitham1974>,supplement:[pp. 97--98, Eqs. (4.6)--(4.7)]).
 
 *Where the loss comes from.* The flux $u^2\/2-ν u_x$ gives a constant mean, initially $U$ since $f_z$ integrates to zero. Multiply by $u$ and integrate. Advection contributes the derivative of $u^3\/3$ and integration by parts leaves
 $ 1/2 dif/(dif t) ⟨ u^2 ⟩=-ν ⟨ u_x^2 ⟩. $
@@ -228,9 +228,9 @@ The squared coefficients form a geometric sequence. Beyond the last mode $K$ the
 
 #model("film")
 
-*Which modes grow?* For `falling_film` take $(L,n,T)=(32π,193,30)$ and
+*Which modes grow?* For `falling_film` take $(L,n,T)=(32π,193,30)$ and the initial condition of #cite(<Kassam2005>,supplement:[p. 1222, Eq. (3.3)]),
 $ u(x,0)=cos(x/16)(1+sin(x/16)). $
-In the first equation of Saprykin and coauthors set $u=4H$. This absorbs the factor four in front of the quadratic term. The survey by Oron and coauthors also cites Kuramoto and Tsuzuki (1975, 1976) and Sivashinsky (1977). The last field in @fig-viscous is a perturbation of thickness, unlike the two velocities above it.
+In the streamwise equation without dispersion of #cite(<Saprykin2005>,supplement:[§I, p. 117105-1]), set $u=4H$. This absorbs the factor four in front of the quadratic term. The survey in #cite(<Oron1997>,supplement:[pp. 970--971, Eqs. (6.2) and (6.7)]) also cites Nepomnyashchy (1974), Kuramoto and Tsuzuki (1975, 1976) and Sivashinsky (1977). The last field in @fig-viscous is a perturbation of thickness, unlike the two velocities above it.
 
 *What feeds the short waves?* The flux $u^2\/2+u_x+u_(x x x)$ gives a constant mean. As for Burgers the nonlinear term drops out of the mean square. Integrate by parts once for the second derivative and twice for the fourth,
 $ 1/2 dif/(dif t) ⟨ u^2 ⟩=⟨ u_x^2-u_(x x)^2 ⟩=sum_j (k_j^2-k_j^4) abs(hat(u)_j)^2. $
@@ -238,7 +238,7 @@ The linear part amplifies modes with $0<abs(k)<1$ and damps those with $abs(k)>1
 
 #model("mmt")
 
-*One nonlinear frequency.* The second wave in @fig-phase is `plane_wave` with $(L,n,T)=(2π,15,10)$, amplitude $3\/4$ and $κ=2$. The modulus is constant. Three factors of $κ^(-1/4)$ in the cubic and a fourth outside it give $1\/κ$, so the frequency rises by $9\/32$. A test of amplitude alone misses that shift.
+*One nonlinear frequency.* The second wave in @fig-phase is `plane_wave` with $(L,n,T)=(2π,15,10)$, amplitude $3\/4$ and $κ=2$, following the model of #cite(<Majda1997>,supplement:[p. 11, Eq. (2.1)]), the sign convention of #cite(<Cousins2014>,supplement:[p. 49, Eq. (1)]), and the exact nonlinear plane-wave dispersion of #cite(<Du2023>,supplement:[§2, p. 5, after Eq. (4)]). The modulus is constant. Three factors of $κ^(-1/4)$ in the cubic and a fourth outside it give $1\/κ$, so the frequency rises by $9\/32$. A test of amplitude alone misses that shift.
 
 *Two balances with drag.* Now let $A$ denote action as in @packet-laws and $M$ momentum. The operator $W$ has a real symbol and commutes with differentiation. In the first average for the rates the cubic term therefore gives $⟨ abs(φ)^4 ⟩$. In the second its real part gives $⟨ (abs(φ)^4)_x ⟩\/4$. As for a packet, neither changes the two totals. Each linear decay rate $γ$ contributes $-2γ$ times the squared modulus of that mode. Thus
 $ A'=-2 sum_j γ(abs(k_j)) abs(hat(ψ)_j)^2, quad M'=-2 sum_j k_j γ(abs(k_j)) abs(hat(ψ)_j)^2. $ <action>
@@ -261,7 +261,7 @@ In the undamped case compare action drift with the error of the full field. With
 
 *How much action enters?* Both stored seas have zero mean. The projection removes the mean from the cubic as well, so this mode stays zero. On the other modes the proof of @action applies with $W=P$ and either real sign $λ$. A forced mode contributes $2 F(k_j) abs(hat(ψ)_j)^2$ to the input of action before the losses. For a single mode the projected cubic multiplies its coefficient by a real number, so only $γ$ changes its modulus.
 
-*Where is the fastest decay?* The negative sign applies to `focusing_sea` and the positive sign to `defocusing_sea`. Zakharov and coauthors print $k_j in [6,9]$. The loss from the sixteenth power at the cutoff is $ν 1024^16$. Omitting the rescaling changes that loss by a factor $(1024/255)^16$. Even in the focusing case this term is less than 31 throughout the band. From $abs(k)=2$ onwards drag contributes less than one. The strongest damping is therefore at $abs(k)=1$.
+*Where is the fastest decay?* The negative sign applies to `focusing_sea` and the positive sign to `defocusing_sea`. The forced and damped formulation in #cite(<Zakharov2001>,supplement:[pp. 575 and 591--592, Eqs. (2.1) and (12.1) and Section 13]) prints $k_j in [6,9]$. The loss from the sixteenth power at the cutoff is $ν 1024^16$. Omitting the rescaling changes that loss by a factor $(1024/255)^16$. Even in the focusing case this term is less than 31 throughout the band. From $abs(k)=2$ onwards drag contributes less than one. The strongest damping is therefore at $abs(k)=1$.
 
 == What if the sea has already developed? <developed>
 
@@ -275,7 +275,7 @@ The two starting states follow preparation to time 1000. Their complex coefficie
 
 #model("serre")
 
-*How expensive is one call?* Measure length in still water depths and velocity in units of the long wave speed. The duration is $T=10$. To evaluate the flux one must first recover $u$. Multiplication by $u$ and periodic integration give
+*How expensive is one call?* Measure length in still water depths and velocity in units of the long wave speed. The duration is $T=10$. In the conservation-law variables $(H,G)$ of #cite(<LeMetayer2010>,supplement:[p. 2038, Eqs. (10)--(12)]), #cite(<Dutykh2011a>,supplement:[p. 766, Eqs. (2.13)--(2.15) at $β=1\/3$]), and #cite(<Zoppou2017>,supplement:[p. 74, Eqs. (12)--(13)]), evaluating the flux first requires recovering $u$. Multiplication by $u$ and periodic integration give
 $ integral u G dif x = integral (H u^2 + 1/3 H^3 u_x^2) dif x. $
 For positive depth the operator is positive and, by integration against a second velocity, symmetric. The solver iterates with the constant-depth inverse as preconditioner. A call includes all these iterations. A count alone cannot compare their cost on two different grids.
 
@@ -298,7 +298,7 @@ For both waves of @fig-depth set $z=x-c t$. Substituting $u=c η\/H$ gives $G=c 
 
 *Isolated crest.* For `serre_solitary` take $(L,n)=(96,341)$, $a=1\/4$, $c=sqrt(1+a)$ and $η=a sech^2(z sqrt(3a/(1+a))/2)$, wrapping $z$ into the box. Check for interaction with the next copy.
 
-*Train.* For `serre_cnoidal` take $b=1\/8$, $h_1=1-b(1+π/(2K_0^2))$, $P=h_1(h_1+b)(h_1+2b)$, $c=sqrt(P)$ and $κ=sqrt(3b/(2P))$. With $Y$ from @trains, $H=h_1+b(1+Y(κ z))$ and $(L,n)=(2K_0/κ,65)$. The three depths in #cite(<El2006>,supplement:[p. 027104-4, Eqs. (8)–(10)]) are $h_1$, $h_1+b$ and $h_1+2b$. Here one can test the velocity solve without a seam error.
+*Train.* For `serre_cnoidal` take $b=1\/8$, $h_1=1-b(1+π/(2K_0^2))$, $P=h_1(h_1+b)(h_1+2b)$, $c=sqrt(P)$ and $κ=sqrt(3b/(2P))$. With $Y$ from @trains, $H=h_1+b(1+Y(κ z))$ and $(L,n)=(2K_0/κ,65)$. The three depths in #cite(<El2006>,supplement:[p. 027104-4, Eqs. (8)--(10)]) and #cite(<Carter2011>,supplement:[pp. 260--261, Eqs. (6)--(9)]) are $h_1$, $h_1+b$ and $h_1+2b$, for the fully nonlinear system of @Serre1953a, @Su1969 and @Green1976. Here one can test the velocity solve without a seam error.
 
 == Which depths give the two travelling waves? <roots>
 
@@ -322,9 +322,9 @@ The two fields advanced in time are $η$ and $G$. At each evaluation form $H=d+"
 *Which part moves freely?* Write $A u=Π(H u)-∂_x Π(H^3 u_x)/3$. At rest its inverse is diagonal with entries $M_j=(d+d^3 k_j^2/3)^(-1)$. In the two fluxes retain terms of first degree about $η=G=0$. Then $η_t=-d u_x$ and $G_t=-g d η_x$. Hence the free matrix has zero diagonal and upper and lower entries
 $ b_j=-i k_j d M_j, quad c_j=-i k_j g d, quad
  ω_j^2=-b_j c_j=(g d k_j^2)/(1+d^2 k_j^2/3)<(3g)/d. $
-For the remainder form both full fluxes on the fine grid with the recovered velocity, project, multiply by $-i k_j$ and subtract $(b_j hat(G)_j,c_j hat(η)_j)$. On the periodic Serre wave at error $10^(-6)$ the prices in @price are #number("callsLaw") calls for `LawsonDP54()` and #number("callsETD") for `ETDRK43()`. The frequency bound alone cannot predict that ordering.
+For the remainder form both full fluxes on the fine grid with the recovered velocity, project, multiply by $-i k_j$ and subtract $(b_j hat(G)_j,c_j hat(η)_j)$. On the periodic Serre wave at error $10^(-6)$ the prices in @price are #number("callsLaw") calls for `LawsonDP54()` (@Lawson1967; @Dormand1980) and #number("callsETD") for `ETDRK43()` (@Cox2002; @Kassam2005). The frequency bound alone cannot predict that ordering.
 
-*How to recover the velocity.* Use the diagonal inverse $M$ to precondition conjugate gradients. In coefficient space put $(a,b)="Re" sum_j overline(a_j) b_j$. Start from $u=0$, $r=G$, $p=M r$ and $ρ_0=ρ=(r,p)$. At the start of each pass return $u$ if $ρ⩽ε_"mach"^2 ρ_0$, with the $ε_"mach"$ of @quarter. This includes $G=0$. Otherwise form $v=A p$ by the two products above. Take
+*How to recover the velocity.* Use the diagonal inverse $M$ to precondition the conjugate gradient iteration of #cite(<Hestenes1952>,supplement:[pp. 409--411]). In coefficient space put $(a,b)="Re" sum_j overline(a_j) b_j$. Start from $u=0$, $r=G$, $p=M r$ and $ρ_0=ρ=(r,p)$. At the start of each pass return $u$ if $ρ lt.eq.slant ε_"mach"^2 ρ_0$, with the $ε_"mach"$ of @quarter. This includes $G=0$. Otherwise form $v=A p$ by the two products above. Take
 $ α=ρ/((p,v)), quad u←u+α p, quad r←r-α v, \
   σ=(r,M r), quad p←M r+(σ/ρ)p, quad ρ←σ . $
 After $2n$ passes without a return the solve fails. The last update has no further test.
@@ -335,7 +335,7 @@ These are the initial states in double precision. Low and high are the extreme v
 
 == Why can a finer grid cost so few extra iterations? <conditioning>
 
-A derivative multiplies a coefficient by $i k_j$. The inverse at rest compensates for two such derivatives. What remains depends on the range of depths.
+A derivative multiplies a coefficient by $i k_j$. The inverse at rest compensates for two such derivatives. What remains depends on the range of depths, which determines the Chebyshev convergence bound of #cite(<Trefethen1997>,supplement:[Lecture 38, pp. 298--299, Theorem 38.5]).
 
 #proposition[Let $d>0$ and let $0<h_- ⩽ h_+$ bound $H/d$ below and above at all fine nodes. Put $a=min(h_-,h_-^3)$ and $b=max(h_+,h_+^3)$. The eigenvalues of $B=M^(1\/2) A M^(1\/2)$ lie in $[a,b]$. In exact arithmetic the error after $s⩾1$ updates, or zero after earlier convergence, satisfies
 $ norm(u_s-u)_A ⩽ 2 ((sqrt(b)-sqrt(a))/(sqrt(b)+sqrt(a)))^s norm(u_0-u)_A . $]

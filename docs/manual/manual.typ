@@ -16,7 +16,7 @@
 Look down the calls column first. Each solver has done enough work to satisfy its own controller. Yet the errors beside those counts straddle the requested accuracy. Comparing the calls alone rewards a calculation that missed the target.
 
 #align(center)[#numbers-table("fair",compact:true)]
-The wave is #raw(number("wave")). Each row starts with one actual run. Only the last column estimates a cost, rounded to whole calls. Both rows measure the error against the same final state on the same grid. A tolerance asks a solver to control an estimate made during a step. How these errors accumulate depends on the wave and the method. Even the units of an absolute tolerance can depend on the field.
+The wave is #raw(number("wave")). Each row starts with one actual run. Only the last column estimates a cost, rounded to whole calls, following the work-precision comparison standard of #cite(<Hairer1993a>,supplement:[§II.10, pp. 249--253, Figs. 10.5--10.6]). Both rows measure the error against the same final state on the same grid. A tolerance asks a solver to control an estimate made during a step. How these errors accumulate depends on the wave and the method. Even the units of an absolute tolerance can depend on the field.
 
 == Read a saved experiment <read>
 
@@ -30,7 +30,7 @@ For the opening case use #raw(":"+number("wave")) in place of `:soliton`. Match 
 
 == Decide what to hold fixed <question>
 
-For a comparison of time integrators, let both methods call the same spatial equation. Keep the representation, parameters, initial coefficients, precision, output time and target identical. For a comparison of whole solvers, choose common physical observations and charge for the work needed to deliver them. A nonlinear call on a larger grid may cost much more. In that experiment, elapsed time and an error that includes space can answer a better question.
+For a comparison of time integrators, let both methods call the same spatial equation. Keep the representation, parameters, initial coefficients, precision, output time and target identical. For a comparison of whole solvers, choose common physical observations and charge for the work needed to deliver them, separating grid truncation from temporal integration as in #cite(<Roache1997>,supplement:[p. 123]). A nonlinear call on a larger grid may cost much more. In that experiment, elapsed time and an error that includes space can answer a better question.
 
 The rest of this book follows a wave from a physical field to a row of the table. The conditions that make the row meaningful also tell us when to leave its price blank.
 

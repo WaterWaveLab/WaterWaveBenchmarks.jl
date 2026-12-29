@@ -54,9 +54,15 @@ by [`on_grid`](@ref) otherwise. When `conserved` is omitted,
 The state holds all Fourier coefficients `û = fft(u) ./ length(u)` in one array, or in a
 tuple of arrays for several fields. The first entry is the mean of the wave.
 The half spectrum of `rfft` is refused, since the norm of the error needs the
-other half as well. A wave owns the memory in which its equation is computed, so that tasks running
-side by side need one wave each. The linear fields are elevation and surface
-potential (η, ψ). The Serre fields are (η, G), with `G = H u − (H³ u_x)_x/3`.
+other half as well. Nonlinear products are evaluated without aliasing by
+zero-padding to a power of two ([Canuto et al. (2006)](@cite:Canuto2006),
+§3.4.2; [Gottlieb and Orszag (1977)](@cite:Gottlieb1977), §10). A wave owns the
+memory in which its equation is computed, so that tasks running side by side
+need one wave each. The linear fields are elevation and surface potential
+(η, ψ) ([Lannes (2013)](@cite:Lannes2013), §1.3.2;
+[Craig and Sulem (1993)](@cite:Craig1993), §2). The Serre fields are (η, G),
+with `G = H u − (H³ u_x)_x/3` ([Le Métayer et al. (2010)](@cite:LeMetayer2010),
+p. 2038; [Zoppou et al. (2017)](@cite:Zoppou2017), p. 74).
 
 ```jldoctest
 julia> using WaterWaveBenchmarks, WaveTimeSteppers, FFTW
@@ -172,15 +178,21 @@ Return the [`BenchmarkWave`](@ref) called `name`, on `n` points (an odd number,
 chosen for each wave by default) and in the number type `T`. For a type such as
 `BigFloat`, load the package `GenericFFT` first.
 
-The seas `:turbulence` and `:damped_turbulence` start with modes 0 < |k| < J, with J = `largest` or two thirds
-of the cutoff rounded down. Fix J across grids to keep the same waves and
-viscosity. For `:damped_turbulence` the rate is 1/(20|k|) + (k/J)⁸ for nonzero k. Both damping
-and negative powers of |∂ₓ| vanish on the mean.
+The seas `:turbulence` and `:damped_turbulence` evolve the wave-turbulence model
+of [Majda et al. (1997)](@cite:Majda1997), p. 11, Eq. (2.1), starting with modes
+0 < |k| < J, where J = `largest` or two thirds of the cutoff rounded down, and
+deterministic random phases from generator C1 of
+[Press et al. (2007)](@cite:Press2007), p. 348. Fix J across grids to keep the
+same waves and viscosity. For `:damped_turbulence` the rate is
+1/(20|k|) + (k/J)⁸ for nonzero k. Both damping and negative powers of |∂ₓ|
+vanish on the mean.
 
-The two developed seas start from stored Fourier coefficients on 511 points.
-The forcing acts on 6 ⩽ |k| ⩽ 9. The mean stays zero. The small-scale sink
-is tied to the cutoff at 255, so both waves require this grid. Each number
-type receives the same Float64 data converted to `T`.
+The two developed seas start from stored Fourier coefficients on 511 points,
+adapting the forced and damped model of
+[Zakharov et al. (2001)](@cite:Zakharov2001), pp. 575 and 591 to 592. The
+forcing acts on 6 ⩽ |k| ⩽ 9. The mean stays zero. The small-scale sink is tied
+to the cutoff at 255, so both waves require this grid. Each number type receives
+the same Float64 data converted to `T`.
 
 The wave `:disturbed_train` starts from `:cnoidal`. On the 65-point grid add
 `0.1 abs(û₁) 2^(1−j) cis(j²)` to each harmonic j from 1 to 5 and the conjugate
@@ -189,24 +201,32 @@ to account for the change of origin. This requires at least 11 points.
 
 | name | wave | equation |
 | --- | --- | --- |
-| `:linear` | a gravity wave of small amplitude | linear water waves on the depth `d` |
-| `:soliton` | a solitary wave packet that travels | cubic Schrödinger |
-| `:bound_state` | two solitons bound together, which narrow and widen in turn | cubic Schrödinger |
-| `:breather` | a periodic breather that returns to a uniform wave | cubic Schrödinger |
-| `:plane_wave` | a uniform wave with its nonlinear frequency | Majda, McLaughlin and Tabak |
-| `:turbulence` | a sea of many waves with random phases | Majda, McLaughlin and Tabak |
-| `:damped_turbulence` | the same sea with drag and viscosity | Majda, McLaughlin and Tabak |
-| `:focusing_sea` | a developed sea with strong peaks | forced and damped Majda, McLaughlin and Tabak |
-| `:defocusing_sea` | a developed sea with weaker peaks | the same with opposite cubic sign |
-| `:falling_film` | waves on a film flowing down a plane | Kuramoto–Sivashinsky |
-| `:viscous_bore` | a steep front smoothed by viscosity | Burgers |
-| `:carried_bore` | the same front carried by a unit current | Burgers |
-| `:cnoidal` | a periodic wave train | Korteweg–de Vries |
-| `:disturbed_train` | a travelling train with five harmonics disturbed | Korteweg–de Vries |
-| `:steady_train` | a stationary train in an opposing current | Korteweg–de Vries |
-| `:overtaking` | a tall solitary wave overtakes a small one | Korteweg–de Vries |
-| `:serre_solitary` | a solitary wave | Serre |
-| `:serre_cnoidal` | a periodic wave train | Serre |
+| `:linear` | a gravity wave of small amplitude | linear water waves on depth `d` ([Craik (2004)](@cite:Craik2004); [Dean and Dalrymple (1991)](@cite:Dean1991); [Craig and Sulem (1993)](@cite:Craig1993); [Lannes (2013)](@cite:Lannes2013)) |
+| `:soliton` | a solitary wave packet that travels | cubic Schrödinger ([Zakharov (1968)](@cite:Zakharov1968); [Zakharov and Shabat (1972)](@cite:Zakharov1972); [Agrawal (2007)](@cite:Agrawal2007a)) |
+| `:bound_state` | two solitons bound together, which narrow and widen in turn | cubic Schrödinger ([Agrawal (2007)](@cite:Agrawal2007a), p. 135) |
+| `:breather` | a periodic breather that returns to a uniform wave | cubic Schrödinger ([Akhmediev et al. (1985)](@cite:Akhmediev1985); [Akhmediev and Korneev (1986)](@cite:Akhmediev1986); [Akhmediev et al. (1987)](@cite:Akhmediev1987)) |
+| `:plane_wave` | a uniform wave with its nonlinear frequency | Majda–McLaughlin–Tabak ([Majda et al. (1997)](@cite:Majda1997); [Cousins and Sapsis (2014)](@cite:Cousins2014); [Dù and Bühler (2023)](@cite:Du2023)) |
+| `:turbulence` | a sea of many waves with random phases | Majda–McLaughlin–Tabak ([Majda et al. (1997)](@cite:Majda1997); [Press et al. (2007)](@cite:Press2007)) |
+| `:damped_turbulence` | the same sea with drag and viscosity | Majda–McLaughlin–Tabak ([Majda et al. (1997)](@cite:Majda1997)) |
+| `:focusing_sea` | a developed sea with strong peaks | forced and damped MMT ([Zakharov et al. (2001)](@cite:Zakharov2001)) |
+| `:defocusing_sea` | a developed sea with weaker peaks | forced and damped MMT ([Zakharov et al. (2001)](@cite:Zakharov2001)) |
+| `:falling_film` | waves on a film flowing down a plane | Kuramoto–Sivashinsky ([Oron et al. (1997)](@cite:Oron1997); [Saprykin et al. (2005)](@cite:Saprykin2005); [Kassam and Trefethen (2005)](@cite:Kassam2005)) |
+| `:viscous_bore` | a steep front smoothed by viscosity | viscous Burgers ([Hopf (1950)](@cite:Hopf1950); [Cole (1951)](@cite:Cole1951); [Whitham (1974)](@cite:Whitham1974)) |
+| `:carried_bore` | the same front carried by a unit current | viscous Burgers ([Hopf (1950)](@cite:Hopf1950); [Cole (1951)](@cite:Cole1951)) |
+| `:cnoidal` | a periodic wave train | Korteweg–de Vries ([Boussinesq (1877)](@cite:Boussinesq1877); [Korteweg and de Vries (1895)](@cite:Korteweg1895); [Whitham (1974)](@cite:Whitham1974); [Drazin and Johnson (1989)](@cite:Drazin1989); [Ablowitz (2011)](@cite:Ablowitz2011)) |
+| `:disturbed_train` | a travelling train with five harmonics disturbed | Korteweg–de Vries ([Korteweg and de Vries (1895)](@cite:Korteweg1895)) |
+| `:steady_train` | a stationary train in an opposing current | Korteweg–de Vries ([Korteweg and de Vries (1895)](@cite:Korteweg1895); [Whitham (1974)](@cite:Whitham1974)) |
+| `:overtaking` | a tall solitary wave overtakes a small one | Korteweg–de Vries ([Hirota (2004)](@cite:Hirota2004); [Ablowitz (2011)](@cite:Ablowitz2011)) |
+| `:serre_solitary` | a solitary wave | Serre–Green–Naghdi ([Serre (1953)](@cite:Serre1953a); [Su and Gardner (1969)](@cite:Su1969); [Green and Naghdi (1976)](@cite:Green1976); [Le Métayer et al. (2010)](@cite:LeMetayer2010); [Carter and Cienfuegos (2011)](@cite:Carter2011); [Dutykh et al. (2013)](@cite:Dutykh2011a); [Zoppou et al. (2017)](@cite:Zoppou2017)) |
+| `:serre_cnoidal` | a periodic wave train | Serre–Green–Naghdi ([Serre (1953)](@cite:Serre1953a); [El et al. (2006)](@cite:El2006); [Carter and Cienfuegos (2011)](@cite:Carter2011)) |
+
+Cnoidal wave profiles evaluate the quarter period by Gauss's
+arithmetic–geometric mean ([Borwein and Borwein (1984)](@cite:Borwein1984), §3)
+and `cn²` by its Jacobi nome Fourier series
+([Whittaker and Watson (1996)](@cite:Whittaker1996), §§22.6 and 22.735). The
+Serre velocity operator is inverted by preconditioned conjugate gradients
+([Hestenes and Stiefel (1952)](@cite:Hestenes1952);
+[Trefethen and Bau (1997)](@cite:Trefethen1997), Lecture 38).
 
 # Example
 
@@ -261,7 +281,10 @@ Return the exact state of the wave `w` at time `t`, in the form of
 `w.initial`. The seas, disturbed train and falling film have none, see [`reference`](@ref).
 
 A numerical solution on `n` points differs from it by the error in time and by
-that of the grid. The rounding error of the formula grows with the phase `ωt`.
+that of the grid ([Roache (1997)](@cite:Roache1997), p. 123). The rounding
+error of the formula grows with the phase `ωt`. Periodic cnoidal profiles rely
+on the arithmetic–geometric mean ([Borwein and Borwein (1984)](@cite:Borwein1984))
+and Jacobi nome series ([Whittaker and Watson (1996)](@cite:Whittaker1996)).
 
 ```jldoctest
 julia> using WaterWaveBenchmarks
@@ -339,13 +362,16 @@ end
 
 Return the conserved quantities of the continuous equation of `w`, by name,
 evaluated on the state `u`. For a custom wave without `conserved`, return
-an empty named tuple. For the linear and Serre waves, `volume` integrates
-total depth over one period and `excess_volume` integrates elevation. Both are
-per unit width. The Hamiltonian `energy` is the integral for unit density and
-`mean_energy` is its average over the period. Other quantities are period
-averages. For Serre, `momentum` is the mean of `G`. The finite Fourier band
-keeps this mean and the volume. The energy can drift in either direction
-even with exact integration in time. Check it again on a finer grid.
+an empty named tuple. For the linear and Serre waves, `volume` integrates total depth over one period
+and `excess_volume` integrates elevation. Both are per unit width. The
+Hamiltonian `energy` is the integral for unit density
+([Lannes (2013)](@cite:Lannes2013), p. 5;
+[Zoppou et al. (2017)](@cite:Zoppou2017), p. 75, Eq. (23)) and `mean_energy` is
+its average over the period. Other quantities are period averages. For Serre,
+`momentum` is the mean of `G` ([Le Métayer et al. (2010)](@cite:LeMetayer2010),
+p. 2038). The finite Fourier band keeps this mean and the volume. The energy can
+drift in either direction even with exact integration in time. Check it again on
+a finer grid.
 
 ```jldoctest
 julia> using WaterWaveBenchmarks, WaveTimeSteppers

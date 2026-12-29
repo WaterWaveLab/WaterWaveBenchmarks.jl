@@ -101,7 +101,8 @@ end
 
 Score methods across multiple benchmark cases grouped into `families` at
 `target_error`, using the equal-family-weight geometric-mean and minimax
-worst-ratio scoring rule.
+worst-ratio scoring rule built on work-precision pricing
+([Hairer et al. (1993)](@cite:Hairer1993a), §II.10, pp. 249 to 253).
 
 For each case `w`, every method's estimated price `C(m, w)` from
 [`cost_at`](@ref) is divided by the smallest positive price `min_j C(j, w)`
@@ -196,7 +197,8 @@ end
 Test the sensitivity of the minimax ranking from [`score_methods`](@ref) by
 recomputing the candidate order with each benchmark case omitted in turn while
 keeping every retained case's best-cost denominator fixed at its value from the
-full table.
+full table, checking whether a single work-precision benchmark
+([Hairer et al. (1993)](@cite:Hairer1993a), §II.10) dictates the overall order.
 
 Returns a [`Table`](@ref) with one baseline row (`omitted = :none`) followed by
 one row per benchmark case, listing `omitted`, `leader`, `worst_ratio`,

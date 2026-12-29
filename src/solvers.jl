@@ -80,7 +80,10 @@ Compare whole water-wave solvers of any discretisation or domain on a common
 benchmark `case` (an [`AnalyticalBenchmark`](@ref), a [`BenchmarkWave`](@ref),
 a `Symbol`, or a custom problem description) across an ordered list of
 `settings` from coarse to fine, returning a [`Table`](@ref) ready for
-[`cost_at`](@ref) and [`score_methods`](@ref).
+work-precision pricing with [`cost_at`](@ref)
+([Hairer et al. (1993)](@cite:Hairer1993a), §II.10, pp. 249 to 253;
+[Roache (1997)](@cite:Roache1997), p. 123) and family scoring with
+[`score_methods`](@ref).
 
 Pass each solver as `"name" => f` (or a callable `f`). When `error_of` is
 `nothing`, `f(case, setting)` returns a `NamedTuple` holding at least `error`
@@ -213,19 +216,20 @@ end
                             observe = identity, energy_fn = nothing,
                             measure = relative_error, repeats = 1)
 
-Test the geometric time-reversal symmetry `(r, φ, t) ↦ (r, −φ, −t)` of a
-reversible solver over a sequence of positive `durations`, returning a
+Test the geometric time-reversal symmetry `(r, φ, t) ↦ (r, −φ, −t)` of an
+`R`-reversible solver in the sense of [Hairer et al. (2006)](@cite:Hairer2002),
+§V.1, pp. 143 to 146, over a sequence of positive `durations`, returning a
 [`Table`](@ref) with columns `duration`, `return_error`, `involution_error`,
 `energy_drift`, `seconds`, `bytes` and `failure`.
 
 For each duration `T`, the solver starts from a `deepcopy` of `initial`,
 advances by `T` with `advance(state, problem, T)`, reverses the flow with
 `reverse!(state, problem)`, advances by `T` again, and reverses once more.
-`return_error` measures the distance between the returned observation and
-`observe(initial)` using `measure`. `involution_error` verifies that applying
-`reverse!` twice to `initial` recovers `initial`. When `energy_fn` is provided
-or `WaterWaveBase.energy(problem, state)` is implemented, `energy_drift`
-records the relative energy drift over the full round trip.
+The column `return_error` measures the distance between the returned observation
+and `observe(initial)` using `measure`. The column `involution_error` verifies
+that applying `reverse!` twice to `initial` recovers `initial`. When `energy_fn`
+is provided or `WaterWaveBase.energy(problem, state)` is implemented,
+`energy_drift` records the relative energy drift over the full round trip.
 
 ```jldoctest
 julia> using WaterWaveBenchmarks, WaterWaveBase
