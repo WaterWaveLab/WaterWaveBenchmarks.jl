@@ -2,6 +2,10 @@
 
 # Changelog
 
+## 0.1.3
+
+- Widen `[compat]` for `WaveTimeSteppers` to `"0.1, 0.2, 0.3"` so `WaterWaveBenchmarks.jl` resolves cleanly alongside `WaveTimeSteppers.jl` `v0.3.0`.
+
 ## 0.1.2
 
 - Widen `[compat]` for `WaveTimeSteppers` to `"0.1, 0.2"` so `WaterWaveBenchmarks.jl` resolves cleanly alongside `WaveTimeSteppers.jl` `v0.2.0` (`AGPL-3.0-only`).
