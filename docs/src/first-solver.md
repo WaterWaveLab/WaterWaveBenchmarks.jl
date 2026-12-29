@@ -3,7 +3,7 @@
 
 Build a solver for long waves on shallow water from its equation, check it against an exact solitary wave, and compare the price of three ways to run it.
 
-This page belongs to the web edition alone. The program goes through all four libraries. WaveTimeSteppers advances the wave. WaterWaveBase gives the solver the names by which other programs call it. WaterWaveTestSuite checks it, and WaterWaveBenchmarks measures what it costs. Start `julia --project=@WaterWaveLab` in any folder and run these lines once.
+See [first-solver](@manual) for the printed tutorial. The program goes through all four libraries. WaveTimeSteppers advances the wave. WaterWaveBase gives the solver the names by which other programs call it. WaterWaveTestSuite checks it, and WaterWaveBenchmarks measures what it costs. Start `julia --project=@WaterWaveLab` in any folder and run these lines once.
 
 ```text
 using Pkg
@@ -32,6 +32,8 @@ In Fourier space the derivative in time is alone on its side after a division by
 
 [first-1](@example)
 
+[The exact crest starts at 96 m. Its height and width stay fixed as it moves to the right. The later profiles give the two positions at which the solver will be tested.](@drawing:first_crest)
+
 A phase ratio below one says that the force changes more slowly once the rotation of the free waves is taken out. The [rule](https://waterwavelab.org/docs/WaveTimeSteppers/choose.html) of WaveTimeSteppers then proposes `LawsonDP54()`, which pairs the integrating factor of [Lawson1967](@cite) with the embedded pair of [Dormand1980](@cite).
 
 ## The solver
@@ -57,6 +59,8 @@ Each row shows the measured value and its bound. Read `report.unchecked` for wha
 Give the force the wrong sign, a slip of the pen, and run the same checks.
 
 [first-4](@example)
+
+[Both waves start from the same profile. With the sign reversed, the numerical crest falls behind the exact one and a trough opens in its wake. The panels show the central part of the 240 m period.](@animation:first_sign)
 
 The volume, the momentum and the way back still pass, because they hold for both signs. The energy notices, since its cubic term carries the sign. So does the exact wave, which is wrong by more than three quarters of its height. A quantity that both equations conserve cannot tell them apart.
 

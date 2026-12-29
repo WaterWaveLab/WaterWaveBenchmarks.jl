@@ -2,6 +2,11 @@
 
 # Changelog
 
+## 0.1.4
+
+- Add eight new static SVG illustrations (`first_crest`, `solitary_difference`, `dam_fronts`, `basin_walls`, `basin_flow`, `bay_contact`, `reversal_forward`, and `reversal_errors`) and five synchronized wave-propagation animations (`first_sign`, `canal_shores`, `basin_nodes`, `bay_runup`, and `reversal_return`) as looping GIFs for the online documentation paired with static multi-panel key-frame SVG montages in the Typst manual across all five tutorials (`first-solver`, `tutorial-shallow`, `tutorial-basin`, `tutorial-runup-isgn`, and `tutorial-atlas-reversal`).
+- Include the `first-solver` tutorial directly inside the Typst manual so online and PDF tutorials stay strictly synchronized.
+
 ## 0.1.3
 
 - Widen `[compat]` for `WaveTimeSteppers` to `"0.1, 0.2, 0.3"` so `WaterWaveBenchmarks.jl` resolves cleanly alongside `WaveTimeSteppers.jl` `v0.3.0`.
