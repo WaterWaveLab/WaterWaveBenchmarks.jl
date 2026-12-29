@@ -2,6 +2,10 @@
 
 # Changelog
 
+## 0.1.2
+
+- Widen `[compat]` for `WaveTimeSteppers` to `"0.1, 0.2"` so `WaterWaveBenchmarks.jl` resolves cleanly alongside `WaveTimeSteppers.jl` `v0.2.0` (`AGPL-3.0-only`).
+
 ## 0.1.1
 
 - Add verified primary bibliographic citations across all public Julia docstrings (`src/**/*.jl`), online pages, tutorials, model catalogue entries, and the 82-page PDF manual (`refs.bib` expanded from 40 to 74 verified works), linked directly to the permanent sidebar Bibliography.

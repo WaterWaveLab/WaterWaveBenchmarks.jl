@@ -8,7 +8,7 @@ WaterWaveBenchmarks.jl is authored and maintained by Dr. Denys Dutykh as an inde
 
 If this library helps your research, teaching or open-source work and you wish to help sustain ongoing maintenance, testing infrastructure, documentation hosting and open technical manuals, voluntary contributions are warmly welcome. To request an invoice for a voluntary donation, institutional sponsorship or research-grant contribution, write to `support@waterwavelab.org`.
 
-Voluntary contributions are strictly optional, support open scientific software maintenance and documentation exclusively, and carry no preferential influence over scientific standards. As an `MIT` verification library, WaterWaveBenchmarks.jl carries no copyleft obligations.
+Voluntary contributions are strictly optional, support open scientific software maintenance and documentation exclusively, and carry no preferential influence over scientific standards. As an `MIT` verification library, WaterWaveBenchmarks.jl's own source code carries no copyleft obligations (its time-stepper dependency `WaveTimeSteppers.jl` is licensed under `AGPL-3.0-only` from version `0.2.0` onward).
 
 ## Academic citation and contributing
 
