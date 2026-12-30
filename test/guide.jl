@@ -233,12 +233,34 @@ end
         RunnerCheck.refine_train(65; out = dir)
         res = RunnerCheck.compare_with_saved(dir; io = devnull)
         @test res.files == 1 && res.rows > 0 && res.missing_rows == res.extra_rows == 0
-        @test res.eval_diffs == res.fail_diffs == 0
-        # Identical fields can give different last bits in norm on another Julia.
-        # Keep every decision at the requested accuracy and check exact repeats locally.
+        @test res.fail_diffs == 0
         f = RunnerCheck.result_file("cnoidal_65", dir)
-        saved = RunnerCheck.read_csv_rows(RunnerCheck.result_file("cnoidal_65", S.RESULTS))
-        @test all((r[2] <= 1e-6) == (saved[k][2] <= 1e-6) for (k,r) in RunnerCheck.read_csv_rows(f))
+        fresh = S.read_runs(:cnoidal, f; n = 65)
+        saved = S.read_runs(:cnoidal, S.result_file("cnoidal_65"); n = 65)
+        @test length(fresh) == length(saved) == res.rows
+        @test all(r -> r.automatic && isempty(r.failure) && r.evaluations > 0 &&
+                       isfinite(r.error) && r.error >= 0, fresh)
+
+        # A last-bit change in the input Fourier coefficients can change the
+        # adaptive steps of both Lawson pairs and move a trial across the goal.
+        # Require two confirmed hits for every method on every processor.
+        goal = 1e-6
+        for m in S.TRAIN_METHODS
+            a = filter(r -> r.method == string(m), fresh)
+            b = filter(r -> r.method == string(m), saved)
+            @test [r.setting for r in a] == [r.setting for r in b]
+            @test a[end-1].error <= goal && a[end].error <= goal
+            if Sys.ARCH === :x86_64 || !(m isa Union{LawsonDP54, LawsonRK43})
+                @test [r.evaluations for r in a] == [r.evaluations for r in b]
+                @test [r.error <= goal for r in a] == [r.error <= goal for r in b]
+            end
+        end
+        # Compare the complete ranking and the guide's ten per cent cost margin.
+        actual, expected = cost_at(fresh, goal), cost_at(saved, goal)
+        @test [r.method for r in actual] == [r.method for r in expected]
+        @test all(0.9 * s[3] <= r[3] <= 1.1 * s[3] for (r,s) in zip(actual, expected))
+
+        # A local rerun must still reproduce every byte.
         baseline = mktempdir(dir)
         RunnerCheck.refine_train(65; out = baseline)
         @test read(f) == read(RunnerCheck.result_file("cnoidal_65", baseline))

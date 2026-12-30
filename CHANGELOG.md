@@ -2,6 +2,13 @@
 
 # Changelog
 
+## 0.1.5
+
+Cost interpolation now handles a target whose logarithm rounds to one end
+of a nonzero interval. The accuracy test still rejects any error above the
+target. The travelling train check now verifies confirmed accuracy, method
+ranking and cost on every processor, with byte-for-byte local repeats.
+
 ## 0.1.4
 
 - Add eight new static SVG illustrations (`first_crest`, `solitary_difference`, `dam_fronts`, `basin_walls`, `basin_flow`, `bay_contact`, `reversal_forward`, and `reversal_errors`) and five synchronized wave-propagation animations (`first_sign`, `canal_shores`, `basin_nodes`, `bay_runup`, and `reversal_return`) as looping GIFs for the online documentation paired with static multi-panel key-frame SVG montages in the Typst manual across all five tutorials (`first-solver`, `tutorial-shallow`, `tutorial-basin`, `tutorial-runup-isgn`, and `tutorial-atlas-reversal`).

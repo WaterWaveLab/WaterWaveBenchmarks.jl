@@ -3,7 +3,7 @@
 name = "WaterWaveBenchmarks"
 uuid = "353f8271-4301-45a6-b50a-29583dde0af5"
 authors = ["Dr. Denys Dutykh"]
-version = "0.1.4"
+version = "0.1.5"
 
 [deps]
 FFTW = "7a1cc6ca-52ef-59f5-83cd-3a7055c09341"

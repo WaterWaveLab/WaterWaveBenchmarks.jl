@@ -451,7 +451,10 @@ function cost_to_reach(runs, e, cost)
     d, a = runs[i][cost], runs[i].error
     !ismissing(d) && 0 < d < c && isfinite(a) && a > e || return float(c)
     lo, hi, target = log(b), log(a), log(e)
-    lo < target < hi || return float(c)
+    # The strict bracket b < e < a is established before taking logs.
+    # Rounding may put the target on either endpoint. Only a collapsed
+    # interval loses the slope and needs the observed hit.
+    lo < hi && lo <= target <= hi || return float(c)
     s = (target - lo) / (hi - lo)
     return exp((1-s)*log(c) + s*log(d))
 end

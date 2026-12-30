@@ -57,6 +57,9 @@ end
     @test cost(1e-3, (Inf, 10), (1e-5, 40)) == 40          # the coarser run broke down
     @test cost(1e-3, (1e-2, 10), (0.0, 20)) == 20          # an exact answer
     @test cost(1e-3, (1e-3, 10), (1e-5, 20)) == 10
+    # A one-ulp miss is still a miss, even when its logarithm rounds to the target.
+    @test ismissing(cost(1e-2, (nextfloat(1e-2), 100)))
+    @test cost(1e-2, (nextfloat(1e-2), 100), (1e-3, 1000)) ≈ 100
     @test cost(1e-3, (1e-2, 10), (Inf, 20)) === missing
     @test cost(1e-3, (1e-2, 10), (1e-4, 1000), (1e-2, 1100), (1e-5, 1200)) ≈ 1100 * (1200/1100)^(1/3)
     # A table joined from elsewhere may keep the error of a run that broke down. It gives no point of the line.
